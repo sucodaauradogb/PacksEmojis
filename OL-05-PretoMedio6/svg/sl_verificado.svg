@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_verificado</title>
+  <g transform="translate(-15.77, -9.90) scale(1.1731)"><path d="M 64 26 L 22 14 L 22 76 L 64 112 Z" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 26 L 106 14 L 106 76 L 64 112 Z" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,89.5 110.2,93.8 114.5,96.0 110.2,98.2 108.0,102.5 105.8,98.2 101.5,96.0 105.8,93.8" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_advertencia</title>
+  <g transform="translate(-16.74, -13.75) scale(1.1961)"><path d="M 34 22 L 108 38 Q 112 40 108 44 L 34 72 Z" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="48.0" y1="42.0" x2="48.0" y2="54.0" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="16.0" width="12.0" height="98.0" rx="6.0" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,73.0 106.4,77.6 111.0,80.0 106.4,82.4 104.0,87.0 101.6,82.4 97.0,80.0 101.6,77.6" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="98.0" cy="20.0" r="3.5" fill="#000000" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

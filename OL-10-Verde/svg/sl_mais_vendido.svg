@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_mais_vendido</title>
+  <g transform="translate(-19.73, -8.96) scale(1.1961)"><path d="M 64 14 Q 98 42 98 74 A 34 34 0 0 1 30 74 Q 30 48 48 34 Q 48 52 58 54 Q 54 32 64 14 Z" fill="none" stroke="#35C98A" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 58 Q 80 70 80 86 A 16 16 0 0 1 48 86 Q 48 70 64 58 Z" fill="none" stroke="#35C98A" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,19.0 106.4,23.6 111.0,26.0 106.4,28.4 104.0,33.0 101.6,28.4 97.0,26.0 101.6,23.6" fill="none" stroke="#35C98A" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_id</title>
+  <g transform="translate(-6.98, 4.11) scale(1.1091)"><path d="M 30 46 Q 10 32 14 54 Q 14 70 30 68 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 98 46 Q 118 32 114 54 Q 114 70 98 68 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="26.0" y="36.0" width="76.0" height="56.0" rx="10.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="14.0" fill="none" stroke="#5B7CFA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="none" stroke="#5B7CFA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

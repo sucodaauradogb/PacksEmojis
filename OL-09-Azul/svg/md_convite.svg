@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_convite</title>
+  <g transform="translate(-14.08, -6.76) scale(1.2200)"><path d="M 24 72 L 46 50 A 18 18 0 0 1 72 76 L 50 98 A 18 18 0 0 1 24 72 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 24 72 L 46 50 A 18 18 0 0 1 72 76 L 50 98 A 18 18 0 0 1 24 72 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 56 40 L 78 18 A 18 18 0 0 1 104 44 L 82 66 A 18 18 0 0 1 56 40 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 56 40 L 78 18 A 18 18 0 0 1 104 44 L 82 66 A 18 18 0 0 1 56 40 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="24.0,23.0 26.4,27.6 31.0,30.0 26.4,32.4 24.0,37.0 21.6,32.4 17.0,30.0 21.6,27.6" fill="none" stroke="#5B7CFA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="102.0" cy="98.0" r="4.0" fill="#5B7CFA" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

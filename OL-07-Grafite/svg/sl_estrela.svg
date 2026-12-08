@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_estrela</title>
+  <g transform="translate(-15.48, -11.17) scale(1.2323)"><path d="M 61.1 22.4 Q 64.0 16.0 66.9 22.4 L 75.2 40.2 Q 78.1 46.6 85.1 47.4 L 104.6 49.7 Q 111.6 50.5 106.4 55.3 L 92.0 68.7 Q 86.8 73.4 88.2 80.3 L 92.0 99.6 Q 93.4 106.5 87.3 103.0 L 70.1 93.4 Q 64.0 90.0 57.9 93.4 L 40.7 103.0 Q 34.6 106.5 36.0 99.6 L 39.8 80.3 Q 41.2 73.4 36.0 68.7 L 21.6 55.3 Q 16.4 50.5 23.4 49.7 L 42.9 47.4 Q 49.9 46.6 52.8 40.2 Z" fill="none" stroke="#1B2433" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 54 68 Q 64 78 74 68" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,16.5 106.5,21.4 111.5,24.0 106.5,26.6 104.0,31.5 101.5,26.6 96.5,24.0 101.5,21.4" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="22.0" cy="28.0" r="4.0" fill="#1B2433" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

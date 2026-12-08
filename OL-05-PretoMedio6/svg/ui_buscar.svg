@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_buscar</title>
+  <g transform="translate(-11.96, -11.96) scale(1.1509)"><path d="M 78 86 L 88 76 L 114 102 Q 118 110 110 114 Q 102 118 96 112 Z" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="54.0" cy="54.0" r="38.0" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="54.0" cy="54.0" r="26.0" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="102.0,16.5 104.5,21.4 109.5,24.0 104.5,26.6 102.0,31.5 99.5,26.6 94.5,24.0 99.5,21.4" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

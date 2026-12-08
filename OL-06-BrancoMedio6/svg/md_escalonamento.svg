@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_escalonamento</title>
+  <g transform="translate(-13.02, -11.79) scale(1.2323)"><rect x="18.0" y="78.0" width="22.0" height="30.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="48.0" y="60.0" width="22.0" height="48.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="78.0" y="40.0" width="22.0" height="68.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 64 L 54 44 L 72 50 L 102 20" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 64 L 54 44 L 72 50 L 102 20" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,14.0 88.0,18.0 104.0,34.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  </g></svg>
