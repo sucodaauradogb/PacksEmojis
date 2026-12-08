@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_favorito</title>
+  <g transform="translate(-8.30, -6.60) scale(1.1296)"><g><path d="M 64 108 Q 16 78 16 46 A 24 24 0 0 1 64 38 A 24 24 0 0 1 112 46 Q 112 78 64 108 Z" fill="none" stroke="#FFB3B8" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
+  </g><path d="M 64 108 Q 16 78 16 46 A 24 24 0 0 1 64 38 A 24 24 0 0 1 112 46 Q 112 78 64 108 Z" fill="#1B2433" stroke="none" />
+  <path d="M 28 46 A 14 14 0 0 1 44 34" fill="none" stroke="#FFB3B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 108 Q 16 78 16 46 A 24 24 0 0 1 64 38 A 24 24 0 0 1 112 46 Q 112 78 64 108 Z" fill="none" stroke="#F25C66" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFE59A" stroke="#FFB3B8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

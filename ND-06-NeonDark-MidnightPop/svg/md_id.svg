@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_id</title>
+  <g transform="translate(-11.69, -7.17) scale(1.1296)"><path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Q 20 94 20 60 L 20 28 Z" fill="#1B2433" stroke="none" />
+  <line x1="30.0" y1="35.0" x2="30.0" y2="58.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Q 20 94 20 60 L 20 28 Z" fill="none" stroke="#FF74B1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="54.0" cy="56.0" r="16.0" fill="#FF74B1" stroke="#FFC2DD" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="74.0" cy="56.0" r="16.0" fill="#FF74B1" stroke="#FFC2DD" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="42.0" y="46.0" width="44.0" height="24.0" rx="12.0" fill="#FF74B1" stroke="none" />
+  <line x1="64.0" y1="42.0" x2="64.0" y2="74.0" fill="none" stroke="#FFC2DD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 46 54 Q 52 50 56 56" fill="none" stroke="#FFC2DD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 72 54 Q 78 50 82 56" fill="none" stroke="#FFC2DD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,11.5 110.2,15.8 114.5,18.0 110.2,20.2 108.0,24.5 105.8,20.2 101.5,18.0 105.8,15.8" fill="#FFE59A" stroke="#FFC2DD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

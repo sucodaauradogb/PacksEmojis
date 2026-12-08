@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_atualizar</title>
+  <g transform="translate(-14.94, -10.16) scale(1.1961)"><path d="M 24 58 A 40 40 0 0 1 92 32 L 100 22 L 104 52 L 74 48 L 82 40 A 26 26 0 0 0 38 58 Z" fill="#1799B3" stroke="#A5EBF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 36 42 A 34 34 0 0 1 68 28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 104 70 A 40 40 0 0 1 36 96 L 28 106 L 24 76 L 54 80 L 46 88 A 26 26 0 0 0 90 70 Z" fill="#1F9E69" stroke="#A5EBF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 92 86 A 34 34 0 0 1 60 100" fill="none" stroke="#1F9E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFE59A" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="20.0" cy="108.0" r="3.5" fill="#A6F0CC" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>
