@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_timeout</title><defs><linearGradient id="ST_03_Holo_md_timeout_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-4.36, -6.47) scale(1.0517)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="url(#ST_03_Holo_md_timeout_holo)" stroke="url(#ST_03_Holo_md_timeout_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="url(#ST_03_Holo_md_timeout_holo)" stroke="url(#ST_03_Holo_md_timeout_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="url(#ST_03_Holo_md_timeout_holo)" stroke="url(#ST_03_Holo_md_timeout_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="url(#ST_03_Holo_md_timeout_holo)" stroke="url(#ST_03_Holo_md_timeout_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#5B7CFA" stroke="none" />
+  <path d="M 18 68 L 66 68 L 66 104 L 38 80 L 18 80 Z" fill="#3F5BD6" stroke="none" />
+  <line x1="22.0" y1="56.0" x2="36.0" y2="56.0" fill="none" stroke="#BBCBFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.0" y1="50.0" x2="38.0" y2="78.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="none" stroke="#1B2433" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="none" stroke="#1B2433" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="none" stroke="#F25C66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="none" stroke="#F25C66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="96.0" cy="24.0" r="3.5" fill="#FFB3B8" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

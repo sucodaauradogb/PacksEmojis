@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_saldo</title>
+  <g transform="translate(-17.74, -14.08) scale(1.2200)"><path d="M 48 38 Q 22 52 22 82 Q 22 110 64 110 Q 106 110 106 82 Q 106 52 80 38 Z" fill="none" stroke="#9B6BFF" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 42 20 L 86 20 L 76 40 L 52 40 Z" fill="none" stroke="#9B6BFF" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="46.0" y="36.0" width="36.0" height="12.0" rx="6.0" fill="none" stroke="#9B6BFF" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="78.0" r="15.0" fill="none" stroke="#9B6BFF" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,17.0 108.4,21.6 113.0,24.0 108.4,26.4 106.0,31.0 103.6,26.4 99.0,24.0 103.6,21.6" fill="none" stroke="#9B6BFF" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

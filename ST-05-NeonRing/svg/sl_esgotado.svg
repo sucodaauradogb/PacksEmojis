@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_esgotado</title><g transform="translate(-9.54, -17.52) scale(1.1402)"><g transform="translate(3, 3)" opacity="0.25"><rect x="56.0" y="84.0" width="16.0" height="28.0" rx="4.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 84 L 22 52 A 24 24 0 0 1 70 52 L 104 52 L 104 84 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="52.0" width="28.0" height="30.0" rx="8.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><rect x="56.0" y="84.0" width="16.0" height="28.0" rx="4.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 84 L 22 52 A 24 24 0 0 1 70 52 L 104 52 L 104 84 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="52.0" width="28.0" height="30.0" rx="8.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><rect x="56.0" y="84.0" width="16.0" height="28.0" rx="4.0" fill="none" stroke="#F25C66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 84 L 22 52 A 24 24 0 0 1 70 52 L 104 52 L 104 84 Z" fill="none" stroke="#F25C66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="52.0" width="28.0" height="30.0" rx="8.0" fill="none" stroke="#F25C66" stroke-width="12" stroke-linejoin="round" />
+  </g><rect x="56.0" y="84.0" width="16.0" height="28.0" rx="4.0" fill="#8A97B1" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 84 L 22 52 A 24 24 0 0 1 70 52 L 104 52 L 104 84 Z" fill="#C9D2E3" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="52.0" width="28.0" height="30.0" rx="8.0" fill="#1B2433" stroke="none" />
+  <rect x="72.0" y="62.0" width="24.0" height="12.0" rx="4.0" fill="#F25C66" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,21.0 106.4,25.6 111.0,28.0 106.4,30.4 104.0,35.0 101.6,30.4 97.0,28.0 101.6,25.6" fill="#FFB3B8" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

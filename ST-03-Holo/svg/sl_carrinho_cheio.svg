@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho_cheio</title><defs><linearGradient id="ST_03_Holo_sl_carrinho_cheio_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-8.98, -8.98) scale(1.0893)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 56 34 A 16 16 0 0 1 88 34" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 32 46 A 14 14 0 0 1 60 46" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><path d="M 56 34 A 16 16 0 0 1 88 34" fill="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 32 46 A 14 14 0 0 1 60 46" fill="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke="url(#ST_03_Holo_sl_carrinho_cheio_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><path d="M 56 34 A 16 16 0 0 1 88 34" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="#FF8A3D" stroke="none" />
+  <path d="M 54.0 92.0 L 96.0 92.0 Q 98.0 92.0 98.0 90.0 L 98.0 44.0 L 108.0 44.0 L 108.0 96.0 Q 108.0 104.0 100.0 104.0 L 54.0 104.0 Z" fill="#DB6A1F" stroke="none" />
+  <line x1="56.0" y1="42.0" x2="81.7" y2="42.0" fill="none" stroke="#FFC9A3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 32 46 A 14 14 0 0 1 60 46" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="#35C98A" stroke="none" />
+  <path d="M 28.0 96.0 L 62.4 96.0 Q 64.4 96.0 64.4 94.0 L 64.4 56.0 L 74.0 56.0 L 74.0 100.0 Q 74.0 108.0 66.0 108.0 L 28.0 108.0 Z" fill="#1F9E69" stroke="none" />
+  <line x1="30.0" y1="54.0" x2="52.4" y2="54.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,13.0 108.4,17.6 113.0,20.0 108.4,22.4 106.0,27.0 103.6,22.4 99.0,20.0 103.6,17.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

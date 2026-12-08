@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_catalogo</title><defs><linearGradient id="ST_03_Holo_sl_catalogo_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-9.20, -10.31) scale(1.1091)"><g transform="translate(3, 3)" opacity="0.25"><rect x="20.0" y="20.0" width="88.0" height="26.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="20.0" width="88.0" height="26.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="50.0" width="84.0" height="26.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="50.0" width="84.0" height="26.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="80.0" width="90.0" height="28.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="80.0" width="90.0" height="28.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><rect x="20.0" y="20.0" width="88.0" height="26.0" rx="7.0" fill="url(#ST_03_Holo_sl_catalogo_holo)" stroke="url(#ST_03_Holo_sl_catalogo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="20.0" width="88.0" height="26.0" rx="7.0" fill="url(#ST_03_Holo_sl_catalogo_holo)" stroke="url(#ST_03_Holo_sl_catalogo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="50.0" width="84.0" height="26.0" rx="7.0" fill="url(#ST_03_Holo_sl_catalogo_holo)" stroke="url(#ST_03_Holo_sl_catalogo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="50.0" width="84.0" height="26.0" rx="7.0" fill="url(#ST_03_Holo_sl_catalogo_holo)" stroke="url(#ST_03_Holo_sl_catalogo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="80.0" width="90.0" height="28.0" rx="7.0" fill="url(#ST_03_Holo_sl_catalogo_holo)" stroke="url(#ST_03_Holo_sl_catalogo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="80.0" width="90.0" height="28.0" rx="7.0" fill="url(#ST_03_Holo_sl_catalogo_holo)" stroke="url(#ST_03_Holo_sl_catalogo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><rect x="20.0" y="20.0" width="88.0" height="26.0" rx="7.0" fill="#FFC53D" stroke="none" />
+  <path d="M 27.0 39.2 L 94.0 39.2 Q 96.0 39.2 96.0 37.2 L 96.0 27.0 L 106.0 27.0 L 106.0 39.0 Q 106.0 44.0 101.0 44.0 L 27.0 44.0 Z" fill="#E6A010" stroke="none" />
+  <line x1="30.0" y1="28.0" x2="62.0" y2="28.0" fill="none" stroke="#FFE59A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="20.0" width="88.0" height="26.0" rx="7.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="50.0" width="84.0" height="26.0" rx="7.0" fill="#FF8A3D" stroke="none" />
+  <path d="M 31.0 69.2 L 94.0 69.2 Q 96.0 69.2 96.0 67.2 L 96.0 57.0 L 106.0 57.0 L 106.0 69.0 Q 106.0 74.0 101.0 74.0 L 31.0 74.0 Z" fill="#DB6A1F" stroke="none" />
+  <line x1="34.0" y1="58.0" x2="66.0" y2="58.0" fill="none" stroke="#FFC9A3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="50.0" width="84.0" height="26.0" rx="7.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="80.0" width="90.0" height="28.0" rx="7.0" fill="#35C98A" stroke="none" />
+  <path d="M 25.0 100.7 L 94.0 100.7 Q 96.0 100.7 96.0 98.7 L 96.0 87.0 L 106.0 87.0 L 106.0 101.0 Q 106.0 106.0 101.0 106.0 L 25.0 106.0 Z" fill="#1F9E69" stroke="none" />
+  <line x1="28.0" y1="88.0" x2="60.0" y2="88.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="80.0" width="90.0" height="28.0" rx="7.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="34.0" y1="33.0" x2="74.0" y2="33.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.0" y1="63.0" x2="78.0" y2="63.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="32.0" y1="94.0" x2="72.0" y2="94.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_duvida</title><defs><linearGradient id="ST_03_Holo_tk_cat_duvida_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-6.47, -6.47) scale(1.0517)"><g transform="translate(3, 3)" opacity="0.25"><circle cx="64.0" cy="64.0" r="48.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="48.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="92.0" r="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><circle cx="64.0" cy="64.0" r="48.0" fill="url(#ST_03_Holo_tk_cat_duvida_holo)" stroke="url(#ST_03_Holo_tk_cat_duvida_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="48.0" fill="url(#ST_03_Holo_tk_cat_duvida_holo)" stroke="url(#ST_03_Holo_tk_cat_duvida_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="92.0" r="6.0" fill="url(#ST_03_Holo_tk_cat_duvida_holo)" stroke="url(#ST_03_Holo_tk_cat_duvida_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><circle cx="64.0" cy="64.0" r="48.0" fill="#9B6BFF" stroke="none" />
+  <path d="M 97.1 32.7 A 46.0 46.0 0 0 1 32.7 97.1 A 52.9 52.9 0 0 0 97.1 32.7 Z" fill="#7447D6" stroke="none" />
+  <path d="M 33.6 54.2 A 39.0 39.0 0 0 1 58.1 30.9" fill="none" stroke="#D6C2FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="48.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 48 50 A 16 16 0 1 1 74 62 Q 64 68 64 76" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="92.0" r="6.0" fill="#FFFFFF" stroke="none" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

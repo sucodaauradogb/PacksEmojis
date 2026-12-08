@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_linha_dir</title><g transform="translate(3, 3)" opacity="0.25"><path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+</g><g><path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+</g><path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73 Z" fill="#5B7CFA" stroke="none" />
+  <path d="M -4 67 L 116 67 A 9 9 0 0 1 113 73 L -4 73 Z" fill="#3F5BD6" stroke="none" />
+  <line x1="-2.0" y1="59.0" x2="110.0" y2="59.0" fill="none" stroke="#BBCBFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

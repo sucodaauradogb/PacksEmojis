@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_codigo</title><defs><linearGradient id="ST_03_Holo_sl_codigo_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-5.87, -13.64) scale(1.1091)"><g transform="translate(3, 3)" opacity="0.25"><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="74.0" y1="54.0" x2="84.0" y2="64.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40.0" cy="88.0" r="24.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40.0" cy="88.0" r="24.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="url(#ST_03_Holo_sl_codigo_holo)" stroke="url(#ST_03_Holo_sl_codigo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="url(#ST_03_Holo_sl_codigo_holo)" stroke="url(#ST_03_Holo_sl_codigo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="74.0" y1="54.0" x2="84.0" y2="64.0" fill="url(#ST_03_Holo_sl_codigo_holo)" stroke="url(#ST_03_Holo_sl_codigo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40.0" cy="88.0" r="24.0" fill="url(#ST_03_Holo_sl_codigo_holo)" stroke="url(#ST_03_Holo_sl_codigo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40.0" cy="88.0" r="24.0" fill="url(#ST_03_Holo_sl_codigo_holo)" stroke="url(#ST_03_Holo_sl_codigo_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#1B2433" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="none" stroke="#1B2433" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="74.0" y1="54.0" x2="84.0" y2="64.0" fill="none" stroke="#1B2433" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="74.0" y1="54.0" x2="84.0" y2="64.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40.0" cy="88.0" r="24.0" fill="#FFC53D" stroke="none" />
+  <path d="M 55.8 73.0 A 22.0 22.0 0 0 1 25.0 103.8 A 25.3 25.3 0 0 0 55.8 73.0 Z" fill="#E6A010" stroke="none" />
+  <path d="M 28.3 84.2 A 15.0 15.0 0 0 1 37.8 75.2" fill="none" stroke="#FFE59A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40.0" cy="88.0" r="24.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="36.0" cy="92.0" r="7.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,75.0 106.4,79.6 111.0,82.0 106.4,84.4 104.0,89.0 101.6,84.4 97.0,82.0 101.6,79.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

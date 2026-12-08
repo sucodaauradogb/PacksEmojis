@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_motivo</title><g transform="translate(-3.15, -2.64) scale(1.0252)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#A5EBF7" stroke="none" />
+  <path d="M 96 24 L 112 34 L 112 78 Q 112 90 100 90 L 32 90 L 28 108 L 46 80 L 96 80 Z" fill="#1799B3" stroke="none" />
+  <line x1="28.0" y1="32.0" x2="64.0" y2="32.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="36.0" y1="48.0" x2="92.0" y2="48.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="36.0" y1="64.0" x2="76.0" y2="64.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

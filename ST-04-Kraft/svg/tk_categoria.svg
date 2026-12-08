@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_categoria</title><g transform="translate(-5.49, -7.61) scale(1.0609)"><g transform="translate(3, 3)" opacity="0.25"><rect x="24.0" y="22.0" width="80.0" height="32.0" rx="8.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><rect x="24.0" y="22.0" width="80.0" height="32.0" rx="8.0" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><rect x="24.0" y="22.0" width="80.0" height="32.0" rx="8.0" fill="none" stroke="#A07C4A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#A07C4A" stroke-width="2.5" stroke-dasharray="6 5" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#A07C4A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  </g><rect x="24.0" y="22.0" width="80.0" height="32.0" rx="8.0" fill="#2BC4E0" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="32.0" width="60.0" height="22.0" rx="4.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="#9B6BFF" stroke="none" />
+  <path d="M 28.0 96.0 L 96.0 96.0 Q 98.0 96.0 98.0 94.0 L 98.0 58.0 L 108.0 58.0 L 108.0 100.0 Q 108.0 108.0 100.0 108.0 L 28.0 108.0 Z" fill="#7447D6" stroke="none" />
+  <line x1="30.0" y1="56.0" x2="62.0" y2="56.0" fill="none" stroke="#D6C2FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="48.0" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="48.0" y="70.0" width="32.0" height="14.0" rx="5.0" fill="#FFC53D" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

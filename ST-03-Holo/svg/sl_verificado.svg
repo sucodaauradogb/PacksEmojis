@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_verificado</title><defs><linearGradient id="ST_03_Holo_sl_verificado_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-5.27, -4.24) scale(1.0339)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 64 26 L 22 14 L 22 76 L 64 112 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 26 L 106 14 L 106 76 L 64 112 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><path d="M 64 26 L 22 14 L 22 76 L 64 112 Z" fill="url(#ST_03_Holo_sl_verificado_holo)" stroke="url(#ST_03_Holo_sl_verificado_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 26 L 106 14 L 106 76 L 64 112 Z" fill="url(#ST_03_Holo_sl_verificado_holo)" stroke="url(#ST_03_Holo_sl_verificado_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  </g><path d="M 64 26 L 22 14 L 22 76 L 64 112 Z" fill="#35C98A" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 26 L 106 14 L 106 76 L 64 112 Z" fill="#FFC53D" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 44 62 L 58 76 L 86 48" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,89.5 110.2,93.8 114.5,96.0 110.2,98.2 108.0,102.5 105.8,98.2 101.5,96.0 105.8,93.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>
