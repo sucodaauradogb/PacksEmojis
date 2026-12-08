@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_frete</title>
+  <g transform="translate(-15.77, -9.90) scale(1.1731)"><rect x="56.0" y="86.0" width="16.0" height="26.0" rx="4.0" fill="#8A97B1" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 24 88 L 24 44 A 40 30 0 0 1 104 44 L 104 88 Z" fill="#9B6BFF" stroke="none" />
+  <path d="M 64 14 A 40 30 0 0 1 104 44 L 104 88 L 64 88 Z" fill="#7447D6" stroke="none" />
+  <path d="M 24 88 L 24 44 A 40 30 0 0 1 104 44 L 104 88 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="38.0" y="42.0" width="52.0" height="12.0" rx="4.0" fill="#1B2433" stroke="none" />
+  <rect x="44.0" y="48.0" width="40.0" height="26.0" rx="4.0" fill="#2BC4E0" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,15.5 108.2,19.8 112.5,22.0 108.2,24.2 106.0,28.5 103.8,24.2 99.5,22.0 103.8,19.8" fill="#A5EBF7" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

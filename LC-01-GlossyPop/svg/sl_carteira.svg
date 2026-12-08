@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_carteira</title>
+  <g transform="translate(-14.94, -4.18) scale(1.1961)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="#FF8A3D" stroke="none" />
+  <line x1="34.0" y1="36.0" x2="66.0" y2="36.0" fill="none" stroke="#FFC9A3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="#FFC53D" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="86.0" cy="65.0" r="5.0" fill="#1B2433" stroke="none" />
+  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

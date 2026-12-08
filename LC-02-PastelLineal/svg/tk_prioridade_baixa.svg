@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_prioridade_baixa</title>
+  <g transform="translate(-12.55, -12.55) scale(1.1961)"><circle cx="64.0" cy="64.0" r="48.0" fill="#BBCBFF" stroke="none" />
+  <path d="M 33.6 54.2 A 39.0 39.0 0 0 1 58.1 30.9" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="48.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 40 54 L 64 78 L 88 54" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#BBCBFF" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

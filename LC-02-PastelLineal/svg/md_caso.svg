@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_caso</title>
+  <g transform="translate(-14.94, -8.96) scale(1.1961)"><rect x="26.0" y="36.0" width="76.0" height="20.0" rx="4.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="#BBCBFF" stroke="none" />
+  <line x1="30.0" y1="52.0" x2="62.0" y2="52.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="64.0" width="36.0" height="10.0" rx="4.0" fill="#F2F5FA" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,15.0 110.4,19.6 115.0,22.0 110.4,24.4 108.0,29.0 105.6,24.4 101.0,22.0 105.6,19.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

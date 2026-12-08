@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_presente</title>
+  <g transform="translate(-12.25, -8.73) scale(1.1731)"><circle cx="48.0" cy="28.0" r="12.0" fill="#E6A010" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="80.0" cy="28.0" r="12.0" fill="#E6A010" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22.0" y="52.0" width="84.0" height="58.0" rx="10.0" fill="#DB6A1F" stroke="none" />
+  <path d="M 32.0 96.0 L 92.0 96.0 Q 94.0 96.0 94.0 94.0 L 94.0 62.0 L 104.0 62.0 L 104.0 100.0 Q 104.0 108.0 96.0 108.0 L 32.0 108.0 Z" fill="#DB6A1F" stroke="none" />
+  <line x1="34.0" y1="60.0" x2="66.0" y2="60.0" fill="none" stroke="#FFC9A3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22.0" y="52.0" width="84.0" height="58.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="16.0" y="36.0" width="96.0" height="20.0" rx="8.0" fill="#DB6A1F" stroke="none" />
+  <path d="M 24.0 50.8 L 98.0 50.8 Q 100.0 50.8 100.0 48.8 L 100.0 44.0 L 110.0 44.0 L 110.0 48.0 Q 110.0 54.0 104.0 54.0 L 24.0 54.0 Z" fill="#DB6A1F" stroke="none" />
+  <line x1="26.0" y1="44.0" x2="58.0" y2="44.0" fill="none" stroke="#FFC9A3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="16.0" y="36.0" width="96.0" height="20.0" rx="8.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="55.0" y="36.0" width="18.0" height="74.0" rx="3.0" fill="#E6A010" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_negado</title>
+  <g transform="translate(-9.66, -9.66) scale(1.1509)"><circle cx="64.0" cy="64.0" r="50.0" fill="#FFB3B8" stroke="none" />
+  <path d="M 32.0 53.8 A 41.0 41.0 0 0 1 57.9 29.1" fill="none" stroke="#FFB3B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="50.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="32.0" y="54.0" width="64.0" height="20.0" rx="9.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,14.5 108.5,19.4 113.5,22.0 108.5,24.6 106.0,29.5 103.5,24.6 98.5,22.0 103.5,19.4" fill="#FFB3B8" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="22.0" cy="104.0" r="4.0" fill="#FFE59A" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

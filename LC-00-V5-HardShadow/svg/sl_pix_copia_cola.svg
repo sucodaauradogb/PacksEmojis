@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_pix_copia_cola</title>
+  <g transform="translate(-13.64, -9.20) scale(1.1091)"><g transform="translate(6, 6)"><rect x="34.0" y="16.0" width="72.0" height="80.0" rx="10.0" fill="#1B2433" stroke="none" />
+  <path d="M 44.0 82.0 L 92.0 82.0 Q 94.0 82.0 94.0 80.0 L 94.0 26.0 L 104.0 26.0 L 104.0 86.0 Q 104.0 94.0 96.0 94.0 L 44.0 94.0 Z" fill="#1B2433" stroke="none" />
+  <line x1="46.0" y1="24.0" x2="74.2" y2="24.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="16.0" width="72.0" height="80.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="32.0" width="72.0" height="80.0" rx="10.0" fill="#1B2433" stroke="none" />
+  <path d="M 30.0 98.0 L 78.0 98.0 Q 80.0 98.0 80.0 96.0 L 80.0 42.0 L 90.0 42.0 L 90.0 102.0 Q 90.0 110.0 82.0 110.0 L 30.0 110.0 Z" fill="#1B2433" stroke="none" />
+  <line x1="32.0" y1="40.0" x2="60.2" y2="40.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="32.0" width="72.0" height="80.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 53.2 56.8 Q 56.0 54.0 58.8 56.8 L 71.2 69.2 Q 74.0 72.0 71.2 74.8 L 58.8 87.2 Q 56.0 90.0 53.2 87.2 L 40.8 74.8 Q 38.0 72.0 40.8 69.2 Z" fill="#1B2433" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#1B2433" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g><rect x="34.0" y="16.0" width="72.0" height="80.0" rx="10.0" fill="#2BC4E0" stroke="none" />
+  <path d="M 44.0 82.0 L 92.0 82.0 Q 94.0 82.0 94.0 80.0 L 94.0 26.0 L 104.0 26.0 L 104.0 86.0 Q 104.0 94.0 96.0 94.0 L 44.0 94.0 Z" fill="#1799B3" stroke="none" />
+  <line x1="46.0" y1="24.0" x2="74.2" y2="24.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="16.0" width="72.0" height="80.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="32.0" width="72.0" height="80.0" rx="10.0" fill="#FFFFFF" stroke="none" />
+  <path d="M 30.0 98.0 L 78.0 98.0 Q 80.0 98.0 80.0 96.0 L 80.0 42.0 L 90.0 42.0 L 90.0 102.0 Q 90.0 110.0 82.0 110.0 L 30.0 110.0 Z" fill="#C9D2E3" stroke="none" />
+  <line x1="32.0" y1="40.0" x2="60.2" y2="40.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="32.0" width="72.0" height="80.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 53.2 56.8 Q 56.0 54.0 58.8 56.8 L 71.2 69.2 Q 74.0 72.0 71.2 74.8 L 58.8 87.2 Q 56.0 90.0 53.2 87.2 L 40.8 74.8 Q 38.0 72.0 40.8 69.2 Z" fill="#2BC4E0" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

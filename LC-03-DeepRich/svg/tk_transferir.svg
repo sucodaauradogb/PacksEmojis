@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_transferir</title>
+  <g transform="translate(-11.21, -4.70) scale(1.1845)"><path d="M 20 88 L 48 88 L 76 40 L 96 40" fill="none" stroke="#1B2433" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20 88 L 48 88 L 76 40 L 96 40" fill="none" stroke="#9B6BFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="112.0,40.0 88.0,24.0 88.0,56.0" fill="#7447D6" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20 40 L 48 40 L 76 88 L 96 88" fill="none" stroke="#1B2433" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20 40 L 48 40 L 76 88 L 96 88" fill="none" stroke="#2BC4E0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="112.0,88.0 88.0,72.0 88.0,104.0" fill="#1799B3" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="22.0,11.5 24.2,15.8 28.5,18.0 24.2,20.2 22.0,24.5 19.8,20.2 15.5,18.0 19.8,15.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

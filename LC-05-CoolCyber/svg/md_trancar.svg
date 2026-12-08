@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_trancar</title>
+  <g transform="translate(-13.64, -2.55) scale(1.1091)"><path d="M 42 54 L 42 36 A 22 22 0 0 1 86 36 L 86 54" fill="none" stroke="#1B2433" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 42 54 L 42 36 A 22 22 0 0 1 86 36 L 86 54" fill="none" stroke="#C9D2E3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="26.0" y="52.0" width="76.0" height="60.0" rx="12.0" fill="#2BC4E0" stroke="none" />
+  <path d="M 38.0 98.0 L 88.0 98.0 Q 90.0 98.0 90.0 96.0 L 90.0 64.0 L 100.0 64.0 L 100.0 100.0 Q 100.0 110.0 90.0 110.0 L 38.0 110.0 Z" fill="#1799B3" stroke="none" />
+  <line x1="40.0" y1="60.0" x2="69.9" y2="60.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="26.0" y="52.0" width="76.0" height="60.0" rx="12.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="76.0" r="8.0" fill="#1B2433" stroke="none" />
+  <rect x="60.0" y="78.0" width="8.0" height="16.0" rx="3.0" fill="#1B2433" stroke="none" />
+  <polygon points="108.0,19.0 110.4,23.6 115.0,26.0 110.4,28.4 108.0,33.0 105.6,28.4 101.0,26.0 105.6,23.6" fill="#A5EBF7" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>
