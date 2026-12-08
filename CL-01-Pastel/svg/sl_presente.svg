@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_presente</title><defs><radialGradient id="CL_01_Pastel_sl_presente_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#FFC9A3" /><stop offset="100%" stop-color="#FF8A3D" /></radialGradient></defs><g transform="translate(-9.66, -15.42) scale(1.1509)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><circle cx="48.0" cy="28.0" r="12.0" fill="url(#CL_01_Pastel_sl_presente_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="80.0" cy="28.0" r="12.0" fill="url(#CL_01_Pastel_sl_presente_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22.0" y="52.0" width="84.0" height="58.0" rx="10.0" fill="url(#CL_01_Pastel_sl_presente_clay)" stroke="none" />
+  <line x1="34.0" y1="60.0" x2="66.0" y2="60.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="16.0" y="36.0" width="96.0" height="20.0" rx="8.0" fill="url(#CL_01_Pastel_sl_presente_clay)" stroke="none" />
+  <line x1="26.0" y1="44.0" x2="58.0" y2="44.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="55.0" y="36.0" width="18.0" height="74.0" rx="3.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

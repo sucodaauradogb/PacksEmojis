@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_excluir</title><g transform="translate(-18.35, -12.86) scale(1.2200)"><g transform="translate(3, 3)"><path d="M 30.6 49.6 Q 29.7 41.7 37.7 41.7 L 89.7 41.7 Q 97.7 41.7 96.8 49.6 L 90.6 101.8 Q 89.7 109.7 81.7 109.7 L 45.7 109.7 Q 37.7 109.7 36.8 101.8 Z" fill="#F25C66" stroke="none" />
+  <rect x="47.7" y="15.7" width="32.0" height="14.0" rx="6.0" fill="#C9D2E3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="21.7" y="27.7" width="84.0" height="14.0" rx="7.0" fill="#C9D2E3" stroke="none" />
+  </g><path d="M 30.2 49.2 Q 29.3 41.3 37.3 41.3 L 89.3 41.3 Q 97.3 41.3 96.4 49.2 L 90.2 101.4 Q 89.3 109.3 81.3 109.3 L 45.3 109.3 Q 37.3 109.3 36.4 101.4 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="51.3" y1="55.3" x2="53.3" y2="95.3" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="63.3" y1="55.3" x2="63.3" y2="95.3" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="75.3" y1="55.3" x2="73.3" y2="95.3" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="21.3" y="27.3" width="84.0" height="14.0" rx="7.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

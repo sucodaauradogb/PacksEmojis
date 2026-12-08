@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_automod</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><circle cx="64" cy="64" r="58" fill="#2BC4E0" /><path d="M 105 24 A 58 58 0 0 1 24 105 A 64 64 0 0 0 105 24 Z" fill="#1799B3" /><g transform="translate(27, 27) scale(0.58)"><circle cx="64.0" cy="18.0" r="7.0" fill="#2BC4E0" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="14.0" y="54.0" width="14.0" height="28.0" rx="6.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="100.0" y="54.0" width="14.0" height="28.0" rx="6.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="32.0" width="80.0" height="74.0" rx="16.0" fill="#FFFFFF" stroke="none" />
+  <rect x="34.0" y="48.0" width="60.0" height="28.0" rx="10.0" fill="#FFFFFF" stroke="none" />
+  <circle cx="49.0" cy="62.0" r="7.0" fill="#FFFFFF" stroke="none" />
+  <circle cx="79.0" cy="62.0" r="7.0" fill="#FFFFFF" stroke="none" />
+  <line x1="48.0" y1="90.0" x2="80.0" y2="90.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

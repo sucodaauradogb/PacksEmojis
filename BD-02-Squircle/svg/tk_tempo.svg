@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_tempo</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><rect x="6" y="6" width="116" height="116" rx="28" fill="#FFC53D" /><line x1="32" y1="16" x2="80" y2="16" stroke="#FFE59A" stroke-width="6" stroke-linecap="round" /><g transform="translate(27, 27) scale(0.58)"><circle cx="32.0" cy="28.0" r="12.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="96.0" cy="28.0" r="12.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="66.0" r="40.0" fill="#FFFFFF" stroke="none" />
+  <circle cx="64.0" cy="66.0" r="28.0" fill="#FFC53D" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

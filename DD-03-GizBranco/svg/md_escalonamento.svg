@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_escalonamento</title><g transform="translate(-14.61, -12.09) scale(1.2577)"><rect x="17.0" y="77.0" width="22.0" height="30.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="47.0" y="59.0" width="22.0" height="48.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="77.0" y="39.0" width="22.0" height="68.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 21.0 63.0 L 53.0 43.0 L 71.0 49.0 L 101.0 19.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,14.0 88.0,18.0 104.0,34.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="16.8" y="76.8" width="22.0" height="30.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="46.8" y="58.8" width="22.0" height="48.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="76.8" y="38.8" width="22.0" height="68.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20.8 62.8 L 52.8 42.8 L 70.8 48.8 L 100.8 18.8" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,14.0 88.0,18.0 104.0,34.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cliente</title><g transform="translate(-14.34, -14.94) scale(1.1961)"><g transform="translate(3, 3)"><circle cx="63.6" cy="41.6" r="22.0" fill="#2BC4E0" stroke="none" />
+  <path d="M 21.6 107.6 Q 21.6 71.6 63.6 71.6 Q 105.6 71.6 105.6 107.6 Q 105.6 113.6 97.6 113.6 L 29.6 113.6 Q 21.6 113.6 21.6 107.6 Z" fill="#2BC4E0" stroke="none" />
+  </g><circle cx="63.1" cy="41.1" r="22.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 21.1 107.1 Q 21.1 71.1 63.1 71.1 Q 105.1 71.1 105.1 107.1 Q 105.1 113.1 97.1 113.1 L 29.1 113.1 Q 21.1 113.1 21.1 107.1 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 49.1 73.1 L 63.1 87.1 L 77.1 73.1" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,17.0 106.4,21.6 111.0,24.0 106.4,26.4 104.0,31.0 101.6,26.4 97.0,24.0 101.6,21.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

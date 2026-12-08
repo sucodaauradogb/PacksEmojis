@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_bloqueado</title><g transform="translate(-16.92, -16.92) scale(1.2449)"><g transform="translate(3, 3)"><circle cx="63.2" cy="41.2" r="14.0" fill="#C9D2E3" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 41.2 91.2 Q 41.2 63.2 63.2 63.2 Q 85.2 63.2 85.2 91.2 Z" fill="#C9D2E3" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g><circle cx="65.1" cy="65.1" r="46.0" fill="none" stroke="#F25C66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="33.1" y1="33.1" x2="97.1" y2="97.1" fill="none" stroke="#F25C66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_prioridade_baixa</title><defs><radialGradient id="CL_01_Pastel_tk_prioridade_baixa_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#BBCBFF" /><stop offset="100%" stop-color="#5B7CFA" /></radialGradient></defs><g transform="translate(-9.66, -15.42) scale(1.1509)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><circle cx="64.0" cy="64.0" r="48.0" fill="url(#CL_01_Pastel_tk_prioridade_baixa_clay)" stroke="none" />
+  <path d="M 33.6 54.2 A 39.0 39.0 0 0 1 58.1 30.9" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 40 54 L 64 78 L 88 54" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

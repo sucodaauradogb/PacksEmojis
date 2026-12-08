@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carteira</title><defs><radialGradient id="CL_03_Escuro_sl_carteira_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FF8A3D" /><stop offset="55%" stop-color="#DB6A1F" /><stop offset="100%" stop-color="#1B2433" /></radialGradient></defs><g transform="translate(-19.88, -31.31) scale(1.2708)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="url(#CL_03_Escuro_sl_carteira_clay)" stroke="none" />
+  <line x1="34.0" y1="36.0" x2="66.0" y2="36.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="url(#CL_03_Escuro_sl_carteira_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="86.0" cy="65.0" r="5.0" fill="url(#CL_03_Escuro_sl_carteira_clay)" stroke="none" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

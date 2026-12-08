@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_arquivado</title><defs><radialGradient id="CL_02_Vivo_tk_arquivado_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#D6C2FF" /><stop offset="55%" stop-color="#9B6BFF" /><stop offset="100%" stop-color="#7447D6" /></radialGradient></defs><g transform="translate(-14.08, -23.84) scale(1.2200)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="22.0" y="42.0" width="84.0" height="68.0" rx="10.0" fill="url(#CL_02_Vivo_tk_arquivado_clay)" stroke="none" />
+  <line x1="34.0" y1="50.0" x2="66.0" y2="50.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="14.0" y="22.0" width="100.0" height="24.0" rx="8.0" fill="url(#CL_02_Vivo_tk_arquivado_clay)" stroke="none" />
+  <line x1="24.0" y1="30.0" x2="56.0" y2="30.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="46.0" y="62.0" width="36.0" height="14.0" rx="5.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

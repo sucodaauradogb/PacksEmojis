@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_confirmar</title><g transform="translate(-9.99, -6.04) scale(1.1296)"><g transform="translate(3, 3)"><rect x="16.9" y="16.9" width="96.0" height="96.0" rx="20.0" fill="#35C98A" stroke="none" />
+  </g><rect x="16.4" y="16.4" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38.4 64.4 L 55.4 81.4 L 92.4 43.4" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,10.5 110.5,15.4 115.5,18.0 110.5,20.6 108.0,25.5 105.5,20.6 100.5,18.0 105.5,15.4" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

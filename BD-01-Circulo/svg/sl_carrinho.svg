@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><circle cx="64" cy="64" r="58" fill="#FFC53D" /><path d="M 105 24 A 58 58 0 0 1 24 105 A 64 64 0 0 0 105 24 Z" fill="#E6A010" /><g transform="translate(27, 27) scale(0.58)"><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#FFFFFF" stroke="none" />
+  <line x1="55.0" y1="46.0" x2="58.0" y2="70.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="73.0" y1="46.0" x2="73.0" y2="70.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="91.0" y1="46.0" x2="88.0" y2="70.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#FFFFFF" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#FFFFFF" stroke="none" />
+  <line x1="12.0" y1="48.0" x2="22.0" y2="48.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="16.0" y1="60.0" x2="24.0" y2="60.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_parceria</title><defs><radialGradient id="CL_03_Escuro_tk_cat_parceria_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#9B6BFF" /><stop offset="55%" stop-color="#7447D6" /><stop offset="100%" stop-color="#1B2433" /></radialGradient></defs><g transform="translate(-14.08, -31.16) scale(1.2200)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="14.0" y="40.0" width="56.0" height="36.0" rx="14.0" fill="url(#CL_03_Escuro_tk_cat_parceria_clay)" stroke="none" />
+  <line x1="30.0" y1="48.0" x2="51.5" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <rect x="58.0" y="40.0" width="56.0" height="36.0" rx="14.0" fill="url(#CL_03_Escuro_tk_cat_parceria_clay)" stroke="none" />
+  <line x1="74.0" y1="48.0" x2="95.5" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <rect x="48.0" y="46.0" width="32.0" height="36.0" rx="12.0" fill="url(#CL_03_Escuro_tk_cat_parceria_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="56.0" y1="56.0" x2="72.0" y2="56.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="56.0" y1="68.0" x2="72.0" y2="68.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

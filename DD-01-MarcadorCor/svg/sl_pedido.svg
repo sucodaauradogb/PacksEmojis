@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_pedido</title><g transform="translate(-22.88, -13.02) scale(1.2323)"><g transform="translate(3, 3)"><path d="M 27.1 23.1 Q 27.1 17.1 33.1 17.1 L 97.1 17.1 Q 103.1 17.1 103.1 23.1 L 103.1 109.1 L 91.1 101.1 L 79.1 109.1 L 65.1 101.1 L 51.1 109.1 L 39.1 101.1 L 27.1 109.1 Z" fill="#FFFFFF" stroke="none" />
+  <path d="M 87.1 17.1 L 103.1 17.1 L 103.1 109.1 L 91.1 101.1 L 87.1 104.1 Z" fill="#F2F5FA" stroke="none" />
+  </g><path d="M 26.7 22.7 Q 26.7 16.7 32.7 16.7 L 96.7 16.7 Q 102.7 16.7 102.7 22.7 L 102.7 108.7 L 90.7 100.7 L 78.7 108.7 L 64.7 100.7 L 50.7 108.7 L 38.7 100.7 L 26.7 108.7 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="38.7" y="28.7" width="52.0" height="12.0" rx="5.0" fill="#35C98A" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.7" y1="54.7" x2="88.7" y2="54.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.7" y1="70.7" x2="88.7" y2="70.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.7" y1="86.7" x2="68.7" y2="86.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

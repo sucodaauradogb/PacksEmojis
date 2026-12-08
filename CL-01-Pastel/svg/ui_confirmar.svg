@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_confirmar</title><defs><radialGradient id="CL_01_Pastel_ui_confirmar_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#A6F0CC" /><stop offset="100%" stop-color="#35C98A" /></radialGradient></defs><g transform="translate(-9.66, -15.42) scale(1.1509)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="16.0" y="16.0" width="96.0" height="96.0" rx="20.0" fill="url(#CL_01_Pastel_ui_confirmar_clay)" stroke="none" />
+  <line x1="38.0" y1="24.0" x2="70.0" y2="24.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 38 66 L 55 83 L 92 45" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 64 L 55 81 L 92 43" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

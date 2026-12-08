@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_mensagem</title><g transform="translate(-13.58, -7.66) scale(1.1845)"><g transform="translate(3, 3)"><path d="M 29.1 23.1 L 101.1 23.1 Q 113.1 23.1 113.1 35.1 L 113.1 79.1 Q 113.1 91.1 101.1 91.1 L 53.1 91.1 L 29.1 109.1 L 33.1 91.1 L 29.1 91.1 Q 17.1 91.1 17.1 79.1 L 17.1 35.1 Q 17.1 23.1 29.1 23.1 Z" fill="#9B6BFF" stroke="none" />
+  </g><path d="M 28.7 22.7 L 100.7 22.7 Q 112.7 22.7 112.7 34.7 L 112.7 78.7 Q 112.7 90.7 100.7 90.7 L 52.7 90.7 L 28.7 108.7 L 32.7 90.7 L 28.7 90.7 Q 16.7 90.7 16.7 78.7 L 16.7 34.7 Q 16.7 22.7 28.7 22.7 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="44.7" cy="56.7" r="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.7" cy="56.7" r="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="84.7" cy="56.7" r="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

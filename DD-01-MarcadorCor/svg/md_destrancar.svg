@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_destrancar</title><g transform="translate(-7.83, -7.26) scale(1.1402)"><g transform="translate(3, 3)"><rect x="20.4" y="52.4" width="76.0" height="60.0" rx="12.0" fill="#35C98A" stroke="none" />
+  <circle cx="58.4" cy="76.4" r="8.0" fill="#1B2433" stroke="none" />
+  <rect x="54.4" y="78.4" width="8.0" height="16.0" rx="3.0" fill="#1B2433" stroke="none" />
+  </g><path d="M 70 54 L 70 32 A 20 20 0 0 1 110 32 L 110 42" fill="none" stroke="#C9D2E3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="19.9" y="51.9" width="76.0" height="60.0" rx="12.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="22.0,19.0 24.4,23.6 29.0,26.0 24.4,28.4 22.0,33.0 19.6,28.4 15.0,26.0 19.6,23.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="105.9" cy="97.9" r="3.5" fill="#A6F0CC" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

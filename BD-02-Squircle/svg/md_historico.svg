@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_historico</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><rect x="6" y="6" width="116" height="116" rx="28" fill="#FFC53D" /><line x1="32" y1="16" x2="80" y2="16" stroke="#FFE59A" stroke-width="6" stroke-linecap="round" /><g transform="translate(27, 27) scale(0.58)"><rect x="26.0" y="24.0" width="76.0" height="80.0" rx="8.0" fill="#FFFFFF" stroke="none" />
+  <rect x="18.0" y="16.0" width="84.0" height="16.0" rx="8.0" fill="#FFFFFF" stroke="none" />
+  <rect x="26.0" y="96.0" width="84.0" height="16.0" rx="8.0" fill="#FFFFFF" stroke="none" />
+  <line x1="42.0" y1="48.0" x2="86.0" y2="48.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="64.0" x2="86.0" y2="64.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="80.0" x2="70.0" y2="80.0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

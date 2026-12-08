@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_expirado</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><circle cx="64" cy="64" r="58" fill="#F25C66" /><path d="M 105 24 A 58 58 0 0 1 24 105 A 64 64 0 0 0 105 24 Z" fill="#CC3A47" /><g transform="translate(27, 27) scale(0.58)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#F25C66" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 96 Q 64 68 90 96 Z" fill="#F25C66" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="#FFFFFF" stroke="none" />
+  <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="#FFFFFF" stroke="none" />
+  </g></g></svg>

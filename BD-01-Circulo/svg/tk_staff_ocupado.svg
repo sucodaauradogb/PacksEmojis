@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_staff_ocupado</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><circle cx="64" cy="64" r="58" fill="#9B6BFF" /><path d="M 105 24 A 58 58 0 0 1 24 105 A 64 64 0 0 0 105 24 Z" fill="#7447D6" /><g transform="translate(27, 27) scale(0.58)"><circle cx="54.0" cy="42.0" r="20.0" fill="#FFFFFF" stroke="none" />
+  <path d="M 18 106 Q 18 70 54 70 Q 86 70 90 100 L 82 110 L 26 110 Q 18 110 18 106 Z" fill="#FFFFFF" stroke="none" />
+  <circle cx="90.0" cy="88.0" r="22.0" fill="#FFFFFF" stroke="none" />
+  <line x1="79.0" y1="88.0" x2="101.0" y2="88.0" fill="none" stroke="#9B6BFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+</g></g></svg>

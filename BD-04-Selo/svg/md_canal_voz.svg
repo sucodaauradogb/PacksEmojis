@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_voz</title><g transform="translate(1.03, 1.03) scale(0.9839)"><polygon points="64.0,5.0 75.3,14.3 89.6,10.8 95.8,24.1 110.1,27.2 109.9,41.9 121.5,50.9 115.0,64.0 121.5,77.1 109.9,86.1 110.1,100.8 95.8,103.9 89.6,117.2 75.3,113.7 64.0,123.0 52.7,113.7 38.4,117.2 32.2,103.9 17.9,100.8 18.1,86.1 6.5,77.1 13.0,64.0 6.5,50.9 18.1,41.9 17.9,27.2 32.2,24.1 38.4,10.8 52.7,14.3" fill="#2BC4E0" stroke="#1B2433" stroke-width="5" stroke-linejoin="round" /><circle cx="64" cy="64" r="44" fill="none" stroke="#FFFFFF" stroke-width="2.5" /><g transform="translate(27, 27) scale(0.58)"><rect x="44.0" y="16.0" width="40.0" height="56.0" rx="20.0" fill="#FFFFFF" stroke="none" />
+  <line x1="52.0" y1="34.0" x2="76.0" y2="34.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="52.0" y1="46.0" x2="76.0" y2="46.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="52.0" y1="58.0" x2="76.0" y2="58.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="40.0" y="104.0" width="48.0" height="12.0" rx="6.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_nota_interna</title><g transform="translate(-10.94, -9.78) scale(1.1619)"><g transform="translate(3, 3)"><rect x="22.2" y="24.2" width="84.0" height="88.0" rx="10.0" fill="#FFC53D" stroke="none" />
+  <rect x="22.2" y="24.2" width="84.0" height="22.0" rx="8.0" fill="#9B6BFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g><rect x="21.7" y="23.7" width="84.0" height="88.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="39.7" y1="13.7" x2="39.7" y2="31.7" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="63.7" y1="13.7" x2="63.7" y2="31.7" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="87.7" y1="13.7" x2="87.7" y2="31.7" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="37.7" y1="63.7" x2="89.7" y2="63.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="37.7" y1="79.7" x2="89.7" y2="79.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="37.7" y1="95.7" x2="69.7" y2="95.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

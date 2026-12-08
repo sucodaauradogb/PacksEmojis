@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_sla_atrasado</title><defs><radialGradient id="CL_01_Pastel_tk_sla_atrasado_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#A5EBF7" /><stop offset="100%" stop-color="#2BC4E0" /></radialGradient></defs><g transform="translate(-6.98, -10.31) scale(1.1091)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="52.0" y="12.0" width="24.0" height="12.0" rx="4.0" fill="url(#CL_01_Pastel_tk_sla_atrasado_clay)" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="68.0" r="44.0" fill="url(#CL_01_Pastel_tk_sla_atrasado_clay)" stroke="none" />
+  <path d="M 36.7 59.2 A 35.0 35.0 0 0 1 58.8 38.2" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <circle cx="64.0" cy="68.0" r="32.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="59.0" y="46.0" width="10.0" height="26.0" rx="5.0" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="84.0" r="5.5" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /><rect x="59" y="44" width="10" height="28" rx="5" fill="#F25C66" /><circle cx="64" cy="84" r="5.5" fill="#F25C66" /></g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_promocao</title><g transform="translate(-18.57, -10.56) scale(1.2323)"><g transform="translate(3, 3)"><path d="M 24.7 104.9 Q 19.1 107.1 21.3 101.5 L 40.9 50.7 Q 43.1 45.1 47.3 49.3 L 76.9 78.9 Q 81.1 83.1 75.5 85.3 Z" fill="#FF8A3D" stroke="none" />
+  </g><path d="M 26.7 106.9 Q 21.1 109.1 23.3 103.5 L 42.9 52.7 Q 45.1 47.1 49.3 51.3 L 78.9 80.9 Q 83.1 85.1 77.5 87.3 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="39.1" y1="63.1" x2="67.1" y2="91.1" fill="none" stroke="#FFC53D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="90.0,23.0 93.7,30.3 101.0,34.0 93.7,37.7 90.0,45.0 86.3,37.7 79.0,34.0 86.3,30.3" fill="#FFC53D" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="60.0,17.0 62.4,21.6 67.0,24.0 62.4,26.4 60.0,31.0 57.6,26.4 53.0,24.0 57.6,21.6" fill="#FF74B1" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="107.1" cy="63.1" r="5.0" fill="#35C98A" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="83.1" cy="17.1" r="4.0" fill="#2BC4E0" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

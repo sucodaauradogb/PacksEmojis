@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_bug</title><defs><radialGradient id="CL_02_Vivo_tk_cat_bug_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#A6F0CC" /><stop offset="55%" stop-color="#35C98A" /><stop offset="100%" stop-color="#1F9E69" /></radialGradient></defs><g transform="translate(-14.08, -23.84) scale(1.2200)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><circle cx="64.0" cy="68.0" r="34.0" fill="url(#CL_02_Vivo_tk_cat_bug_clay)" stroke="none" />
+  <path d="M 44.5 61.8 A 25.0 25.0 0 0 1 60.2 46.8" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <circle cx="64.0" cy="38.0" r="16.0" fill="url(#CL_02_Vivo_tk_cat_bug_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="64.0" y1="52.0" x2="64.0" y2="100.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

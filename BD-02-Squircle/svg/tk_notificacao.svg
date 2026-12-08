@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_notificacao</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><rect x="6" y="6" width="116" height="116" rx="28" fill="#FFC53D" /><line x1="32" y1="16" x2="80" y2="16" stroke="#FFE59A" stroke-width="6" stroke-linecap="round" /><g transform="translate(27, 27) scale(0.58)"><circle cx="64.0" cy="102.0" r="11.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 20 Q 94 20 94 56 L 106 86 Q 108 92 100 92 L 28 92 Q 20 92 22 86 L 34 56 Q 34 20 64 20 Z" fill="#FFFFFF" stroke="none" />
+  <circle cx="64.0" cy="18.0" r="6.0" fill="#FFC53D" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 18 44 A 24 24 0 0 1 28 24" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 110 44 A 24 24 0 0 0 100 24" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g></g></svg>

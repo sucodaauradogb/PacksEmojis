@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_caso</title><defs><radialGradient id="CL_02_Vivo_md_caso_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#BBCBFF" /><stop offset="55%" stop-color="#5B7CFA" /><stop offset="100%" stop-color="#3F5BD6" /></radialGradient></defs><g transform="translate(-14.08, -23.84) scale(1.2200)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="url(#CL_02_Vivo_md_caso_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="26.0" y="36.0" width="76.0" height="20.0" rx="4.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="url(#CL_02_Vivo_md_caso_clay)" stroke="none" />
+  <line x1="30.0" y1="52.0" x2="62.0" y2="52.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="34.0" y="64.0" width="36.0" height="10.0" rx="4.0" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

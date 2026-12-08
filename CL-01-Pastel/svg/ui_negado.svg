@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_negado</title><defs><radialGradient id="CL_01_Pastel_ui_negado_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#FFB3B8" /><stop offset="100%" stop-color="#F25C66" /></radialGradient></defs><g transform="translate(-8.30, -12.81) scale(1.1296)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><circle cx="64.0" cy="64.0" r="50.0" fill="url(#CL_01_Pastel_ui_negado_clay)" stroke="none" />
+  <path d="M 32.0 53.8 A 41.0 41.0 0 0 1 57.9 29.1" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="32.0" y="54.0" width="64.0" height="20.0" rx="9.0" fill="#FFFFFF" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_qr_code</title><g transform="translate(-9.54, -9.54) scale(1.1402)"><g transform="translate(3, 3)"><rect x="30.9" y="14.9" width="68.0" height="100.0" rx="14.0" fill="#5B7CFA" stroke="none" />
+  <rect x="46.9" y="34.9" width="14.0" height="14.0" rx="3.0" fill="#1B2433" stroke="none" />
+  <rect x="68.9" y="34.9" width="14.0" height="14.0" rx="3.0" fill="#1B2433" stroke="none" />
+  <rect x="46.9" y="56.9" width="14.0" height="14.0" rx="3.0" fill="#1B2433" stroke="none" />
+  </g><rect x="30.4" y="14.4" width="68.0" height="100.0" rx="14.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="38.4" y="24.4" width="52.0" height="74.0" rx="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="68.4" y="56.4" width="14.0" height="14.0" rx="3.0" fill="#2BC4E0" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.4" cy="106.4" r="3.5" fill="#FFFFFF" stroke="none" />
+</g></svg>

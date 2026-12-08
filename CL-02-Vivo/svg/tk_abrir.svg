@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_abrir</title><defs><radialGradient id="CL_02_Vivo_tk_abrir_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#D6C2FF" /><stop offset="55%" stop-color="#9B6BFF" /><stop offset="100%" stop-color="#7447D6" /></radialGradient></defs><g transform="translate(-9.66, -15.42) scale(1.1509)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" fill="url(#CL_02_Vivo_tk_abrir_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="url(#CL_02_Vivo_tk_abrir_clay)" stroke="none" />
+  <rect x="34.0" y="30.0" width="60.0" height="12.0" rx="4.0" fill="url(#CL_02_Vivo_tk_abrir_clay)" stroke="none" />
+  <line x1="42.0" y1="46.0" x2="86.0" y2="46.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="57.0" x2="72.0" y2="57.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 18 52 L 64 80 L 110 52 L 110 104 Q 110 112 102 112 L 26 112 Q 18 112 18 104 Z" fill="url(#CL_02_Vivo_tk_abrir_clay)" stroke="none" />
+  <line x1="25.0" y1="62.0" x2="25.0" y2="98.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="22.0" y1="108.0" x2="48.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="106.0" y1="108.0" x2="80.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

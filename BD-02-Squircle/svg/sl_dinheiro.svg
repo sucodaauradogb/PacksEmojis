@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_dinheiro</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><rect x="6" y="6" width="116" height="116" rx="28" fill="#35C98A" /><line x1="32" y1="16" x2="80" y2="16" stroke="#A6F0CC" stroke-width="6" stroke-linecap="round" /><g transform="translate(27, 27) scale(0.58)"><rect x="20.0" y="44.0" width="92.0" height="54.0" rx="10.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="14.0" y="32.0" width="92.0" height="54.0" rx="10.0" fill="#FFFFFF" stroke="none" />
+  <rect x="48.0" y="32.0" width="24.0" height="54.0" rx="4.0" fill="#35C98A" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="60.0" cy="59.0" r="8.0" fill="#35C98A" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

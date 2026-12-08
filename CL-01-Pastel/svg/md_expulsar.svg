@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_expulsar</title><defs><radialGradient id="CL_01_Pastel_md_expulsar_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#FFC9A3" /><stop offset="100%" stop-color="#FF8A3D" /></radialGradient></defs><g transform="translate(-25.06, -23.84) scale(1.2200)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="url(#CL_01_Pastel_md_expulsar_clay)" stroke="none" />
+  <rect x="24.0" y="94.0" width="88.0" height="16.0" rx="6.0" fill="url(#CL_01_Pastel_md_expulsar_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="34.0" y1="32.0" x2="34.0" y2="72.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="52.0" y1="40.0" x2="62.0" y2="40.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="52.0" y1="54.0" x2="62.0" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="106.0" y1="52.0" x2="118.0" y2="46.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="108.0" y1="66.0" x2="120.0" y2="66.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_texto</title><g transform="translate(-13.75, -11.95) scale(1.1961)"><g transform="translate(3, 3)"><path d="M 22.2 40.2 L 106.2 40.2 Q 112.2 40.2 112.2 48.2 Q 112.2 56.2 106.2 56.2 L 22.2 56.2 Q 16.2 56.2 16.2 48.2 Q 16.2 40.2 22.2 40.2 Z" fill="#5B7CFA" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22.2 72.2 L 106.2 72.2 Q 112.2 72.2 112.2 80.2 Q 112.2 88.2 106.2 88.2 L 22.2 88.2 Q 16.2 88.2 16.2 80.2 Q 16.2 72.2 22.2 72.2 Z" fill="#5B7CFA" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 44.2 18.2 L 60.2 18.2 L 52.2 110.2 L 36.2 110.2 Z" fill="#5B7CFA" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 76.2 18.2 L 92.2 18.2 L 84.2 110.2 L 68.2 110.2 Z" fill="#5B7CFA" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22.2 40.2 L 106.2 40.2 Q 112.2 40.2 112.2 48.2 Q 112.2 56.2 106.2 56.2 L 22.2 56.2 Q 16.2 56.2 16.2 48.2 Q 16.2 40.2 22.2 40.2 Z" fill="#5B7CFA" stroke="none" />
+  <path d="M 22.2 72.2 L 106.2 72.2 Q 112.2 72.2 112.2 80.2 Q 112.2 88.2 106.2 88.2 L 22.2 88.2 Q 16.2 88.2 16.2 80.2 Q 16.2 72.2 22.2 72.2 Z" fill="#5B7CFA" stroke="none" />
+  <path d="M 44.2 18.2 L 60.2 18.2 L 52.2 110.2 L 36.2 110.2 Z" fill="#5B7CFA" stroke="none" />
+  <path d="M 76.2 18.2 L 92.2 18.2 L 84.2 110.2 L 68.2 110.2 Z" fill="#5B7CFA" stroke="none" />
+  </g><polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="19.7" cy="103.7" r="4.0" fill="#BBCBFF" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

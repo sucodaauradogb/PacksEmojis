@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_timeout</title><g transform="translate(-10.16, -10.75) scale(1.1961)"><g transform="translate(3, 3)"><path d="M 18.2 48.2 L 38.2 48.2 L 66.2 24.2 L 66.2 104.2 L 38.2 80.2 L 18.2 80.2 Q 14.2 80.2 14.2 74.2 L 14.2 54.2 Q 14.2 48.2 18.2 48.2 Z" fill="#5B7CFA" stroke="none" />
+  </g><path d="M 17.7 47.7 L 37.7 47.7 L 65.7 23.7 L 65.7 103.7 L 37.7 79.7 L 17.7 79.7 Q 13.7 79.7 13.7 73.7 L 13.7 53.7 Q 13.7 47.7 17.7 47.7 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="37.7" y1="49.7" x2="37.7" y2="77.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="81.7" y1="45.7" x2="109.7" y2="81.7" fill="none" stroke="#F25C66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="109.7" y1="45.7" x2="81.7" y2="81.7" fill="none" stroke="#F25C66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="95.7" cy="23.7" r="3.5" fill="#FFB3B8" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

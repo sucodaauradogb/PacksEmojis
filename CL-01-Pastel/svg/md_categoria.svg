@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_categoria</title><defs><radialGradient id="CL_01_Pastel_md_categoria_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#BBCBFF" /><stop offset="100%" stop-color="#5B7CFA" /></radialGradient></defs><g transform="translate(-12.55, -20.92) scale(1.1961)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="28.0" y="20.0" width="72.0" height="26.0" rx="8.0" fill="url(#CL_01_Pastel_md_categoria_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22.0" y="34.0" width="84.0" height="28.0" rx="8.0" fill="url(#CL_01_Pastel_md_categoria_clay)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="16.0" y="48.0" width="96.0" height="62.0" rx="10.0" fill="url(#CL_01_Pastel_md_categoria_clay)" stroke="none" />
+  <line x1="28.0" y1="56.0" x2="60.0" y2="56.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="44.0" y="70.0" width="40.0" height="14.0" rx="5.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_historico</title><g transform="translate(-14.17, -12.40) scale(1.1845)"><g transform="translate(3, 3)"><rect x="26.2" y="24.2" width="76.0" height="80.0" rx="8.0" fill="#FFC53D" stroke="none" />
+  <rect x="18.2" y="16.2" width="84.0" height="16.0" rx="8.0" fill="#C9D2E3" stroke="none" />
+  <rect x="26.2" y="96.2" width="84.0" height="16.0" rx="8.0" fill="#C9D2E3" stroke="none" />
+  </g><rect x="25.7" y="23.7" width="76.0" height="80.0" rx="8.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="17.7" y="15.7" width="84.0" height="16.0" rx="8.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="25.7" y="95.7" width="84.0" height="16.0" rx="8.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="41.7" y1="47.7" x2="85.7" y2="47.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="41.7" y1="63.7" x2="85.7" y2="63.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="41.7" y1="79.7" x2="69.7" y2="79.7" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,37.5 110.2,41.8 114.5,44.0 110.2,46.2 108.0,50.5 105.8,46.2 101.5,44.0 105.8,41.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

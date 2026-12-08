@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_fila</title><defs><radialGradient id="CL_01_Pastel_tk_fila_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="55%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#9B6BFF" /></radialGradient></defs><g transform="translate(-12.55, -20.92) scale(1.1961)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="18.0" y="20.0" width="92.0" height="24.0" rx="8.0" fill="url(#CL_01_Pastel_tk_fila_clay)" stroke="none" />
+  <line x1="28.0" y1="28.0" x2="60.0" y2="28.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="46.0" y1="32.0" x2="94.0" y2="32.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="18.0" y="52.0" width="92.0" height="24.0" rx="8.0" fill="url(#CL_01_Pastel_tk_fila_clay)" stroke="none" />
+  <line x1="28.0" y1="60.0" x2="60.0" y2="60.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="46.0" y1="64.0" x2="94.0" y2="64.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="18.0" y="84.0" width="92.0" height="24.0" rx="8.0" fill="url(#CL_01_Pastel_tk_fila_clay)" stroke="none" />
+  <line x1="28.0" y1="92.0" x2="60.0" y2="92.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="46.0" y1="96.0" x2="86.0" y2="96.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

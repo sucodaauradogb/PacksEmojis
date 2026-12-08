@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho_cheio</title><defs><radialGradient id="CL_03_Escuro_sl_carrinho_cheio_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FF8A3D" /><stop offset="55%" stop-color="#DB6A1F" /><stop offset="100%" stop-color="#1B2433" /></radialGradient></defs><g transform="translate(-20.87, -39.43) scale(1.3261)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="url(#CL_03_Escuro_sl_carrinho_cheio_clay)" stroke="none" />
+  <line x1="56.0" y1="42.0" x2="81.7" y2="42.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="url(#CL_03_Escuro_sl_carrinho_cheio_clay)" stroke="none" />
+  <line x1="30.0" y1="54.0" x2="52.4" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>

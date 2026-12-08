@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_tempo</title><g transform="translate(-22.52, -19.41) scale(1.2449)"><g transform="translate(3, 3)"><circle cx="31.1" cy="27.1" r="12.0" fill="#FFC53D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="95.1" cy="27.1" r="12.0" fill="#FFC53D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="63.1" cy="65.1" r="40.0" fill="#2BC4E0" stroke="none" />
+  </g><line x1="39.0" y1="99.0" x2="29.0" y2="113.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="91.0" y1="99.0" x2="101.0" y2="113.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="65.0" cy="67.0" r="40.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="65.0" cy="67.0" r="28.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="65.0" y1="67.0" x2="65.0" y2="49.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="65.0" y1="67.0" x2="79.0" y2="73.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="65.0" cy="67.0" r="4.0" fill="#1B2433" stroke="none" />
+  <polygon points="108.0,39.5 110.2,43.8 114.5,46.0 110.2,48.2 108.0,52.5 105.8,48.2 101.5,46.0 105.8,43.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

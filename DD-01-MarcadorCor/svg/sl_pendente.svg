@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_pendente</title><g transform="translate(-15.99, -10.81) scale(1.1509)"><g transform="translate(3, 3)"><path d="M 30.9 22.9 L 94.9 22.9 L 94.9 34.9 Q 94.9 52.9 70.9 62.9 Q 94.9 72.9 94.9 90.9 L 94.9 102.9 L 30.9 102.9 L 30.9 90.9 Q 30.9 72.9 54.9 62.9 Q 30.9 52.9 30.9 34.9 Z" fill="#FFE59A" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22.9" y="12.9" width="80.0" height="14.0" rx="6.0" fill="#FF8A3D" stroke="none" />
+  <rect x="22.9" y="98.9" width="80.0" height="14.0" rx="6.0" fill="#FF8A3D" stroke="none" />
+  </g><path d="M 42.8 40.8 L 86.8 40.8 Q 82.8 54.8 64.8 58.8 Q 46.8 54.8 42.8 40.8 Z" fill="#FF8A3D" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 40.8 96.8 Q 64.8 76.8 88.8 96.8 Z" fill="#FF8A3D" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.8" y="14.8" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.8" y="100.8" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,39.5 110.2,43.8 114.5,46.0 110.2,48.2 108.0,52.5 105.8,48.2 101.5,46.0 105.8,43.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_grafico</title><g transform="translate(-20.36, -20.36) scale(1.2979)"><g transform="translate(3, 3)" /><line x1="20.6" y1="20.6" x2="20.6" y2="108.6" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="20.6" y1="108.6" x2="108.6" y2="108.6" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 26.6 92.6 L 54.6 64.6 L 74.6 74.6 L 104.6 32.6" fill="none" stroke="#35C98A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="110.0,22.0 88.0,28.0 106.0,46.0" fill="#35C98A" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="38.0,25.0 40.4,29.6 45.0,32.0 40.4,34.4 38.0,39.0 35.6,34.4 31.0,32.0 35.6,29.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

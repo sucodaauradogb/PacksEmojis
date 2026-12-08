@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_nota</title><g transform="translate(-12.55, -7.76) scale(1.1961)"><g transform="translate(3, 3)"><rect x="17.5" y="19.5" width="74.0" height="88.0" rx="10.0" fill="#FFC53D" stroke="none" />
+  <path d="M 93.3 32.8 Q 95.5 29.5 98.3 32.3 L 108.7 42.7 Q 111.5 45.5 109.1 48.7 L 77.9 90.3 Q 75.5 93.5 71.6 94.4 L 61.4 96.6 Q 57.5 97.5 58.4 93.6 L 60.6 83.4 Q 61.5 79.5 63.7 76.2 Z" fill="#FF8A3D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g><rect x="17.0" y="19.0" width="74.0" height="88.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="31.0" y1="41.0" x2="67.0" y2="41.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="31.0" y1="57.0" x2="61.0" y2="57.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="31.0" y1="73.0" x2="53.0" y2="73.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="87.0" y1="41.0" x2="99.0" y2="53.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,11.5 106.2,15.8 110.5,18.0 106.2,20.2 104.0,24.5 101.8,20.2 97.5,18.0 101.8,15.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

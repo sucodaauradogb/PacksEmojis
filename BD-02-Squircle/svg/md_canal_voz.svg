@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_voz</title><g transform="translate(-3.31, -3.31) scale(1.0517)"><rect x="6" y="6" width="116" height="116" rx="28" fill="#2BC4E0" /><line x1="32" y1="16" x2="80" y2="16" stroke="#A5EBF7" stroke-width="6" stroke-linecap="round" /><g transform="translate(27, 27) scale(0.58)"><rect x="44.0" y="16.0" width="40.0" height="56.0" rx="20.0" fill="#FFFFFF" stroke="none" />
+  <line x1="52.0" y1="34.0" x2="76.0" y2="34.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="52.0" y1="46.0" x2="76.0" y2="46.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="52.0" y1="58.0" x2="76.0" y2="58.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="40.0" y="104.0" width="48.0" height="12.0" rx="6.0" fill="#FFFFFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g></g></svg>

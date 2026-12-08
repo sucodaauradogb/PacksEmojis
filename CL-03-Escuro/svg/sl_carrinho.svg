@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho</title><defs><radialGradient id="CL_03_Escuro_sl_carrinho_clay" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#FFC53D" /><stop offset="55%" stop-color="#E6A010" /><stop offset="100%" stop-color="#1B2433" /></radialGradient></defs><g transform="translate(-9.08, -30.22) scale(1.2079)"><ellipse cx="64" cy="115" rx="38" ry="7" fill="#000000" opacity="0.18" /><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="url(#CL_03_Escuro_sl_carrinho_clay)" stroke="none" />
+  <line x1="38.0" y1="46.0" x2="74.0" y2="46.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <line x1="55.0" y1="46.0" x2="58.0" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="73.0" y1="46.0" x2="73.0" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="91.0" y1="46.0" x2="88.0" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="url(#CL_03_Escuro_sl_carrinho_clay)" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="url(#CL_03_Escuro_sl_carrinho_clay)" stroke="none" />
+  <line x1="12.0" y1="48.0" x2="22.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="16.0" y1="60.0" x2="24.0" y2="60.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="40" rx="10" ry="6" fill="#FFFFFF" opacity="0.45" /></g></svg>
