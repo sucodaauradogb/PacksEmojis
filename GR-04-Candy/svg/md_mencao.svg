@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_mencao</title><defs><linearGradient id="GR_04_Candy_md_mencao_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FF74B1" /><stop offset="100%" stop-color="#9B6BFF" /></linearGradient></defs><g transform="translate(-17.12, -10.84) scale(1.2577)"><path d="M 28 20 L 100 20 Q 112 20 112 32 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 32 Q 16 20 28 20 Z" fill="url(#GR_04_Candy_md_mencao_lg)" stroke="none" />
+  <line x1="28.0" y1="30.0" x2="58.0" y2="30.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <circle cx="64.0" cy="55.0" r="11.0" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 75 44 L 75 59 A 6 6 0 0 0 86 59 L 86 55 A 22 22 0 1 0 74 75" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

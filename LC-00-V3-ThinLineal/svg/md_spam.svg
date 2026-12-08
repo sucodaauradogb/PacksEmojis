@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_spam</title>
+  <g transform="translate(-18.96, -11.64) scale(1.2200)"><rect x="28.0" y="74.0" width="14.0" height="28.0" rx="6.0" fill="#C9D2E3" stroke="#1B2433" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20.0 56.0 Q 20.0 48.0 27.4 45.1 L 78.6 24.9 Q 86.0 22.0 86.0 30.0 L 86.0 86.0 Q 86.0 94.0 78.4 91.5 L 27.6 74.5 Q 20.0 72.0 20.0 64.0 Z" fill="#F25C66" stroke="none" />
+  <line x1="30.0" y1="50.0" x2="72.0" y2="34.0" fill="none" stroke="#FFB3B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20.0 56.0 Q 20.0 48.0 27.4 45.1 L 78.6 24.9 Q 86.0 22.0 86.0 30.0 L 86.0 86.0 Q 86.0 94.0 78.4 91.5 L 27.6 74.5 Q 20.0 72.0 20.0 64.0 Z" fill="none" stroke="#1B2433" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="82.0" y="22.0" width="12.0" height="72.0" rx="6.0" fill="#FFC53D" stroke="#1B2433" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="102.0" y1="42.0" x2="114.0" y2="34.0" fill="none" stroke="#1B2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="104.0" y1="58.0" x2="116.0" y2="58.0" fill="none" stroke="#1B2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="102.0" y1="74.0" x2="114.0" y2="82.0" fill="none" stroke="#1B2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

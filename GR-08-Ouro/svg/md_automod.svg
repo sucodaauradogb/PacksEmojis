@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_automod</title><defs><linearGradient id="GR_08_Ouro_md_automod_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFE59A" /><stop offset="50%" stop-color="#FFC53D" /><stop offset="100%" stop-color="#E6A010" /></linearGradient></defs><g transform="translate(-14.08, -7.37) scale(1.2200)"><circle cx="64.0" cy="18.0" r="7.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="14.0" y="54.0" width="14.0" height="28.0" rx="6.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="100.0" y="54.0" width="14.0" height="28.0" rx="6.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="32.0" width="80.0" height="74.0" rx="16.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" />
+  <line x1="42.0" y1="40.0" x2="73.6" y2="40.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="34.0" y="48.0" width="60.0" height="28.0" rx="10.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" />
+  <circle cx="49.0" cy="62.0" r="7.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" />
+  <circle cx="79.0" cy="62.0" r="7.0" fill="url(#GR_08_Ouro_md_automod_lg)" stroke="none" />
+  <line x1="48.0" y1="90.0" x2="80.0" y2="90.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,17.5 108.2,21.8 112.5,24.0 108.2,26.2 106.0,30.5 103.8,26.2 99.5,24.0 103.8,21.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

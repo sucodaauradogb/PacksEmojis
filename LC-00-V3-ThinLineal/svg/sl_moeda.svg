@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_moeda</title>
+  <g transform="translate(-13.91, -12.70) scale(1.2079)"><circle cx="64.0" cy="64.0" r="48.0" fill="#FFC53D" stroke="none" />
+  <path d="M 33.6 54.2 A 39.0 39.0 0 0 1 58.1 30.9" fill="none" stroke="#FFE59A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="48.0" fill="none" stroke="#1B2433" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="64.0" r="34.0" fill="none" stroke="#E6A010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="58.0" y="44.0" width="12.0" height="40.0" rx="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,14.5 108.5,19.4 113.5,22.0 108.5,24.6 106.0,29.5 103.5,24.6 98.5,22.0 103.5,19.4" fill="#FFE59A" stroke="#1B2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

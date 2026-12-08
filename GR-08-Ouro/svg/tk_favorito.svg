@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_favorito</title><defs><linearGradient id="GR_08_Ouro_tk_favorito_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFE59A" /><stop offset="50%" stop-color="#FFC53D" /><stop offset="100%" stop-color="#E6A010" /></linearGradient></defs><g transform="translate(-15.67, -12.56) scale(1.2449)"><path d="M 64 108 Q 16 78 16 46 A 24 24 0 0 1 64 38 A 24 24 0 0 1 112 46 Q 112 78 64 108 Z" fill="url(#GR_08_Ouro_tk_favorito_lg)" stroke="none" />
+  <path d="M 28 46 A 14 14 0 0 1 44 34" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

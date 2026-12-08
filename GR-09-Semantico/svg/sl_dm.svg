@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_dm</title><defs><linearGradient id="GR_09_Semantico_sl_dm_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFE59A" /><stop offset="100%" stop-color="#FFC53D" /></linearGradient></defs><g transform="translate(-6.12, 3.00) scale(1.1402)"><line x1="12.0" y1="44.0" x2="24.0" y2="44.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="10.0" y1="62.0" x2="24.0" y2="62.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="14.0" y1="80.0" x2="24.0" y2="80.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="30.0" y="32.0" width="84.0" height="64.0" rx="10.0" fill="url(#GR_09_Semantico_sl_dm_lg)" stroke="none" />
+  <line x1="42.0" y1="40.0" x2="74.0" y2="40.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <circle cx="72.0" cy="68.0" r="7.0" fill="url(#GR_09_Semantico_sl_dm_lg)" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,11.5 110.2,15.8 114.5,18.0 110.2,20.2 108.0,24.5 105.8,20.2 101.5,18.0 105.8,15.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

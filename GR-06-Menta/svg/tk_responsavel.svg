@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_responsavel</title><defs><linearGradient id="GR_06_Menta_tk_responsavel_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#A6F0CC" /><stop offset="100%" stop-color="#35C98A" /></linearGradient></defs><g transform="translate(-17.95, -15.48) scale(1.2323)"><circle cx="64.0" cy="40.0" r="20.0" fill="url(#GR_06_Menta_tk_responsavel_lg)" stroke="none" />
+  <path d="M 55.4 37.2 A 11.0 11.0 0 0 1 62.4 30.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 22 108 Q 22 70 64 70 Q 106 70 106 108 Q 106 114 98 114 L 30 114 Q 22 114 22 108 Z" fill="url(#GR_06_Menta_tk_responsavel_lg)" stroke="none" />
+  <path d="M 32 96 Q 38 78 54 76" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <polygon points="58.0,72.0 70.0,72.0 72.0,98.0 64.0,108.0 56.0,98.0" fill="url(#GR_06_Menta_tk_responsavel_lg)" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,15.0 106.4,19.6 111.0,22.0 106.4,24.4 104.0,29.0 101.6,24.4 97.0,22.0 101.6,19.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

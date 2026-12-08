@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_texto</title><defs><linearGradient id="GR_09_Semantico_md_canal_texto_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#BBCBFF" /><stop offset="100%" stop-color="#5B7CFA" /></linearGradient></defs><g transform="translate(-17.12, -14.61) scale(1.2577)"><path d="M 22 40 L 106 40 Q 112 40 112 48 Q 112 56 106 56 L 22 56 Q 16 56 16 48 Q 16 40 22 40 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 72 L 106 72 Q 112 72 112 80 Q 112 88 106 88 L 22 88 Q 16 88 16 80 Q 16 72 22 72 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 44 18 L 60 18 L 52 110 L 36 110 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 76 18 L 92 18 L 84 110 L 68 110 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 40 L 106 40 Q 112 40 112 48 Q 112 56 106 56 L 22 56 Q 16 56 16 48 Q 16 40 22 40 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" />
+  <path d="M 22 72 L 106 72 Q 112 72 112 80 Q 112 88 106 88 L 22 88 Q 16 88 16 80 Q 16 72 22 72 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" />
+  <path d="M 44 18 L 60 18 L 52 110 L 36 110 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" />
+  <path d="M 76 18 L 92 18 L 84 110 L 68 110 Z" fill="url(#GR_09_Semantico_md_canal_texto_lg)" stroke="none" />
+  <line x1="24.0" y1="46.0" x2="52.0" y2="46.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="48.0" y1="26.0" x2="46.0" y2="42.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="20.0" cy="104.0" r="4.0" fill="#FFFFFF" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

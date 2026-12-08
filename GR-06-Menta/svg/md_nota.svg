@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_nota</title><defs><linearGradient id="GR_06_Menta_md_nota_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#A6F0CC" /><stop offset="100%" stop-color="#35C98A" /></linearGradient></defs><g transform="translate(-17.12, -10.84) scale(1.2577)"><rect x="18.0" y="20.0" width="74.0" height="88.0" rx="10.0" fill="url(#GR_06_Menta_md_nota_lg)" stroke="none" />
+  <line x1="30.0" y1="28.0" x2="59.1" y2="28.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="32.0" y1="42.0" x2="68.0" y2="42.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="32.0" y1="58.0" x2="62.0" y2="58.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="32.0" y1="74.0" x2="54.0" y2="74.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 93.8 33.3 Q 96.0 30.0 98.8 32.8 L 109.2 43.2 Q 112.0 46.0 109.6 49.2 L 78.4 90.8 Q 76.0 94.0 72.1 94.9 L 61.9 97.1 Q 58.0 98.0 58.9 94.1 L 61.1 83.9 Q 62.0 80.0 64.2 76.7 Z" fill="url(#GR_06_Menta_md_nota_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="88.0" y1="42.0" x2="100.0" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,11.5 106.2,15.8 110.5,18.0 106.2,20.2 104.0,24.5 101.8,20.2 97.5,18.0 101.8,15.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

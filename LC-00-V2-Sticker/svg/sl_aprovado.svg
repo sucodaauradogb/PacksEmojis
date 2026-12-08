@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_aprovado</title>
+  <g transform="translate(-5.27, -1.14) scale(1.0339)"><g><path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Q 20 94 20 60 L 20 28 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="30.0" y1="35.0" x2="30.0" y2="58.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Q 20 94 20 60 L 20 28 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 44 64 L 58 78 L 86 48" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="19.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,11.0 110.4,15.6 115.0,18.0 110.4,20.4 108.0,25.0 105.6,20.4 101.0,18.0 105.6,15.6" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" />
+</g><path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Q 20 94 20 60 L 20 28 Z" fill="#35C98A" stroke="none" />
+  <path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Z" fill="#1F9E69" stroke="none" />
+  <line x1="30.0" y1="35.0" x2="30.0" y2="58.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 14 L 108 28 L 108 60 Q 108 94 64 114 Q 20 94 20 60 L 20 28 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 44 64 L 58 78 L 86 48" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,11.0 110.4,15.6 115.0,18.0 110.4,20.4 108.0,25.0 105.6,20.4 101.0,18.0 105.6,15.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

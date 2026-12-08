@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_linha_dir</title><defs><linearGradient id="GR_05_Fogo_ui_linha_dir_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFC53D" /><stop offset="100%" stop-color="#F25C66" /></linearGradient></defs><path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73 Z" fill="url(#GR_05_Fogo_ui_linha_dir_lg)" stroke="none" />
+  <line x1="-2.0" y1="59.0" x2="110.0" y2="59.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  </svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_assumir</title><defs><linearGradient id="GR_06_Menta_tk_assumir_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#A6F0CC" /><stop offset="100%" stop-color="#35C98A" /></linearGradient></defs><g transform="translate(-12.72, -18.38) scale(1.2577)"><circle cx="99.0" cy="30.0" r="8.0" fill="url(#GR_06_Menta_tk_assumir_lg)" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="54.0" cy="42.0" r="19.0" fill="url(#GR_06_Menta_tk_assumir_lg)" stroke="none" />
+  <path d="M 46.2 39.5 A 10.0 10.0 0 0 1 52.5 33.5" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 18 108 Q 18 72 54 72 Q 88 72 90 108 Q 90 114 82 114 L 26 114 Q 18 114 18 108 Z" fill="url(#GR_06_Menta_tk_assumir_lg)" stroke="none" />
+  <path d="M 26 96 Q 32 80 46 78" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <polygon points="22.0,17.0 24.4,21.6 29.0,24.0 24.4,26.4 22.0,31.0 19.6,26.4 15.0,24.0 19.6,21.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_pix</title><defs><linearGradient id="GR_04_Candy_sl_pix_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FF74B1" /><stop offset="100%" stop-color="#9B6BFF" /></linearGradient></defs><g transform="translate(-15.67, -15.67) scale(1.2449)"><path d="M 60.5 17.5 Q 64.0 14.0 67.5 17.5 L 80.5 30.5 Q 84.0 34.0 80.5 37.5 L 67.5 50.5 Q 64.0 54.0 60.5 50.5 L 47.5 37.5 Q 44.0 34.0 47.5 30.5 Z" fill="url(#GR_04_Candy_sl_pix_lg)" stroke="none" />
+  <line x1="55.0" y1="27.0" x2="64.0" y2="21.0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 90.5 47.5 Q 94.0 44.0 97.5 47.5 L 110.5 60.5 Q 114.0 64.0 110.5 67.5 L 97.5 80.5 Q 94.0 84.0 90.5 80.5 L 77.5 67.5 Q 74.0 64.0 77.5 60.5 Z" fill="url(#GR_04_Candy_sl_pix_lg)" stroke="none" />
+  <line x1="85.0" y1="57.0" x2="94.0" y2="51.0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 60.5 77.5 Q 64.0 74.0 67.5 77.5 L 80.5 90.5 Q 84.0 94.0 80.5 97.5 L 67.5 110.5 Q 64.0 114.0 60.5 110.5 L 47.5 97.5 Q 44.0 94.0 47.5 90.5 Z" fill="url(#GR_04_Candy_sl_pix_lg)" stroke="none" />
+  <line x1="55.0" y1="87.0" x2="64.0" y2="81.0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 30.5 47.5 Q 34.0 44.0 37.5 47.5 L 50.5 60.5 Q 54.0 64.0 50.5 67.5 L 37.5 80.5 Q 34.0 84.0 30.5 80.5 L 17.5 67.5 Q 14.0 64.0 17.5 60.5 Z" fill="url(#GR_04_Candy_sl_pix_lg)" stroke="none" />
+  <line x1="25.0" y1="57.0" x2="34.0" y2="51.0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

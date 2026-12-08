@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_timeout</title><defs><linearGradient id="GR_03_Aurora_md_timeout_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#35C98A" /><stop offset="50%" stop-color="#2BC4E0" /><stop offset="100%" stop-color="#9B6BFF" /></linearGradient></defs><g transform="translate(-16.86, -23.95) scale(1.4186)"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="url(#GR_03_Aurora_md_timeout_lg)" stroke="none" />
+  <line x1="22.0" y1="56.0" x2="36.0" y2="56.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="38.0" y1="50.0" x2="38.0" y2="78.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="96.0" cy="24.0" r="3.5" fill="#FFFFFF" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>
