@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_agendado</title>
+  <g transform="translate(-11.08, -11.08) scale(1.1731)"><rect x="18.0" y="26.0" width="92.0" height="86.0" rx="12.0" fill="#FFFFFF" stroke="none" />
+  <path d="M 30.0 98.0 L 96.0 98.0 Q 98.0 98.0 98.0 96.0 L 98.0 38.0 L 108.0 38.0 L 108.0 100.0 Q 108.0 110.0 98.0 110.0 L 30.0 110.0 Z" fill="#FFFFFF" stroke="none" />
+  <line x1="32.0" y1="34.0" x2="64.0" y2="34.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="26.0" width="92.0" height="86.0" rx="12.0" fill="none" stroke="#2BC4E0" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="26.0" width="92.0" height="26.0" rx="10.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="16.0" x2="42.0" y2="34.0" fill="none" stroke="#2BC4E0" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="86.0" y1="16.0" x2="86.0" y2="34.0" fill="none" stroke="#2BC4E0" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="62.0" width="16.0" height="14.0" rx="4.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="84.0" width="16.0" height="14.0" rx="4.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="56.0" y="62.0" width="16.0" height="14.0" rx="4.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="56.0" y="84.0" width="16.0" height="14.0" rx="4.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="78.0" y="62.0" width="16.0" height="14.0" rx="4.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="78.0" y="84.0" width="16.0" height="14.0" rx="4.0" fill="#FFFFFF" stroke="#2BC4E0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

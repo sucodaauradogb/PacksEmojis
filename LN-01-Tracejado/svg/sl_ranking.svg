@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_ranking</title><g transform="translate(-9.66, -10.81) scale(1.1509)"><path d="M 36 32 L 20 32 Q 14 32 14 44 Q 14 58 34 58" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <path d="M 92 32 L 108 32 Q 114 32 114 44 Q 114 58 94 58" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <path d="M 34 20 L 94 20 L 90 56 Q 86 78 64 78 Q 42 78 38 56 Z" fill="#FFE59A" stroke="none" fill-opacity="0.5" />
+  <path d="M 34 20 L 94 20 L 90 56 Q 86 78 64 78 Q 42 78 38 56 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="56.0" y="76.0" width="16.0" height="18.0" rx="4.0" fill="#FFE59A" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+  <rect x="36.0" y="94.0" width="56.0" height="16.0" rx="6.0" fill="#FFE59A" stroke="none" fill-opacity="0.5" />
+  <rect x="36.0" y="94.0" width="56.0" height="16.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  </g></svg>

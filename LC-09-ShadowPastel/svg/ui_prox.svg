@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_prox</title>
+  <g transform="translate(-11.96, -11.39) scale(1.1509)"><g transform="translate(6, 6)"><path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="#1B2433" stroke="none" />
+  <line x1="36.0" y1="34.0" x2="72.0" y2="54.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,17.0 106.4,21.6 111.0,24.0 106.4,26.4 104.0,31.0 101.6,26.4 97.0,24.0 101.6,21.6" fill="#1B2433" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g><path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="#BBCBFF" stroke="none" />
+  <line x1="36.0" y1="34.0" x2="72.0" y2="54.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.0" y1="52.0" x2="38.0" y2="76.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,17.0 106.4,21.6 111.0,24.0 106.4,26.4 104.0,31.0 101.6,26.4 97.0,24.0 101.6,21.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="18.0" cy="96.0" r="3.5" fill="#BBCBFF" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

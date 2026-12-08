@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_boleto</title><g transform="translate(-12.55, -13.75) scale(1.1961)"><path d="M 58.7 18.9 Q 64.0 16.0 69.3 18.9 L 106.7 39.1 Q 112.0 42.0 106.0 42.0 L 22.0 42.0 Q 16.0 42.0 21.3 39.1 Z" fill="#A6F0CC" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+  <rect x="26.0" y="46.0" width="12.0" height="46.0" rx="3.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="48.0" y="46.0" width="12.0" height="46.0" rx="3.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="68.0" y="46.0" width="12.0" height="46.0" rx="3.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="90.0" y="46.0" width="12.0" height="46.0" rx="3.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="16.0" y="92.0" width="96.0" height="18.0" rx="6.0" fill="#A6F0CC" stroke="none" fill-opacity="0.5" />
+  <rect x="16.0" y="92.0" width="96.0" height="18.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  </g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_pendente</title><g transform="translate(-9.66, -9.66) scale(1.1509)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#FFC9A3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+  <path d="M 42 40 L 86 40 Q 82 54 64 58 Q 46 54 42 40 Z" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <path d="M 40 96 Q 64 76 88 96 Z" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
+  <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
+  <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  </g></svg>

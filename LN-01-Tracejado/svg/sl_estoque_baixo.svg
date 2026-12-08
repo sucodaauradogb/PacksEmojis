@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_estoque_baixo</title><g transform="translate(-18.83, -18.19) scale(1.2842)"><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <line x1="20.0" y1="108.0" x2="108.0" y2="108.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <path d="M 26 32 L 54 60 L 74 50 L 104 92" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <polygon points="110.0,100.0 88.0,96.0 106.0,78.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  </g></svg>

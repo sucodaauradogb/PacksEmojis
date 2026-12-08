@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_grafico</title><g transform="translate(-16.92, -15.67) scale(1.2449)"><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#35C98A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <line x1="20.0" y1="108.0" x2="108.0" y2="108.0" fill="none" stroke="#35C98A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <path d="M 26 92 L 54 64 L 74 74 L 104 32" fill="none" stroke="#35C98A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <polygon points="110.0,22.0 88.0,28.0 106.0,46.0" fill="none" stroke="#35C98A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  </g></svg>

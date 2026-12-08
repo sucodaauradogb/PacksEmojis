@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_carrinho</title>
+  <g transform="translate(-6.26, -8.98) scale(1.0893)"><g transform="translate(6, 6)"><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#1B2433" stroke="none" />
+  <line x1="38.0" y1="46.0" x2="74.0" y2="46.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 14 24 L 26 24 L 40 78 L 36 90 L 100 90" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#1B2433" stroke="none" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#1B2433" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,13.0 106.4,17.6 111.0,20.0 106.4,22.4 104.0,27.0 101.6,22.4 97.0,20.0 101.6,17.6" fill="#1B2433" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#A6F0CC" stroke="none" />
+  <line x1="38.0" y1="46.0" x2="74.0" y2="46.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 14 24 L 26 24 L 40 78 L 36 90 L 100 90" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="55.0" y1="46.0" x2="58.0" y2="70.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="73.0" y1="46.0" x2="73.0" y2="70.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="91.0" y1="46.0" x2="88.0" y2="70.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#FFE59A" stroke="none" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#FFE59A" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="2.5" fill="#1B2433" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="2.5" fill="#1B2433" stroke="none" />
+  <line x1="12.0" y1="48.0" x2="22.0" y2="48.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="16.0" y1="60.0" x2="24.0" y2="60.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,13.0 106.4,17.6 111.0,20.0 106.4,22.4 104.0,27.0 101.6,22.4 97.0,20.0 101.6,17.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

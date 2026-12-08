@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_notificacao</title>
+  <g transform="translate(-7.35, -7.89) scale(1.0893)"><g transform="translate(6, 6)"><circle cx="64.0" cy="102.0" r="11.0" fill="#1B2433" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 20 Q 94 20 94 56 L 106 86 Q 108 92 100 92 L 28 92 Q 20 92 22 86 L 34 56 Q 34 20 64 20 Z" fill="#1B2433" stroke="none" />
+  <path d="M 42 54 Q 44 32 56 28" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 20 Q 94 20 94 56 L 106 86 Q 108 92 100 92 L 28 92 Q 20 92 22 86 L 34 56 Q 34 20 64 20 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="18.0" r="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  </g><circle cx="64.0" cy="102.0" r="11.0" fill="#FFC9A3" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 20 Q 94 20 94 56 L 106 86 Q 108 92 100 92 L 28 92 Q 20 92 22 86 L 34 56 Q 34 20 64 20 Z" fill="#FFE59A" stroke="none" />
+  <path d="M 42 54 Q 44 32 56 28" fill="none" stroke="#FFE59A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 64 20 Q 94 20 94 56 L 106 86 Q 108 92 100 92 L 28 92 Q 20 92 22 86 L 34 56 Q 34 20 64 20 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="18.0" r="6.0" fill="#FFE59A" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 18 44 A 24 24 0 0 1 28 24" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 110 44 A 24 24 0 0 0 100 24" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

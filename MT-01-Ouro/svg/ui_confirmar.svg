@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_confirmar</title><defs><linearGradient id="MT_01_Ouro_ui_confirmar_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFF3B0" /><stop offset="25%" stop-color="#FFD34D" /><stop offset="50%" stop-color="#C8901A" /><stop offset="75%" stop-color="#FFE27A" /><stop offset="100%" stop-color="#A9710F" /></linearGradient></defs><g transform="translate(-10.68, -6.12) scale(1.1402)"><rect x="16.0" y="16.0" width="96.0" height="96.0" rx="20.0" fill="url(#MT_01_Ouro_ui_confirmar_mt)" stroke="none" />
+  <line x1="38.0" y1="24.0" x2="70.0" y2="24.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="16.0" y="16.0" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#7A5410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 66 L 55 83 L 92 45" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 64 L 55 81 L 92 43" fill="none" stroke="#7A5410" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 64 L 55 81 L 92 43" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,10.5 110.5,15.4 115.5,18.0 110.5,20.6 108.0,25.5 105.5,20.6 100.5,18.0 105.5,15.4" fill="#FFFFFF" stroke="#7A5410" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

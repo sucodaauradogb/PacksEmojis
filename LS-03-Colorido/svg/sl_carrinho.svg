@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho</title><defs><g id="LS_03_Colorido_sl_carrinho_sil"><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#E6A010" stroke="none" />
+  <path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#E6A010" stroke="#E6A010" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 14 24 L 26 24 L 40 78 L 36 90 L 100 90" fill="#E6A010" stroke="#E6A010" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#E6A010" stroke="none" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#E6A010" stroke="#E6A010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#E6A010" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#E6A010" stroke="#E6A010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g></defs><g transform="translate(-7.34, -8.89) scale(1.0339)"><use href="#LS_03_Colorido_sl_carrinho_sil" x="24.0" y="24.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="22.5" y="22.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="21.0" y="21.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="19.5" y="19.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="18.0" y="18.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="16.5" y="16.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="15.0" y="15.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="13.5" y="13.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="12.0" y="12.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="10.5" y="10.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="9.0" y="9.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="7.5" y="7.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="6.0" y="6.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="4.5" y="4.5" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="3.0" y="3.0" /><use href="#LS_03_Colorido_sl_carrinho_sil" x="1.5" y="1.5" /><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#FFC53D" stroke="none" />
+  <line x1="55.0" y1="46.0" x2="58.0" y2="70.0" fill="none" stroke="#E6A010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="73.0" y1="46.0" x2="73.0" y2="70.0" fill="none" stroke="#E6A010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="91.0" y1="46.0" x2="88.0" y2="70.0" fill="none" stroke="#E6A010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#FFC53D" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#FFC53D" stroke="none" />
+  <circle cx="46.0" cy="104.0" r="2.5" fill="#FFC53D" stroke="none" />
+  <circle cx="92.0" cy="104.0" r="2.5" fill="#FFC53D" stroke="none" />
+  <line x1="12.0" y1="48.0" x2="22.0" y2="48.0" fill="none" stroke="#E6A010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="16.0" y1="60.0" x2="24.0" y2="60.0" fill="none" stroke="#E6A010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="104.0,13.0 106.4,17.6 111.0,20.0 106.4,22.4 104.0,27.0 101.6,22.4 97.0,20.0 101.6,17.6" fill="#FFC53D" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

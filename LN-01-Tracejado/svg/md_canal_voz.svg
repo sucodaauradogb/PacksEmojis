@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_voz</title><g transform="translate(-11.81, -12.40) scale(1.1845)"><rect x="44.0" y="16.0" width="40.0" height="56.0" rx="20.0" fill="#A5EBF7" stroke="none" fill-opacity="0.5" />
+  <rect x="44.0" y="16.0" width="40.0" height="56.0" rx="20.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <line x1="52.0" y1="34.0" x2="76.0" y2="34.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <line x1="52.0" y1="46.0" x2="76.0" y2="46.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <line x1="52.0" y1="58.0" x2="76.0" y2="58.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <path d="M 30 56 A 34 34 0 0 0 98 56" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <line x1="64.0" y1="90.0" x2="64.0" y2="108.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="40.0" y="104.0" width="48.0" height="12.0" rx="6.0" fill="#A5EBF7" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+  </g></svg>
