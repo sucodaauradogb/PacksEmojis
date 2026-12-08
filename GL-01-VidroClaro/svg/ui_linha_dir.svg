@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_linha_dir</title><path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73 Z" fill="#BBCBFF" stroke="none" fill-opacity="0.40" />
+  <line x1="-2.0" y1="59.0" x2="110.0" y2="59.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M -4 55 L 113 55 A 9 9 0 0 1 113 73 L -4 73" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+</svg>

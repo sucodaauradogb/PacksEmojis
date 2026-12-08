@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_arquivado</title><defs><linearGradient id="GR_02_Oceano_tk_arquivado_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#2BC4E0" /><stop offset="100%" stop-color="#5B7CFA" /></linearGradient></defs><g transform="translate(-13.91, -7.87) scale(1.2079)"><rect x="22.0" y="42.0" width="84.0" height="68.0" rx="10.0" fill="url(#GR_02_Oceano_tk_arquivado_lg)" stroke="none" />
+  <line x1="34.0" y1="50.0" x2="66.0" y2="50.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="14.0" y="22.0" width="100.0" height="24.0" rx="8.0" fill="url(#GR_02_Oceano_tk_arquivado_lg)" stroke="none" />
+  <line x1="24.0" y1="30.0" x2="56.0" y2="30.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="46.0" y="62.0" width="36.0" height="14.0" rx="5.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,9.5 110.2,13.8 114.5,16.0 110.2,18.2 108.0,22.5 105.8,18.2 101.5,16.0 105.8,13.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

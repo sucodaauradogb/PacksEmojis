@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_historico</title><defs><linearGradient id="GR_01_Sunset_md_historico_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FF8A3D" /><stop offset="50%" stop-color="#FF74B1" /><stop offset="100%" stop-color="#9B6BFF" /></linearGradient></defs><g transform="translate(-19.64, -16.49) scale(1.2577)"><rect x="26.0" y="24.0" width="76.0" height="80.0" rx="8.0" fill="url(#GR_01_Sunset_md_historico_lg)" stroke="none" />
+  <line x1="36.0" y1="32.0" x2="65.9" y2="32.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="18.0" y="16.0" width="84.0" height="16.0" rx="8.0" fill="url(#GR_01_Sunset_md_historico_lg)" stroke="none" />
+  <line x1="28.0" y1="24.0" x2="60.0" y2="24.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <rect x="26.0" y="96.0" width="84.0" height="16.0" rx="8.0" fill="url(#GR_01_Sunset_md_historico_lg)" stroke="none" />
+  <line x1="36.0" y1="104.0" x2="68.0" y2="104.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <line x1="42.0" y1="48.0" x2="86.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="64.0" x2="86.0" y2="64.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="80.0" x2="70.0" y2="80.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,37.5 110.2,41.8 114.5,44.0 110.2,46.2 108.0,50.5 105.8,46.2 101.5,44.0 105.8,41.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_sla_ok</title><g transform="translate(-12.55, -11.35) scale(1.1961)"><rect x="52.0" y="12.0" width="24.0" height="12.0" rx="4.0" fill="#1B2433" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.55" />
+  <line x1="94.0" y1="34.0" x2="104.0" y2="24.0" fill="none" stroke="#A6F0CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <circle cx="64.0" cy="68.0" r="44.0" fill="#1B2433" stroke="none" fill-opacity="0.55" />
+  <path d="M 36.7 59.2 A 35.0 35.0 0 0 1 58.8 38.2" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <circle cx="64.0" cy="68.0" r="44.0" fill="none" stroke="#A6F0CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <circle cx="64.0" cy="68.0" r="32.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 48 68 L 59 79 L 82 56" fill="none" stroke="#A6F0CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+</g></svg>

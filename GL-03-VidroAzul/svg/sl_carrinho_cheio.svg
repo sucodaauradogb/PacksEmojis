@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho_cheio</title><g transform="translate(-15.48, -13.02) scale(1.2323)"><path d="M 56 34 A 16 16 0 0 1 88 34" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
+  <line x1="56.0" y1="42.0" x2="81.7" y2="42.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <rect x="44.0" y="34.0" width="66.0" height="72.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <path d="M 32 46 A 14 14 0 0 1 60 46" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
+  <line x1="30.0" y1="54.0" x2="52.4" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <rect x="18.0" y="46.0" width="58.0" height="64.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <polygon points="106.0,13.0 108.4,17.6 113.0,20.0 108.4,22.4 106.0,27.0 103.6,22.4 99.0,20.0 103.6,17.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+</g></svg>

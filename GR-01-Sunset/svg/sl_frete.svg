@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_frete</title><defs><linearGradient id="GR_01_Sunset_sl_frete_lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FF8A3D" /><stop offset="50%" stop-color="#FF74B1" /><stop offset="100%" stop-color="#9B6BFF" /></linearGradient></defs><g transform="translate(-21.28, -14.43) scale(1.2449)"><rect x="56.0" y="86.0" width="16.0" height="26.0" rx="4.0" fill="url(#GR_01_Sunset_sl_frete_lg)" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 24 88 L 24 44 A 40 30 0 0 1 104 44 L 104 88 Z" fill="url(#GR_01_Sunset_sl_frete_lg)" stroke="none" />
+  <rect x="38.0" y="42.0" width="52.0" height="12.0" rx="4.0" fill="url(#GR_01_Sunset_sl_frete_lg)" stroke="none" />
+  <rect x="44.0" y="48.0" width="40.0" height="26.0" rx="4.0" fill="url(#GR_01_Sunset_sl_frete_lg)" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,15.5 108.2,19.8 112.5,22.0 108.2,24.2 106.0,28.5 103.8,24.2 99.5,22.0 103.8,19.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

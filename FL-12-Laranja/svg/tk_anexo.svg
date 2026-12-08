@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_anexo</title>
+  <g transform="translate(-1.54, -4.06) scale(1.0083)"><path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="none" stroke="#FF8A3D" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="none" stroke="#FF8A3D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="26.0,20.5 28.6,25.4 33.5,28.0 28.6,30.6 26.0,35.5 23.4,30.6 18.5,28.0 23.4,25.4" fill="#FF8A3D" stroke="#FF8A3D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g></svg>
