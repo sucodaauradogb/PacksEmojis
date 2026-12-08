@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_expirado</title><g transform="translate(-20.79, -14.08) scale(1.2200)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#A5EBF7" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 96 Q 64 68 90 96 Z" fill="#2BC4E0" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="#2BC4E0" stroke="none" />
+  <path d="M 30.0 24.4 L 90.0 24.4 Q 92.0 24.4 92.0 22.4 L 92.0 20.0 L 102.0 20.0 L 102.0 22.0 Q 102.0 26.0 98.0 26.0 L 30.0 26.0 Z" fill="#A5EBF7" stroke="none" />
+  <line x1="34.0" y1="22.0" x2="65.6" y2="22.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="#2BC4E0" stroke="none" />
+  <path d="M 30.0 110.4 L 90.0 110.4 Q 92.0 110.4 92.0 108.4 L 92.0 106.0 L 102.0 106.0 L 102.0 108.0 Q 102.0 112.0 98.0 112.0 L 30.0 112.0 Z" fill="#A5EBF7" stroke="none" />
+  <line x1="34.0" y1="108.0" x2="65.6" y2="108.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,39.5 110.2,43.8 114.5,46.0 110.2,48.2 108.0,52.5 105.8,48.2 101.5,46.0 105.8,43.8" fill="#A5EBF7" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

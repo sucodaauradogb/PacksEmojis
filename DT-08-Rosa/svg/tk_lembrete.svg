@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_lembrete</title><g transform="translate(-19.06, -17.77) scale(1.2979)"><path d="M 30 22 Q 30 16 36 16 L 92 16 Q 98 16 98 22 L 98 110 L 64 88 L 30 110 Z" fill="#FF74B1" stroke="none" />
+  <path d="M 74 16 L 92 16 Q 98 16 98 22 L 98 110 L 74 95 Z" fill="#FFC2DD" stroke="none" />
+  <line x1="38.0" y1="28.0" x2="38.0" y2="76.0" fill="none" stroke="#FFC2DD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 63.2 35.9 Q 64.0 34.0 64.8 35.9 L 67.9 43.7 Q 68.7 45.5 70.7 45.7 L 79.1 46.3 Q 81.1 46.4 79.6 47.7 L 73.1 53.2 Q 71.6 54.5 72.1 56.4 L 74.1 64.6 Q 74.6 66.6 72.9 65.5 L 65.7 61.1 Q 64.0 60.0 62.3 61.1 L 55.1 65.5 Q 53.4 66.6 53.9 64.6 L 55.9 56.4 Q 56.4 54.5 54.9 53.2 L 48.4 47.7 Q 46.9 46.4 48.9 46.3 L 57.3 45.7 Q 59.3 45.5 60.1 43.7 Z" fill="#FF74B1" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_caso</title><g transform="translate(-19.64, -12.09) scale(1.2577)"><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="#2BC4E0" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="26.0" y="36.0" width="76.0" height="20.0" rx="4.0" fill="#A5EBF7" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="#2BC4E0" stroke="none" />
+  <path d="M 28.0 92.0 L 96.0 92.0 Q 98.0 92.0 98.0 90.0 L 98.0 54.0 L 108.0 54.0 L 108.0 96.0 Q 108.0 104.0 100.0 104.0 L 28.0 104.0 Z" fill="#A5EBF7" stroke="none" />
+  <line x1="30.0" y1="52.0" x2="62.0" y2="52.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="34.0" y="64.0" width="36.0" height="10.0" rx="4.0" fill="#A5EBF7" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,15.0 110.4,19.6 115.0,22.0 110.4,24.4 108.0,29.0 105.6,24.4 101.0,22.0 105.6,19.6" fill="#A5EBF7" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

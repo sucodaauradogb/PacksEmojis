@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_denuncia</title><g transform="translate(-24.73, -28.89) scale(1.3864)"><path d="M 32 84 L 32 58 A 32 32 0 0 1 96 58 L 96 84 Z" fill="#35C98A" stroke="none" />
+  <path d="M 64 26 A 32 32 0 0 1 96 58 L 96 84 L 64 84 Z" fill="#A6F0CC" stroke="none" />
+  <path d="M 42 56 A 22 22 0 0 1 56 38" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="20.0" y="84.0" width="88.0" height="24.0" rx="8.0" fill="#35C98A" stroke="none" />
+  <path d="M 28.0 101.8 L 94.0 101.8 Q 96.0 101.8 96.0 99.8 L 96.0 92.0 L 106.0 92.0 L 106.0 100.0 Q 106.0 106.0 100.0 106.0 L 28.0 106.0 Z" fill="#A6F0CC" stroke="none" />
+  <line x1="30.0" y1="92.0" x2="62.0" y2="92.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g></svg>

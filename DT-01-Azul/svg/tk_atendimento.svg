@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_atendimento</title><g transform="translate(-17.12, -17.75) scale(1.2577)"><rect x="16.0" y="56.0" width="22.0" height="36.0" rx="10.0" fill="#5B7CFA" stroke="none" />
+  <path d="M 26.0 82.6 L 31.6 82.6 Q 33.6 82.6 33.6 80.6 L 33.6 66.0 L 36.0 66.0 L 36.0 82.0 Q 36.0 90.0 28.0 90.0 L 26.0 90.0 Z" fill="#BBCBFF" stroke="none" />
+  <line x1="28.0" y1="64.0" x2="35.2" y2="64.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="90.0" y="56.0" width="22.0" height="36.0" rx="10.0" fill="#5B7CFA" stroke="none" />
+  <path d="M 100.0 82.6 L 105.6 82.6 Q 107.6 82.6 107.6 80.6 L 107.6 66.0 L 110.0 66.0 L 110.0 82.0 Q 110.0 90.0 102.0 90.0 L 100.0 90.0 Z" fill="#BBCBFF" stroke="none" />
+  <line x1="102.0" y1="64.0" x2="109.2" y2="64.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="52.0" y="101.0" width="20.0" height="12.0" rx="6.0" fill="#5B7CFA" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,17.0 108.4,21.6 113.0,24.0 108.4,26.4 106.0,31.0 103.6,26.4 99.0,24.0 103.6,21.6" fill="#BBCBFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

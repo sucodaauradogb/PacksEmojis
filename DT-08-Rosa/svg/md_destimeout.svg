@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_destimeout</title><g transform="translate(-13.91, -7.87) scale(1.2079)"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#FF74B1" stroke="none" />
+  <path d="M 18 68 L 66 68 L 66 104 L 38 80 L 18 80 Z" fill="#FFC2DD" stroke="none" />
+  <line x1="22.0" y1="56.0" x2="36.0" y2="56.0" fill="none" stroke="#FFC2DD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="38.0" y1="50.0" x2="38.0" y2="78.0" fill="none" stroke="#FFC2DD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="#FFC2DD" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

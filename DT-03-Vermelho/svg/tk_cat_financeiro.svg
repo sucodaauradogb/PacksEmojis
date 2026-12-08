@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_financeiro</title><g transform="translate(-24.55, -19.30) scale(1.3118)"><path d="M 48 38 Q 22 52 22 82 Q 22 110 64 110 Q 106 110 106 82 Q 106 52 80 38 Z" fill="#F25C66" stroke="none" />
+  <path d="M 64 38 L 80 38 Q 106 52 106 82 Q 106 110 64 110 Z" fill="#FFB3B8" stroke="none" />
+  <path d="M 32 76 Q 34 56 48 48" fill="none" stroke="#FFB3B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 42 20 L 86 20 L 76 40 L 52 40 Z" fill="#F25C66" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="46.0" y="36.0" width="36.0" height="12.0" rx="6.0" fill="#F25C66" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="78.0" r="14.0" fill="#F25C66" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="64.0" y1="69.0" x2="64.0" y2="87.0" fill="none" stroke="#FFB3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,17.0 108.4,21.6 113.0,24.0 108.4,26.4 106.0,31.0 103.6,26.4 99.0,24.0 103.6,21.6" fill="#FFB3B8" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>
