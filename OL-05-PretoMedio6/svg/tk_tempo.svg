@@ -6,6 +6,7 @@
   <line x1="90.0" y1="98.0" x2="100.0" y2="112.0" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="66.0" r="40.0" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="64.0" y1="66.0" x2="64.0" y2="48.0" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="64.0" y1="66.0" x2="78.0" y2="72.0" fill="none" stroke="#000000" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="66.0" r="4.0" fill="#000000" stroke="none" />
   <polygon points="108.0,39.5 110.2,43.8 114.5,46.0 110.2,48.2 108.0,52.5 105.8,48.2 101.5,46.0 105.8,43.8" fill="none" stroke="#000000" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>

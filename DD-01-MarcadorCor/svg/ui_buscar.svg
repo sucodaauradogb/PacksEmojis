@@ -3,5 +3,6 @@
   <circle cx="53.9" cy="53.9" r="26.0" fill="#2BC4E0" stroke="none" />
   </g><circle cx="53.4" cy="53.4" r="38.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="53.4" cy="53.4" r="26.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 36.9 42.9 A 18.0 18.0 0.0 0 1 54.9 32.9" fill="none" stroke="#FFFFFF" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="102.0,16.5 104.5,21.4 109.5,24.0 104.5,26.6 102.0,31.5 99.5,26.6 94.5,24.0 99.5,21.4" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>

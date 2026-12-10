@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_linha_meio</title><path d="M -4 55 L 132 55 L 132 73 L -4 73 Z" fill="#9B6BFF" stroke="none" />
   <path d="M -4 67 L 132 67 L 132 73 L -4 73 Z" fill="#D6C2FF" stroke="none" />
   <line x1="-4.0" y1="59.0" x2="132.0" y2="59.0" fill="none" stroke="#D6C2FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="-4.0" y1="55.0" x2="132.0" y2="55.0" fill="none" stroke="#D6C2FF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="-4.0" y1="73.0" x2="132.0" y2="73.0" fill="none" stroke="#D6C2FF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   </svg>

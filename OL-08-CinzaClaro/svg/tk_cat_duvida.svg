@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_cat_duvida</title>
   <g transform="translate(-11.08, -11.08) scale(1.1731)"><circle cx="64.0" cy="64.0" r="48.0" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 48 50 A 16 16 0 1 1 74 62 Q 64 68 64 76" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="92.0" r="6.0" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="none" stroke="#F2F5FA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>

@@ -3,4 +3,5 @@
   <circle cx="54.0" cy="54.0" r="38.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <circle cx="54.0" cy="54.0" r="26.0" fill="#A5EBF7" stroke="none" fill-opacity="0.5" />
   <circle cx="54.0" cy="54.0" r="26.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <path d="M 38 44 A 18 18 0 0 1 56 34" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   </g></svg>

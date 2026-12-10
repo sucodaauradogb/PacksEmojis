@@ -2,4 +2,6 @@
   <rect x="26.0" y="66.0" width="22.0" height="16.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="13.8" y="29.8" width="100.0" height="68.0" rx="12.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="25.8" y="65.8" width="22.0" height="16.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="57.4" y1="73.4" x2="95.4" y2="73.4" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="57.2" y1="73.2" x2="95.2" y2="73.2" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
   </g></svg>
