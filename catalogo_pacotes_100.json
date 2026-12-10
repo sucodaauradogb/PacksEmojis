@@ -23,7 +23,7 @@
   "familia": "FL",
   "nome": "FL 03 Grafite",
   "descricao_curta": "Pacote FL-03-Grafite da família FL com 150 ícones 128x128",
-  "fundo_recomendado": "ambos",
+  "fundo_recomendado": "claro",
   "novo": false
  },
  {
@@ -32,7 +32,7 @@
   "familia": "FL",
   "nome": "FL 04 CinzaClaro",
   "descricao_curta": "Pacote FL-04-CinzaClaro da família FL com 150 ícones 128x128",
-  "fundo_recomendado": "ambos",
+  "fundo_recomendado": "escuro",
   "novo": false
  },
  {
@@ -392,7 +392,7 @@
   "familia": "OL",
   "nome": "OL 07 Grafite",
   "descricao_curta": "Pacote OL-07-Grafite da família OL com 150 ícones 128x128",
-  "fundo_recomendado": "ambos",
+  "fundo_recomendado": "claro",
   "novo": false
  },
  {
@@ -401,7 +401,7 @@
   "familia": "OL",
   "nome": "OL 08 CinzaClaro",
   "descricao_curta": "Pacote OL-08-CinzaClaro da família OL com 150 ícones 128x128",
-  "fundo_recomendado": "ambos",
+  "fundo_recomendado": "escuro",
   "novo": false
  },
  {
@@ -878,7 +878,7 @@
   "familia": "LN",
   "nome": "LN 01 Tracejado",
   "descricao_curta": "Pacote LN-01-Tracejado da família LN com 150 ícones 128x128",
-  "fundo_recomendado": "ambos",
+  "fundo_recomendado": "claro",
   "novo": true
  },
  {

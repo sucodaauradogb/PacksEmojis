@@ -3,6 +3,7 @@
   <g transform="translate(-13.11, -8.51) scale(1.1509)"><rect x="34.0" y="16.0" width="72.0" height="80.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="20.0" y="32.0" width="72.0" height="80.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 30.0 98.0 L 78.0 98.0 Q 80.0 98.0 80.0 96.0 L 80.0 42.0 L 90.0 42.0 L 90.0 102.0 Q 90.0 110.0 82.0 110.0 L 30.0 110.0 Z" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="32.0" y1="40.0" x2="60.2" y2="40.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 53.2 56.8 Q 56.0 54.0 58.8 56.8 L 71.2 69.2 Q 74.0 72.0 71.2 74.8 L 58.8 87.2 Q 56.0 90.0 53.2 87.2 L 40.8 74.8 Q 38.0 72.0 40.8 69.2 Z" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>

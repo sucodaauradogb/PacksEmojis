@@ -2,6 +2,10 @@
   <title>tk_cat_bug</title>
   <g transform="translate(-14.08, -7.98) scale(1.2200)"><line x1="18.0" y1="42.0" x2="36.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="110.0" y1="42.0" x2="92.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="18.0" y1="60.0" x2="36.0" y2="66.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110.0" y1="60.0" x2="92.0" y2="66.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="18.0" y1="78.0" x2="36.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="110.0" y1="78.0" x2="92.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="50.0" y1="32.0" x2="38.0" y2="16.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="78.0" y1="32.0" x2="90.0" y2="16.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="68.0" r="34.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />

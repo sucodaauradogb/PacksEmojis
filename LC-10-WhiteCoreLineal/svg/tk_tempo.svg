@@ -7,7 +7,7 @@
   <circle cx="64.0" cy="66.0" r="40.0" fill="#FFFFFF" stroke="none" />
   <path d="M 39.8 58.2 A 31.0 31.0 0 0 1 59.4 39.7" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="66.0" r="40.0" fill="none" stroke="#FFC53D" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="64.0" cy="66.0" r="28.0" fill="#FFFFFF" stroke="#FFC53D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="66.0" r="28.0" fill="#FFC53D" stroke="#FFC53D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="64.0" y1="66.0" x2="64.0" y2="48.0" fill="none" stroke="#FFC53D" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="64.0" y1="66.0" x2="78.0" y2="72.0" fill="none" stroke="#FFC53D" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="66.0" r="4.0" fill="#1B2433" stroke="none" />

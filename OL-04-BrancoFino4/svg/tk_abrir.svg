@@ -3,6 +3,7 @@
   <g transform="translate(-13.75, -11.35) scale(1.1961)"><rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="34.0" y="30.0" width="60.0" height="12.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="42.0" y1="46.0" x2="86.0" y2="46.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="42.0" y1="57.0" x2="72.0" y2="57.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 18 52 L 64 80 L 110 52 L 110 104 Q 110 112 102 112 L 26 112 Q 18 112 18 104 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="22.0" y1="108.0" x2="48.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="106.0" y1="108.0" x2="80.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

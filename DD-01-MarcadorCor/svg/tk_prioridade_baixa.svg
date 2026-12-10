@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_prioridade_baixa</title><g transform="translate(-11.21, -11.21) scale(1.1845)"><g transform="translate(3, 3)"><circle cx="63.9" cy="63.9" r="48.0" fill="#5B7CFA" stroke="none" />
   </g><circle cx="63.4" cy="63.4" r="48.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38.9 52.9 L 62.9 76.9 L 86.9 52.9" fill="none" stroke="#FFFFFF" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#BBCBFF" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>

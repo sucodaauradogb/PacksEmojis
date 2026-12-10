@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_buscar</title><g transform="translate(-10.68, -10.11) scale(1.1402)"><path d="M 78 86 L 88 76 L 114 102 Q 118 110 110 114 Q 102 118 96 112 Z" fill="none" stroke="#2BC4E0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <circle cx="54.0" cy="54.0" r="38.0" fill="none" stroke="#2BC4E0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <circle cx="54.0" cy="54.0" r="26.0" fill="none" stroke="#2BC4E0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <path d="M 38 44 A 18 18 0 0 1 56 34" fill="none" stroke="#F25C66" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   </g></svg>
