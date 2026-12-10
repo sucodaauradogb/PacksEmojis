@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_atendimento</title>
   <g transform="translate(-12.31, -13.50) scale(1.1923)"><path d="M 26 66 A 38 38 0 0 1 102 66" fill="none" stroke="#2BC4E0" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 26 66 A 38 38 0 0 1 102 66" fill="none" stroke="#9B6BFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 26 66 A 38 38 0 0 1 102 66" fill="none" stroke="#C9D2E3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="16.0" y="56.0" width="22.0" height="36.0" rx="10.0" fill="#FFFFFF" stroke="none" />
   <line x1="28.0" y1="64.0" x2="35.2" y2="64.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="16.0" y="56.0" width="22.0" height="36.0" rx="10.0" fill="none" stroke="#2BC4E0" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_mensagem</title>
-  <g transform="translate(-10.87, -7.36) scale(1.1698)"><g><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="none" stroke="#D6C2FF" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-10.87, -7.36) scale(1.1698)"><g><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="none" stroke="#BBCBFF" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
   </g><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="none" />
-  <line x1="28.0" y1="32.0" x2="64.0" y2="32.0" fill="none" stroke="#D6C2FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="none" stroke="#9B6BFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="44.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#D6C2FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="64.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#D6C2FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="84.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#D6C2FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFE59A" stroke="#D6C2FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="28.0" y1="32.0" x2="64.0" y2="32.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="none" stroke="#5B7CFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="44.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#BBCBFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#BBCBFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="84.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#BBCBFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFE59A" stroke="#BBCBFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>

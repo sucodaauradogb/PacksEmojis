@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_prioridade</title>
-  <defs><linearGradient id="ST_03_Holo_tk_prioridade_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#D6C2FF" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-5.17, -4.15) scale(1.0248)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 34 20 Q 54 14 70 22 Q 88 30 108 22 L 108 66 Q 88 74 70 66 Q 54 58 34 64 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <defs><linearGradient id="ST_03_Holo_tk_prioridade_holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128"><stop offset="0%" stop-color="#FFB3B8" /><stop offset="33%" stop-color="#A5EBF7" /><stop offset="66%" stop-color="#F2F5FA" /><stop offset="100%" stop-color="#FFE59A" /></linearGradient></defs><g transform="translate(-5.17, -4.15) scale(1.0248)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 34 20 Q 54 14 70 22 Q 88 30 108 22 L 108 66 Q 88 74 70 66 Q 54 58 34 64 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 34 20 Q 54 14 70 22 Q 88 30 108 22 L 108 66 Q 88 74 70 66 Q 54 58 34 64 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="16.0" width="12.0" height="98.0" rx="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 34 20 Q 54 14 70 22 Q 88 30 108 22 L 108 66 Q 88 74 70 66 Q 54 58 34 64 Z" fill="url(#ST_03_Holo_tk_prioridade_holo)" stroke="url(#ST_03_Holo_tk_prioridade_holo)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
@@ -10,6 +10,6 @@
   <path d="M 70 42 Q 88 50 108 42 L 108 66 Q 88 74 70 66 Q 54 58 34 64 L 34 46 Z" fill="#CC3A47" stroke="none" />
   <line x1="42.0" y1="28.0" x2="66.0" y2="28.0" fill="none" stroke="#FFB3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 34 20 Q 54 14 70 22 Q 88 30 108 22 L 108 66 Q 88 74 70 66 Q 54 58 34 64 Z" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="24.0" y="16.0" width="12.0" height="98.0" rx="6.0" fill="#9B6BFF" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="24.0" y="16.0" width="12.0" height="98.0" rx="6.0" fill="#C9D2E3" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="106.0,83.0 108.4,87.6 113.0,90.0 108.4,92.4 106.0,97.0 103.6,92.4 99.0,90.0 103.6,87.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
 </g></svg>
