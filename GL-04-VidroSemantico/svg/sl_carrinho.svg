@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_carrinho</title>
-  <g transform="translate(-10.16, -19.88) scale(1.2157)"><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#FFC53D" stroke="none" fill-opacity="0.40" />
+  <g transform="translate(-10.16, -19.88) scale(1.2157)"><path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="#8A97B1" stroke="none" fill-opacity="0.40" />
   <line x1="38.0" y1="46.0" x2="74.0" y2="46.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   <path d="M 31.9 45.8 Q 30.0 38.0 38.0 38.0 L 104.0 38.0 Q 112.0 38.0 110.1 45.8 L 103.9 70.2 Q 102.0 78.0 94.0 78.0 L 48.0 78.0 Q 40.0 78.0 38.1 70.2 Z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <path d="M 14 24 L 26 24 L 40 78 L 36 90 L 100 90" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <line x1="55.0" y1="46.0" x2="58.0" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="73.0" y1="46.0" x2="73.0" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="91.0" y1="46.0" x2="88.0" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="46.0" cy="104.0" r="10.0" fill="#FFC53D" stroke="none" fill-opacity="0.40" />
+  <circle cx="46.0" cy="104.0" r="10.0" fill="#8A97B1" stroke="none" fill-opacity="0.40" />
   <circle cx="46.0" cy="104.0" r="10.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-  <circle cx="92.0" cy="104.0" r="10.0" fill="#FFC53D" stroke="none" fill-opacity="0.40" />
+  <circle cx="92.0" cy="104.0" r="10.0" fill="#8A97B1" stroke="none" fill-opacity="0.40" />
   <circle cx="92.0" cy="104.0" r="10.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <circle cx="46.0" cy="104.0" r="2.5" fill="#FFFFFF" stroke="none" opacity="0.85" />
   <circle cx="92.0" cy="104.0" r="2.5" fill="#FFFFFF" stroke="none" opacity="0.85" />
