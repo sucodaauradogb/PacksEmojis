@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_confirmar</title>
-  <g transform="translate(-10.68, -6.12) scale(1.1402)"><rect x="16.0" y="16.0" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.80, -13.80) scale(1.2157)"><rect x="16.0" y="16.0" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 38 66 L 55 83 L 92 45" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 38 64 L 55 81 L 92 43" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,10.5 110.5,15.4 115.5,18.0 110.5,20.6 108.0,25.5 105.5,20.6 100.5,18.0 105.5,15.4" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

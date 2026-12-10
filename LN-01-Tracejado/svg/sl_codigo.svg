@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_codigo</title><g transform="translate(-13.87, -24.26) scale(1.2979)"><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_codigo</title>
+  <g transform="translate(-15.15, -25.70) scale(1.3191)"><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="74.0" y1="54.0" x2="84.0" y2="64.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <circle cx="40.0" cy="88.0" r="24.0" fill="#FFE59A" stroke="none" fill-opacity="0.5" />

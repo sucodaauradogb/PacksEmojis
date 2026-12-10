@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_escalonamento</title><g transform="translate(-12.86, -11.64) scale(1.2200)"><g transform="translate(3, 3)"><rect x="17.1" y="77.1" width="22.0" height="30.0" rx="6.0" fill="#5B7CFA" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_escalonamento</title>
+  <g transform="translate(-14.12, -12.88) scale(1.2400)"><g transform="translate(3, 3)"><rect x="17.1" y="77.1" width="22.0" height="30.0" rx="6.0" fill="#5B7CFA" stroke="none" />
   <rect x="47.1" y="59.1" width="22.0" height="48.0" rx="6.0" fill="#FF8A3D" stroke="none" />
   <rect x="77.1" y="39.1" width="22.0" height="68.0" rx="6.0" fill="#F25C66" stroke="none" />
   </g><rect x="19.0" y="79.0" width="22.0" height="30.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
@@ -6,5 +8,5 @@
   <rect x="79.0" y="41.0" width="22.0" height="68.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 23.0 65.0 L 55.0 45.0 L 73.0 51.0 L 103.0 21.0" fill="none" stroke="#FFC53D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="108.0,14.0 88.0,18.0 104.0,34.0" fill="#FFC53D" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="28.0,21.0 30.4,25.6 35.0,28.0 30.4,30.4 28.0,35.0 25.6,30.4 21.0,28.0 25.6,25.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

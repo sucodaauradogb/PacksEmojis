@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_rejeitado</title><g transform="translate(-12.10, -9.78) scale(1.1619)"><g transform="translate(3, 3)"><path d="M 37.3 20.7 Q 43.0 15.0 51.0 15.0 L 75.0 15.0 Q 83.0 15.0 88.7 20.7 L 105.3 37.3 Q 111.0 43.0 111.0 51.0 L 111.0 75.0 Q 111.0 83.0 105.3 88.7 L 88.7 105.3 Q 83.0 111.0 75.0 111.0 L 51.0 111.0 Q 43.0 111.0 37.3 105.3 L 20.7 88.7 Q 15.0 83.0 15.0 75.0 L 15.0 51.0 Q 15.0 43.0 20.7 37.3 Z" fill="#F25C66" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_rejeitado</title>
+  <g transform="translate(-15.02, -15.02) scale(1.2157)"><g transform="translate(3, 3)"><path d="M 37.3 20.7 Q 43.0 15.0 51.0 15.0 L 75.0 15.0 Q 83.0 15.0 88.7 20.7 L 105.3 37.3 Q 111.0 43.0 111.0 51.0 L 111.0 75.0 Q 111.0 83.0 105.3 88.7 L 88.7 105.3 Q 83.0 111.0 75.0 111.0 L 51.0 111.0 Q 43.0 111.0 37.3 105.3 L 20.7 88.7 Q 15.0 83.0 15.0 75.0 L 15.0 51.0 Q 15.0 43.0 20.7 37.3 Z" fill="#F25C66" stroke="none" />
   </g><path d="M 39.2 22.6 Q 44.9 16.9 52.9 16.9 L 76.9 16.9 Q 84.9 16.9 90.6 22.6 L 107.2 39.2 Q 112.9 44.9 112.9 52.9 L 112.9 76.9 Q 112.9 84.9 107.2 90.6 L 90.6 107.2 Q 84.9 112.9 76.9 112.9 L 52.9 112.9 Q 44.9 112.9 39.2 107.2 L 22.6 90.6 Q 16.9 84.9 16.9 76.9 L 16.9 52.9 Q 16.9 44.9 22.6 39.2 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="46.9" y1="46.9" x2="82.9" y2="82.9" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="82.9" y1="46.9" x2="46.9" y2="82.9" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFB3B8" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

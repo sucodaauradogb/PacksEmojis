@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_carregando</title>
-  <g transform="translate(-11.42, -6.98) scale(1.1091)"><g><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="none" stroke="#FFE59A" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-12.65, -8.15) scale(1.1273)"><g><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="none" stroke="#FFE59A" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#FFE59A" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#FFE59A" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
   </g><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#1B2433" stroke="none" />

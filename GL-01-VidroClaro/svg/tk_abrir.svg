@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_abrir</title><g transform="translate(-14.08, -14.08) scale(1.2200)"><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.40" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_abrir</title>
+  <g transform="translate(-15.36, -15.36) scale(1.2400)"><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.40" /><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.9" />
   <rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="#BBCBFF" stroke="none" fill-opacity="0.40" />
   <rect x="34.0" y="30.0" width="60.0" height="12.0" rx="4.0" fill="#BBCBFF" stroke="none" fill-opacity="0.40" />
   <rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
@@ -9,6 +11,6 @@
   <path d="M 18 52 L 64 80 L 110 52 L 110 104 Q 110 112 102 112 L 26 112 Q 18 112 18 104 Z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <line x1="22.0" y1="108.0" x2="48.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="106.0" y1="108.0" x2="80.0" y2="84.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="106.0,14.5 108.5,19.4 113.5,22.0 108.5,24.6 106.0,29.5 103.5,24.6 98.5,22.0 103.5,19.4" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
-  <circle cx="18.0" cy="28.0" r="3.5" fill="#FFFFFF" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  
+  
 </g></svg>

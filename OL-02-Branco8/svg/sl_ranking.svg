@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_ranking</title>
-  <g transform="translate(-8.30, -4.91) scale(1.1296)"><path d="M 36 32 L 20 32 Q 14 32 14 44 Q 14 58 34 58" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-9.48, -10.63) scale(1.1481)"><path d="M 36 32 L 20 32 Q 14 32 14 44 Q 14 58 34 58" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 36 32 L 20 32 Q 14 32 14 44 Q 14 58 34 58" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 92 32 L 108 32 Q 114 32 114 44 Q 114 58 94 58" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 92 32 L 108 32 Q 114 32 114 44 Q 114 58 94 58" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 34 20 L 94 20 L 90 56 Q 86 78 64 78 Q 42 78 38 56 Z" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="56.0" y="76.0" width="16.0" height="18.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="36.0" y="94.0" width="56.0" height="16.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,11.0 110.4,15.6 115.0,18.0 110.4,20.4 108.0,25.0 105.6,20.4 101.0,18.0 105.6,15.6" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

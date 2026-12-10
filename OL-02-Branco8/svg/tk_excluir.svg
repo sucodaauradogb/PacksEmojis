@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_excluir</title>
-  <g transform="translate(-17.33, -11.35) scale(1.1961)"><path d="M 30.9 49.9 Q 30.0 42.0 38.0 42.0 L 90.0 42.0 Q 98.0 42.0 97.1 49.9 L 90.9 102.1 Q 90.0 110.0 82.0 110.0 L 46.0 110.0 Q 38.0 110.0 37.1 102.1 Z" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.80, -12.59) scale(1.2157)"><path d="M 30.9 49.9 Q 30.0 42.0 38.0 42.0 L 90.0 42.0 Q 98.0 42.0 97.1 49.9 L 90.9 102.1 Q 90.0 110.0 82.0 110.0 L 46.0 110.0 Q 38.0 110.0 37.1 102.1 Z" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.0" y1="56.0" x2="54.0" y2="96.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="64.0" y1="56.0" x2="64.0" y2="96.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="76.0" y1="56.0" x2="74.0" y2="96.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="48.0" y="16.0" width="32.0" height="14.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="22.0" y="28.0" width="84.0" height="14.0" rx="7.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_caso</title><g transform="translate(-5.49, -5.49) scale(1.0609)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_caso</title>
+  <g transform="translate(-6.63, -6.63) scale(1.0783)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

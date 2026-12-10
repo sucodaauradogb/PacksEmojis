@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_catalogo</title><g transform="translate(-17.33, -18.60) scale(1.2708)"><g transform="translate(3, 3)"><rect x="18.9" y="18.9" width="88.0" height="26.0" rx="7.0" fill="#FFC53D" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_catalogo</title>
+  <g transform="translate(-18.67, -19.96) scale(1.2917)"><g transform="translate(3, 3)"><rect x="18.9" y="18.9" width="88.0" height="26.0" rx="7.0" fill="#FFC53D" stroke="none" />
   <rect x="22.9" y="48.9" width="84.0" height="26.0" rx="7.0" fill="#FF8A3D" stroke="none" />
   <rect x="16.9" y="78.9" width="90.0" height="28.0" rx="7.0" fill="#35C98A" stroke="none" />
   </g><rect x="20.8" y="20.8" width="88.0" height="26.0" rx="7.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

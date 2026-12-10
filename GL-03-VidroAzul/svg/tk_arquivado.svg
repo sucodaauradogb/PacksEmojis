@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_arquivado</title><g transform="translate(-11.08, -6.97) scale(1.1731)"><rect x="22.0" y="42.0" width="84.0" height="68.0" rx="10.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_arquivado</title>
+  <g transform="translate(-12.31, -14.69) scale(1.1923)"><rect x="22.0" y="42.0" width="84.0" height="68.0" rx="10.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
   <line x1="34.0" y1="50.0" x2="66.0" y2="50.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   <rect x="22.0" y="42.0" width="84.0" height="68.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <rect x="14.0" y="22.0" width="100.0" height="24.0" rx="8.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
   <line x1="24.0" y1="30.0" x2="56.0" y2="30.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   <rect x="14.0" y="22.0" width="100.0" height="24.0" rx="8.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <rect x="46.0" y="62.0" width="36.0" height="14.0" rx="5.0" fill="#FFFFFF" stroke="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,9.5 110.2,13.8 114.5,16.0 110.2,18.2 108.0,22.5 105.8,18.2 101.5,16.0 105.8,13.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  
 </g></svg>

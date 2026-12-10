@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>md_cargo</title>
-  <g transform="translate(-12.69, -8.62) scale(1.1619)"><g><path d="M 22.0 32.0 Q 22.0 22.0 32.0 22.0 L 56.0 22.0 Q 66.0 22.0 73.1 29.1 L 102.9 58.9 Q 110.0 66.0 102.9 73.1 L 73.1 102.9 Q 66.0 110.0 58.9 102.9 L 29.1 73.1 Q 22.0 66.0 22.0 56.0 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.94, -9.81) scale(1.1810)"><g><path d="M 22.0 32.0 Q 22.0 22.0 32.0 22.0 L 56.0 22.0 Q 66.0 22.0 73.1 29.1 L 102.9 58.9 Q 110.0 66.0 102.9 73.1 L 73.1 102.9 Q 66.0 110.0 58.9 102.9 L 29.1 73.1 Q 22.0 66.0 22.0 56.0 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="32.0" y1="32.0" x2="56.0" y2="32.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 22.0 32.0 Q 22.0 22.0 32.0 22.0 L 56.0 22.0 Q 66.0 22.0 73.1 29.1 L 102.9 58.9 Q 110.0 66.0 102.9 73.1 L 73.1 102.9 Q 66.0 110.0 58.9 102.9 L 29.1 73.1 Q 22.0 66.0 22.0 56.0 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="44.0" cy="44.0" r="8.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round" />

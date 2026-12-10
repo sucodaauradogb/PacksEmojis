@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_voltar</title>
-  <g transform="translate(-12.40, -8.84) scale(1.1845)"><g transform="translate(4, 4)"><path d="M 46 22 L 16 46 L 46 70 L 46 54 L 78 54 Q 94 54 94 72 Q 94 90 76 90 L 34 90 Q 26 90 26 98 Q 26 106 34 106 L 78 106 Q 112 106 112 72 Q 112 38 78 38 L 46 38 Z" fill="#BBCBFF" stroke="none" />
+  <g transform="translate(-13.65, -10.04) scale(1.2039)"><g transform="translate(4, 4)"><path d="M 46 22 L 16 46 L 46 70 L 46 54 L 78 54 Q 94 54 94 72 Q 94 90 76 90 L 34 90 Q 26 90 26 98 Q 26 106 34 106 L 78 106 Q 112 106 112 72 Q 112 38 78 38 L 46 38 Z" fill="#BBCBFF" stroke="none" />
   <polygon points="102.0,15.0 104.4,19.6 109.0,22.0 104.4,24.4 102.0,29.0 99.6,24.4 95.0,22.0 99.6,19.6" fill="#FFE59A" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
 </g><g><line x1="48.0" y1="45.0" x2="78.0" y2="45.0" fill="none" stroke="#BBCBFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 46 22 L 16 46 L 46 70 L 46 54 L 78 54 Q 94 54 94 72 Q 94 90 76 90 L 34 90 Q 26 90 26 98 Q 26 106 34 106 L 78 106 Q 112 106 112 72 Q 112 38 78 38 L 46 38 Z" fill="none" stroke="#1B2433" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />

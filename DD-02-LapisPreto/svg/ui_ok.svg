@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_ok</title><g transform="translate(-12.25, -12.25) scale(1.1731)"><circle cx="65.1" cy="65.1" r="50.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_ok</title>
+  <g transform="translate(-13.50, -13.50) scale(1.1923)"><circle cx="65.1" cy="65.1" r="50.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 42.1 65.1 L 58.1 81.1 L 89.1 48.1" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.9" cy="64.9" r="50.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 41.9 64.9 L 57.9 80.9 L 88.9 47.9" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

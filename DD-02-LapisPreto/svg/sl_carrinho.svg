@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carrinho</title><g transform="translate(-10.16, -19.73) scale(1.1961)"><path d="M 32.6 46.5 Q 30.7 38.7 38.7 38.7 L 104.7 38.7 Q 112.7 38.7 110.8 46.5 L 104.6 70.9 Q 102.7 78.7 94.7 78.7 L 48.7 78.7 Q 40.7 78.7 38.8 70.9 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_carrinho</title>
+  <g transform="translate(-11.37, -21.10) scale(1.2157)"><path d="M 32.6 46.5 Q 30.7 38.7 38.7 38.7 L 104.7 38.7 Q 112.7 38.7 110.8 46.5 L 104.6 70.9 Q 102.7 78.7 94.7 78.7 L 48.7 78.7 Q 40.7 78.7 38.8 70.9 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 14.7 24.7 L 26.7 24.7 L 40.7 78.7 L 36.7 90.7 L 100.7 90.7" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="55.7" y1="46.7" x2="58.7" y2="70.7" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="73.7" y1="46.7" x2="73.7" y2="70.7" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>md_antiraid</title>
-  <g transform="translate(-14.75, -4.76) scale(1.1091)"><g transform="translate(6, 6)"><path d="M 22 22 L 38 22 L 38 34 L 54 34 L 54 22 L 74 22 L 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 22 108 Z" fill="#1B2433" stroke="none" />
+  <g transform="translate(-16.04, -5.89) scale(1.1273)"><g transform="translate(6, 6)"><path d="M 22 22 L 38 22 L 38 34 L 54 34 L 54 22 L 74 22 L 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 22 108 Z" fill="#1B2433" stroke="none" />
   <path d="M 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 70 108 Z" fill="#1B2433" stroke="none" />
   <line x1="30.0" y1="42.0" x2="30.0" y2="88.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 22 22 L 38 22 L 38 34 L 54 34 L 54 22 L 74 22 L 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 22 108 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />

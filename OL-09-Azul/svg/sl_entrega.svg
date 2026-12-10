@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_entrega</title>
-  <g transform="translate(-8.30, -7.17) scale(1.1296)"><rect x="14.0" y="34.0" width="64.0" height="54.0" rx="8.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-9.48, -16.37) scale(1.1481)"><rect x="14.0" y="34.0" width="64.0" height="54.0" rx="8.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 78 48 L 100 48 Q 112 48 114 64 L 114 88 L 78 88 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="86.0" y="56.0" width="18.0" height="16.0" rx="4.0" fill="none" stroke="#5B7CFA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="38.0" cy="94.0" r="12.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="94.0" cy="94.0" r="12.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="38.0" cy="94.0" r="3.0" fill="#5B7CFA" stroke="none" />
   <circle cx="94.0" cy="94.0" r="3.0" fill="#5B7CFA" stroke="none" />
-  <polygon points="106.0,19.0 108.4,23.6 113.0,26.0 108.4,28.4 106.0,33.0 103.6,28.4 99.0,26.0 103.6,23.6" fill="none" stroke="#5B7CFA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

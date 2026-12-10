@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_categoria</title><g transform="translate(-12.25, -8.73) scale(1.1731)"><g transform="translate(3, 3)"><rect x="28.0" y="20.0" width="72.0" height="26.0" rx="8.0" fill="#FFC53D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="22.0" y="34.0" width="84.0" height="28.0" rx="8.0" fill="#FF8A3D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="16.0" y="48.0" width="96.0" height="62.0" rx="10.0" fill="#5B7CFA" stroke="none" />
-  </g><rect x="15.5" y="47.5" width="96.0" height="62.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="43.5" y="69.5" width="40.0" height="14.0" rx="5.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_categoria</title>
+  <g transform="translate(-18.24, -18.24) scale(1.2653)"><g transform="translate(3, 3)"><path d="M 66.9 64.0 L 65.0 63.5 L 63.1 64.0 L 25.8 83.5 L 24.7 84.3 L 23.9 85.6 L 23.6 87.0 L 23.9 88.4 L 24.7 89.7 L 25.8 90.5 L 63.1 110.0 L 65.0 110.5 L 66.9 110.0 L 104.2 90.5 L 105.3 89.7 L 106.1 88.4 L 106.4 87.0 L 106.1 85.6 L 105.3 84.3 L 104.2 83.5 Z" fill="#9B6BFF" stroke="none" />
+  <path d="M 66.9 42.0 L 65.0 41.5 L 63.1 42.0 L 25.8 61.5 L 24.7 62.3 L 23.9 63.6 L 23.6 65.0 L 23.9 66.4 L 24.7 67.7 L 25.8 68.5 L 63.1 88.0 L 65.0 88.5 L 66.9 88.0 L 104.2 68.5 L 105.3 67.7 L 106.1 66.4 L 106.4 65.0 L 106.1 63.6 L 105.3 62.3 L 104.2 61.5 Z" fill="#2BC4E0" stroke="none" />
+  <path d="M 66.9 20.0 L 65.0 19.5 L 63.1 20.0 L 25.8 39.5 L 24.7 40.3 L 23.9 41.6 L 23.6 43.0 L 23.9 44.4 L 24.7 45.7 L 25.8 46.5 L 63.1 66.0 L 65.0 66.5 L 66.9 66.0 L 104.2 46.5 L 105.3 45.7 L 106.1 44.4 L 106.4 43.0 L 106.1 41.6 L 105.3 40.3 L 104.2 39.5 Z" fill="#5B7CFA" stroke="none" /></g>
+  <path d="M 66.5 63.6 L 64.6 63.1 L 62.7 63.6 L 25.4 83.1 L 24.3 83.9 L 23.5 85.2 L 23.2 86.6 L 23.5 88.0 L 24.3 89.3 L 25.4 90.1 L 62.7 109.6 L 64.6 110.1 L 66.5 109.6 L 103.8 90.1 L 104.9 89.3 L 105.7 88.0 L 106.0 86.6 L 105.7 85.2 L 104.9 83.9 L 103.8 83.1 Z" fill="none" stroke="#1B2433" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  <path d="M 66.5 41.6 L 64.6 41.1 L 62.7 41.6 L 25.4 61.1 L 24.3 61.9 L 23.5 63.2 L 23.2 64.6 L 23.5 66.0 L 24.3 67.3 L 25.4 68.1 L 62.7 87.6 L 64.6 88.1 L 66.5 87.6 L 103.8 68.1 L 104.9 67.3 L 105.7 66.0 L 106.0 64.6 L 105.7 63.2 L 104.9 61.9 L 103.8 61.1 Z" fill="none" stroke="#1B2433" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  <path d="M 66.5 19.6 L 64.6 19.1 L 62.7 19.6 L 25.4 39.1 L 24.3 39.9 L 23.5 41.2 L 23.2 42.6 L 23.5 44.0 L 24.3 45.3 L 25.4 46.1 L 62.7 65.6 L 64.6 66.1 L 66.5 65.6 L 103.8 46.1 L 104.9 45.3 L 105.7 44.0 L 106.0 42.6 L 105.7 41.2 L 104.9 39.9 L 103.8 39.1 Z" fill="none" stroke="#1B2433" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  </g></svg>

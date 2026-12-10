@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_mensagem</title><g transform="translate(-15.12, -16.33) scale(1.2079)"><path d="M 29.2 23.2 L 101.2 23.2 Q 113.2 23.2 113.2 35.2 L 113.2 79.2 Q 113.2 91.2 101.2 91.2 L 53.2 91.2 L 29.2 109.2 L 33.2 91.2 L 29.2 91.2 Q 17.2 91.2 17.2 79.2 L 17.2 35.2 Q 17.2 23.2 29.2 23.2 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_mensagem</title>
+  <g transform="translate(-16.42, -17.64) scale(1.2277)"><path d="M 29.2 23.2 L 101.2 23.2 Q 113.2 23.2 113.2 35.2 L 113.2 79.2 Q 113.2 91.2 101.2 91.2 L 53.2 91.2 L 29.2 109.2 L 33.2 91.2 L 29.2 91.2 Q 17.2 91.2 17.2 79.2 L 17.2 35.2 Q 17.2 23.2 29.2 23.2 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="45.2" cy="57.2" r="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="65.2" cy="57.2" r="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="85.2" cy="57.2" r="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

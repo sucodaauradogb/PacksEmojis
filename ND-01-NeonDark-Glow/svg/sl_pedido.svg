@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_pedido</title>
-  <g transform="translate(-18.53, -10.16) scale(1.1961)"><g><path d="M 26 22 Q 26 16 32 16 L 96 16 Q 102 16 102 22 L 102 108 L 90 100 L 78 108 L 64 100 L 50 108 L 38 100 L 26 108 Z" fill="none" stroke="#A6F0CC" stroke-width="10.0" stroke-linecap="round" stroke-linejoin="round" />
-  </g><path d="M 26 22 Q 26 16 32 16 L 96 16 Q 102 16 102 22 L 102 108 L 90 100 L 78 108 L 64 100 L 50 108 L 38 100 L 26 108 Z" fill="#1B2433" stroke="none" />
-  <path d="M 86 16 L 102 16 L 102 108 L 90 100 L 86 103 Z" fill="#1B2433" stroke="none" />
-  <path d="M 26 22 Q 26 16 32 16 L 96 16 Q 102 16 102 22 L 102 108 L 90 100 L 78 108 L 64 100 L 50 108 L 38 100 L 26 108 Z" fill="none" stroke="#35C98A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="38.0" y="28.0" width="52.0" height="12.0" rx="5.0" fill="#1B2433" stroke="#A6F0CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <line x1="38.0" y1="54.0" x2="88.0" y2="54.0" fill="none" stroke="#A6F0CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <line x1="38.0" y1="70.0" x2="88.0" y2="70.0" fill="none" stroke="#A6F0CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <line x1="38.0" y1="86.0" x2="68.0" y2="86.0" fill="none" stroke="#A6F0CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="#FFE59A" stroke="#A6F0CC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-</g></svg>
+  <g transform="translate(-11.08, -7.10) scale(1.1376)"><g><path d="M 44 50 L 44 38 Q 44 18 64 18 Q 84 18 84 38 L 84 50" fill="none" stroke="#A5EBF7" stroke-linecap="round" stroke-linejoin="round" stroke-width="10.0" />
+  <path d="M 31.3 42.0 L 28.4 42.5 L 25.9 44.1 L 24.2 46.5 L 23.4 49.3 L 18.7 103.3 L 19.1 106.6 L 20.8 109.4 L 23.5 111.3 L 26.7 112.0 L 101.3 112.0 L 104.5 111.3 L 107.2 109.4 L 108.9 106.6 L 109.3 103.3 L 104.6 49.3 L 103.8 46.5 L 102.1 44.1 L 99.6 42.5 L 96.7 42.0 Z" fill="none" stroke="#FFC9A3" stroke-linecap="round" stroke-linejoin="round" stroke-width="10.0" />
+  <path d="M 46 82 L 58 94 L 82 70" fill="none" stroke="#FFC9A3" stroke-linecap="round" stroke-linejoin="round" stroke-width="10.0" /></g>
+  <path d="M 44 50 L 44 38 Q 44 18 64 18 Q 84 18 84 38 L 84 50" fill="none" stroke="#2BC4E0" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" />
+  <path d="M 31.3 42.0 L 28.4 42.5 L 25.9 44.1 L 24.2 46.5 L 23.4 49.3 L 18.7 103.3 L 19.1 106.6 L 20.8 109.4 L 23.5 111.3 L 26.7 112.0 L 101.3 112.0 L 104.5 111.3 L 107.2 109.4 L 108.9 106.6 L 109.3 103.3 L 104.6 49.3 L 103.8 46.5 L 102.1 44.1 L 99.6 42.5 L 96.7 42.0 Z" fill="#1B2433" stroke="none" />
+  <path d="M 34.0 54.0 L 34.0 80.0" fill="none" stroke="#FFC9A3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  <path d="M 31.3 42.0 L 28.4 42.5 L 25.9 44.1 L 24.2 46.5 L 23.4 49.3 L 18.7 103.3 L 19.1 106.6 L 20.8 109.4 L 23.5 111.3 L 26.7 112.0 L 101.3 112.0 L 104.5 111.3 L 107.2 109.4 L 108.9 106.6 L 109.3 103.3 L 104.6 49.3 L 103.8 46.5 L 102.1 44.1 L 99.6 42.5 L 96.7 42.0 Z" fill="none" stroke="#FF8A3D" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+  <path d="M 48.0 54.0 L 48.0 53.4 L 47.8 52.8 L 47.6 52.2 L 47.2 51.6 L 46.8 51.2 L 46.4 50.8 L 45.8 50.4 L 45.2 50.2 L 44.6 50.0 L 44.0 50.0 L 43.4 50.0 L 42.8 50.2 L 42.2 50.4 L 41.6 50.8 L 41.2 51.2 L 40.8 51.6 L 40.4 52.2 L 40.2 52.8 L 40.0 53.4 L 40.0 54.0 L 40.0 54.6 L 40.2 55.2 L 40.4 55.8 L 40.8 56.4 L 41.2 56.8 L 41.6 57.2 L 42.2 57.6 L 42.8 57.8 L 43.4 58.0 L 44.0 58.0 L 44.6 58.0 L 45.2 57.8 L 45.8 57.6 L 46.4 57.2 L 46.8 56.8 L 47.2 56.4 L 47.6 55.8 L 47.8 55.2 L 48.0 54.6 Z" fill="#1B2433" stroke="none" />
+  <path d="M 88.0 54.0 L 88.0 53.4 L 87.8 52.8 L 87.6 52.2 L 87.2 51.6 L 86.8 51.2 L 86.4 50.8 L 85.8 50.4 L 85.2 50.2 L 84.6 50.0 L 84.0 50.0 L 83.4 50.0 L 82.8 50.2 L 82.2 50.4 L 81.6 50.8 L 81.2 51.2 L 80.8 51.6 L 80.4 52.2 L 80.2 52.8 L 80.0 53.4 L 80.0 54.0 L 80.0 54.6 L 80.2 55.2 L 80.4 55.8 L 80.8 56.4 L 81.2 56.8 L 81.6 57.2 L 82.2 57.6 L 82.8 57.8 L 83.4 58.0 L 84.0 58.0 L 84.6 58.0 L 85.2 57.8 L 85.8 57.6 L 86.4 57.2 L 86.8 56.8 L 87.2 56.4 L 87.6 55.8 L 87.8 55.2 L 88.0 54.6 Z" fill="#1B2433" stroke="none" />
+  <path d="M 46 82 L 58 94 L 82 70" fill="none" stroke="#FF8A3D" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
+  <path d="M 46 82 L 58 94 L 82 70" fill="none" stroke="#FFC9A3" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" />
+  <polygon points="110.0,10.0 111.9,16.1 118.0,18.0 111.9,19.9 110.0,26.0 108.1,19.9 102.0,18.0 108.1,16.1" fill="#FFE59A" stroke="#FFE59A" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" />
+  <circle cx="18.0" cy="22.0" r="4.0" fill="#FFC9A3" stroke="#FFC9A3" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" /></g></svg>

@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_nota</title><g transform="translate(-15.67, -15.05) scale(1.2449)"><rect x="17.4" y="19.4" width="74.0" height="88.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_nota</title>
+  <g transform="translate(-16.98, -16.35) scale(1.2653)"><rect x="17.4" y="19.4" width="74.0" height="88.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="31.4" y1="41.4" x2="67.4" y2="41.4" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="31.4" y1="57.4" x2="61.4" y2="57.4" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="31.4" y1="73.4" x2="53.4" y2="73.4" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_excluir</title><g transform="translate(-14.25, -13.02) scale(1.2323)"><path d="M 30.6 49.6 Q 29.7 41.7 37.7 41.7 L 89.7 41.7 Q 97.7 41.7 96.8 49.6 L 90.6 101.8 Q 89.7 109.7 81.7 109.7 L 45.7 109.7 Q 37.7 109.7 36.8 101.8 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_excluir</title>
+  <g transform="translate(-15.54, -14.28) scale(1.2525)"><path d="M 30.6 49.6 Q 29.7 41.7 37.7 41.7 L 89.7 41.7 Q 97.7 41.7 96.8 49.6 L 90.6 101.8 Q 89.7 109.7 81.7 109.7 L 45.7 109.7 Q 37.7 109.7 36.8 101.8 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="51.7" y1="55.7" x2="53.7" y2="95.7" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="63.7" y1="55.7" x2="63.7" y2="95.7" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="75.7" y1="55.7" x2="73.7" y2="95.7" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

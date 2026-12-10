@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_destimeout</title><g transform="translate(-12.70, -14.51) scale(1.2079)"><path d="M 18.8 48.8 L 38.8 48.8 L 66.8 24.8 L 66.8 104.8 L 38.8 80.8 L 18.8 80.8 Q 14.8 80.8 14.8 74.8 L 14.8 54.8 Q 14.8 48.8 18.8 48.8 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_destimeout</title>
+  <g transform="translate(-13.96, -15.80) scale(1.2277)"><path d="M 18.8 48.8 L 38.8 48.8 L 66.8 24.8 L 66.8 104.8 L 38.8 80.8 L 18.8 80.8 Q 14.8 80.8 14.8 74.8 L 14.8 54.8 Q 14.8 48.8 18.8 48.8 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="38.8" y1="50.8" x2="38.8" y2="78.8" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 80 46 A 22 22 0 0 1 80 82" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 96 32 A 40 40 0 0 1 96 96" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

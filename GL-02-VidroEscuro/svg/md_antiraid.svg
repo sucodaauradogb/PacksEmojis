@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_antiraid</title><g transform="translate(-17.53, -7.87) scale(1.2079)"><path d="M 22 22 L 38 22 L 38 34 L 54 34 L 54 22 L 74 22 L 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 22 108 Z" fill="#1B2433" stroke="none" fill-opacity="0.55" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_antiraid</title>
+  <g transform="translate(-24.18, -25.56) scale(1.3778)"><path d="M 22 22 L 38 22 L 38 34 L 54 34 L 54 22 L 74 22 L 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 22 108 Z" fill="#1B2433" stroke="none" fill-opacity="0.55" />
   <line x1="30.0" y1="42.0" x2="30.0" y2="88.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   <path d="M 22 22 L 38 22 L 38 34 L 54 34 L 54 22 L 74 22 L 74 34 L 90 34 L 90 22 L 106 22 L 106 108 L 22 108 Z" fill="none" stroke="#A6F0CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-  <path d="M 48 108 L 48 76 A 16 16 0 0 1 80 76 L 80 108 Z" fill="#1B2433" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.55" />
+  <path d="M 48 108 L 48 76 A 16 16 0 0 1 80 76 L 80 108 Z" fill="#1B2433" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.55" /><path d="M 48 108 L 48 76 A 16 16 0 0 1 80 76 L 80 108 Z" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#A6F0CC" stroke-width="3" opacity="0.9" />
   <line x1="34.0" y1="52.0" x2="48.0" y2="52.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="80.0" y1="58.0" x2="94.0" y2="58.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,9.5 110.2,13.8 114.5,16.0 110.2,18.2 108.0,22.5 105.8,18.2 101.5,16.0 105.8,13.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  
 </g></svg>

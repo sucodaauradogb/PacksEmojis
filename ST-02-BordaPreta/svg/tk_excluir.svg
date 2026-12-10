@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_excluir</title><g transform="translate(-4.30, -3.26) scale(1.0427)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 30.9 49.9 Q 30.0 42.0 38.0 42.0 L 90.0 42.0 Q 98.0 42.0 97.1 49.9 L 90.9 102.1 Q 90.0 110.0 82.0 110.0 L 46.0 110.0 Q 38.0 110.0 37.1 102.1 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_excluir</title>
+  <g transform="translate(-5.42, -4.36) scale(1.0598)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 30.9 49.9 Q 30.0 42.0 38.0 42.0 L 90.0 42.0 Q 98.0 42.0 97.1 49.9 L 90.9 102.1 Q 90.0 110.0 82.0 110.0 L 46.0 110.0 Q 38.0 110.0 37.1 102.1 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 30.9 49.9 Q 30.0 42.0 38.0 42.0 L 90.0 42.0 Q 98.0 42.0 97.1 49.9 L 90.9 102.1 Q 90.0 110.0 82.0 110.0 L 46.0 110.0 Q 38.0 110.0 37.1 102.1 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="48.0" y="16.0" width="32.0" height="14.0" rx="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="22.0" y="28.0" width="84.0" height="14.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

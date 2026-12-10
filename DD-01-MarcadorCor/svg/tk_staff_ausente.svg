@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_staff_ausente</title><g transform="translate(-16.52, -17.74) scale(1.2200)"><g transform="translate(3, 3)"><circle cx="53.1" cy="41.1" r="20.0" fill="#9B6BFF" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_staff_ausente</title>
+  <g transform="translate(-17.84, -19.08) scale(1.2400)"><g transform="translate(3, 3)"><circle cx="53.1" cy="41.1" r="20.0" fill="#9B6BFF" stroke="none" />
   <path d="M 17.1 105.1 Q 17.1 69.1 53.1 69.1 Q 85.1 69.1 89.1 99.1 L 81.1 109.1 L 25.1 109.1 Q 17.1 109.1 17.1 105.1 Z" fill="#9B6BFF" stroke="none" />
   <circle cx="89.1" cy="87.1" r="22.0" fill="#5B7CFA" stroke="none" />
   </g><circle cx="55.0" cy="43.0" r="20.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

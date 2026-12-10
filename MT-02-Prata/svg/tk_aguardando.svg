@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_aguardando</title><defs><linearGradient id="MT_02_Prata_tk_aguardando_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="25%" stop-color="#D5DAE3" /><stop offset="50%" stop-color="#8A97B1" /><stop offset="75%" stop-color="#E8ECF3" /><stop offset="100%" stop-color="#6B778F" /></linearGradient></defs><g transform="translate(-12.55, -12.55) scale(1.1961)"><circle cx="64.0" cy="64.0" r="48.0" fill="url(#MT_02_Prata_tk_aguardando_mt)" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_aguardando</title>
+  <defs><linearGradient id="MT_02_Prata_tk_aguardando_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="25%" stop-color="#D5DAE3" /><stop offset="50%" stop-color="#8A97B1" /><stop offset="75%" stop-color="#E8ECF3" /><stop offset="100%" stop-color="#6B778F" /></linearGradient></defs><g transform="translate(-13.80, -13.80) scale(1.2157)"><circle cx="64.0" cy="64.0" r="48.0" fill="url(#MT_02_Prata_tk_aguardando_mt)" stroke="none" />
   <path d="M 33.6 54.2 A 39.0 39.0 0 0 1 58.1 30.9" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="64.0" r="48.0" fill="none" stroke="#4B566E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="64.0" r="34.0" fill="#FFFFFF" stroke="#4B566E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="64.0" y1="64.0" x2="64.0" y2="40.0" fill="none" stroke="#4B566E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="64.0" y1="64.0" x2="82.0" y2="76.0" fill="none" stroke="#4B566E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.0" cy="64.0" r="5.0" fill="url(#MT_02_Prata_tk_aguardando_mt)" stroke="none" />
-  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFFFFF" stroke="#4B566E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

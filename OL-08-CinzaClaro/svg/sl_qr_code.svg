@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_qr_code</title>
-  <g transform="translate(-8.30, -8.30) scale(1.1296)"><rect x="30.0" y="14.0" width="68.0" height="100.0" rx="14.0" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="38.0" y="24.0" width="52.0" height="74.0" rx="6.0" fill="none" stroke="#F2F5FA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="46.0" y="34.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="68.0" y="34.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="46.0" y="56.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="#F2F5FA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="64.0" cy="106.0" r="3.5" fill="#F2F5FA" stroke="none" />
-</g></svg>
+  <g transform="translate(-4.41, -4.41) scale(1.0690)"><path d="M 100.0 10.0 L 28.0 10.0 L 23.3 10.6 L 19.0 12.4 L 15.3 15.3 L 12.4 19.0 L 10.6 23.3 L 10.0 28.0 L 10.0 100.0 L 10.6 104.7 L 12.4 109.0 L 15.3 112.7 L 19.0 115.6 L 23.3 117.4 L 28.0 118.0 L 100.0 118.0 L 104.7 117.4 L 109.0 115.6 L 112.7 112.7 L 115.6 109.0 L 117.4 104.7 L 118.0 100.0 L 118.0 28.0 L 117.4 23.3 L 115.6 19.0 L 112.7 15.3 L 109.0 12.4 L 104.7 10.6 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 24 24 L 50 24 L 50 50 L 24 50 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 33 33 L 41 33 L 41 41 L 33 41 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 78 24 L 104 24 L 104 50 L 78 50 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 87 33 L 95 33 L 95 41 L 87 41 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 24 78 L 50 78 L 50 104 L 24 104 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 33 87 L 41 87 L 41 95 L 33 95 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" />
+  <path d="M 63 27 L 66 27 L 66 30 L 63 30 Z M 63 41 L 66 41 L 66 44 L 63 44 Z M 71 55 L 74 55 L 74 58 L 71 58 Z M 63 65 L 66 65 L 66 68 L 63 68 Z M 85 63 L 88 63 L 88 66 L 85 66 Z M 99 63 L 102 63 L 102 66 L 99 66 Z M 63 85 L 66 85 L 66 88 L 63 88 Z M 77 77 L 80 77 L 80 80 L 77 80 Z M 91 85 L 94 85 L 94 88 L 91 88 Z M 101 99 L 104 99 L 104 102 L 101 102 Z M 77 99 L 80 99 L 80 102 L 77 102 Z M 63 101 L 66 101 L 66 104 L 63 104 Z M 89 101 L 92 101 L 92 104 L 89 104 Z M 41 63 L 44 63 L 44 66 L 41 66 Z M 27 63 L 30 63 L 30 66 L 27 66 Z" fill="none" stroke="#F2F5FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.0" /></g></svg>

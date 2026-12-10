@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_transcricao</title><defs><linearGradient id="MT_01_Ouro_tk_transcricao_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFF3B0" /><stop offset="25%" stop-color="#FFD34D" /><stop offset="50%" stop-color="#C8901A" /><stop offset="75%" stop-color="#FFE27A" /><stop offset="100%" stop-color="#A9710F" /></linearGradient></defs><g transform="translate(-18.12, -9.90) scale(1.1731)"><path d="M 26 22 Q 26 16 32 16 L 76 16 L 102 42 L 102 106 Q 102 112 96 112 L 32 112 Q 26 112 26 106 Z" fill="url(#MT_01_Ouro_tk_transcricao_mt)" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_transcricao</title>
+  <defs><linearGradient id="MT_01_Ouro_tk_transcricao_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFF3B0" /><stop offset="25%" stop-color="#FFD34D" /><stop offset="50%" stop-color="#C8901A" /><stop offset="75%" stop-color="#FFE27A" /><stop offset="100%" stop-color="#A9710F" /></linearGradient></defs><g transform="translate(-13.80, -13.80) scale(1.2157)"><path d="M 26 22 Q 26 16 32 16 L 76 16 L 102 42 L 102 106 Q 102 112 96 112 L 32 112 Q 26 112 26 106 Z" fill="url(#MT_01_Ouro_tk_transcricao_mt)" stroke="none" />
   <path d="M 86 16 L 102 42 L 102 106 Q 102 112 96 112 L 86 112 Z" fill="url(#MT_01_Ouro_tk_transcricao_mt)" stroke="none" />
   <path d="M 26 22 Q 26 16 32 16 L 76 16 L 102 42 L 102 106 Q 102 112 96 112 L 32 112 Q 26 112 26 106 Z" fill="none" stroke="#7A5410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 76 16 L 76 36 Q 76 42 82 42 L 102 42 Z" fill="url(#MT_01_Ouro_tk_transcricao_mt)" stroke="#7A5410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="40.0" y1="56.0" x2="86.0" y2="56.0" fill="none" stroke="#7A5410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="40.0" y1="72.0" x2="86.0" y2="72.0" fill="none" stroke="#7A5410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="40.0" y1="88.0" x2="70.0" y2="88.0" fill="none" stroke="#7A5410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFFFFF" stroke="#7A5410" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

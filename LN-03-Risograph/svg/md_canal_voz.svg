@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_voz</title><g transform="translate(-10.68, -11.82) scale(1.1402)"><g transform="translate(3, 2)"><rect x="44.0" y="16.0" width="40.0" height="56.0" rx="20.0" fill="none" stroke="#2BC4E0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_canal_voz</title>
+  <g transform="translate(-11.91, -13.07) scale(1.1589)"><g transform="translate(3, 2)"><rect x="44.0" y="16.0" width="40.0" height="56.0" rx="20.0" fill="none" stroke="#2BC4E0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.0" y1="34.0" x2="76.0" y2="34.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.0" y1="46.0" x2="76.0" y2="46.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.0" y1="58.0" x2="76.0" y2="58.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />

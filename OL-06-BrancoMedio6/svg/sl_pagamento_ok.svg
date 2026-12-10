@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_pagamento_ok</title>
-  <g transform="translate(-12.55, -12.55) scale(1.1961)"><circle cx="54.0" cy="58.0" r="38.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.80, -16.24) scale(1.2157)"><circle cx="54.0" cy="58.0" r="38.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="54.0" cy="58.0" r="26.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="86.0" cy="86.0" r="26.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 74 86 L 82 94 L 98 78" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="102.0,15.0 104.4,19.6 109.0,22.0 104.4,24.4 102.0,29.0 99.6,24.4 95.0,22.0 99.6,19.6" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

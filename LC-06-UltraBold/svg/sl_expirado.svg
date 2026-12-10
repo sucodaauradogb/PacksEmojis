@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_expirado</title>
-  <g transform="translate(-13.38, -8.30) scale(1.1296)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#F2F5FA" stroke="#1B2433" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-14.65, -9.48) scale(1.1481)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#F2F5FA" stroke="#1B2433" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 38 96 Q 64 68 90 96 Z" fill="#F25C66" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="#F25C66" stroke="none" />
   <path d="M 30.0 24.4 L 90.0 24.4 Q 92.0 24.4 92.0 22.4 L 92.0 20.0 L 102.0 20.0 L 102.0 22.0 Q 102.0 26.0 98.0 26.0 L 30.0 26.0 Z" fill="#CC3A47" stroke="none" />

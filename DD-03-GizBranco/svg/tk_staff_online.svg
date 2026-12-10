@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_staff_online</title><g transform="translate(-14.25, -15.48) scale(1.2323)"><circle cx="52.9" cy="40.9" r="20.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_staff_online</title>
+  <g transform="translate(-16.98, -18.24) scale(1.2653)"><circle cx="52.9" cy="40.9" r="20.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 16.9 104.9 Q 16.9 68.9 52.9 68.9 Q 84.9 68.9 88.9 98.9 L 80.9 108.9 L 24.9 108.9 Q 16.9 108.9 16.9 104.9 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="88.9" cy="86.9" r="22.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 78.9 86.9 L 85.9 93.9 L 99.9 79.9" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

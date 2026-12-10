@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_nota_interna</title><g transform="translate(-2.04, -1.03) scale(1.0083)"><g transform="translate(3, 3)" opacity="0.25"><rect x="22.0" y="24.0" width="84.0" height="88.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_nota_interna</title>
+  <g transform="translate(-3.12, -2.10) scale(1.0248)"><g transform="translate(3, 3)" opacity="0.25"><rect x="22.0" y="24.0" width="84.0" height="88.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="22.0" y="24.0" width="84.0" height="88.0" rx="10.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="22.0" y="24.0" width="84.0" height="22.0" rx="8.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="40.0" y1="14.0" x2="40.0" y2="32.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

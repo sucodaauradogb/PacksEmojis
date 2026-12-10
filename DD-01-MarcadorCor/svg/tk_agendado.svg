@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_agendado</title><g transform="translate(-13.75, -13.75) scale(1.1961)"><g transform="translate(3, 3)"><rect x="19.0" y="27.0" width="92.0" height="86.0" rx="12.0" fill="#FFFFFF" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_agendado</title>
+  <g transform="translate(-16.84, -15.02) scale(1.2157)"><g transform="translate(3, 3)"><rect x="19.0" y="27.0" width="92.0" height="86.0" rx="12.0" fill="#FFFFFF" stroke="none" />
   <path d="M 31.0 99.0 L 97.0 99.0 Q 99.0 99.0 99.0 97.0 L 99.0 39.0 L 109.0 39.0 L 109.0 101.0 Q 109.0 111.0 99.0 111.0 L 31.0 111.0 Z" fill="#C9D2E3" stroke="none" />
   <line x1="30.9" y1="32.9" x2="62.9" y2="32.9" fill="none" stroke="#FFFFFF" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="19.0" y="27.0" width="92.0" height="26.0" rx="10.0" fill="#9B6BFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="19.0" y="27.0" width="92.0" height="26.0" rx="10.0" fill="#9B6BFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="19.0" y="27.0" width="92.0" height="26.0" rx="10.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
   </g><rect x="18.5" y="26.5" width="92.0" height="86.0" rx="12.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="42.5" y1="16.5" x2="42.5" y2="34.5" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="86.5" y1="16.5" x2="86.5" y2="34.5" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

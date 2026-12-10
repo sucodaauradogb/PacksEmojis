@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_confirmar</title><g transform="translate(-15.30, -15.30) scale(1.2200)"><rect x="17.0" y="17.0" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_confirmar</title>
+  <g transform="translate(-16.60, -16.60) scale(1.2400)"><rect x="17.0" y="17.0" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 39.0 65.0 L 56.0 82.0 L 93.0 44.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="16.8" y="16.8" width="96.0" height="96.0" rx="20.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 38.8 64.8 L 55.8 81.8 L 92.8 43.8" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />

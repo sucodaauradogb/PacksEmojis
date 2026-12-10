@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_dm</title><g transform="translate(-4.76, 4.11) scale(1.1091)"><g transform="translate(3, 3)"><rect x="29.6" y="31.6" width="84.0" height="64.0" rx="10.0" fill="#FFC53D" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_dm</title>
+  <g transform="translate(-5.89, -7.58) scale(1.1273)"><g transform="translate(3, 3)"><rect x="29.6" y="31.6" width="84.0" height="64.0" rx="10.0" fill="#FFC53D" stroke="none" />
   </g><line x1="11.1" y1="43.1" x2="23.1" y2="43.1" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="9.1" y1="61.1" x2="23.1" y2="61.1" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="13.1" y1="79.1" x2="23.1" y2="79.1" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="29.1" y="31.1" width="84.0" height="64.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 31.1 35.1 L 71.1 67.1 L 111.1 35.1" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="71.1" cy="67.1" r="7.0" fill="#FF8A3D" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,11.5 110.2,15.8 114.5,18.0 110.2,20.2 108.0,24.5 105.8,20.2 101.5,18.0 105.8,15.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

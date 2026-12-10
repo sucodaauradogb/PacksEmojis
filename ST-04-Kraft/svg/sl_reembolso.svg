@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_reembolso</title><g transform="translate(-3.15, -1.10) scale(1.0252)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 46 20 L 16 44 L 46 68 L 46 52 L 78 52 Q 94 52 94 70 Q 94 88 76 88 L 34 88 Q 26 88 26 96 Q 26 104 34 104 L 78 104 Q 112 104 112 70 Q 112 36 78 36 L 46 36 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_reembolso</title>
+  <g transform="translate(-4.25, -2.17) scale(1.0420)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 46 20 L 16 44 L 46 68 L 46 52 L 78 52 Q 94 52 94 70 Q 94 88 76 88 L 34 88 Q 26 88 26 96 Q 26 104 34 104 L 78 104 Q 112 104 112 70 Q 112 36 78 36 L 46 36 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="58.0" cy="72.0" r="14.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 46 20 L 16 44 L 46 68 L 46 52 L 78 52 Q 94 52 94 70 Q 94 88 76 88 L 34 88 Q 26 88 26 96 Q 26 104 34 104 L 78 104 Q 112 104 112 70 Q 112 36 78 36 L 46 36 Z" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="58.0" cy="72.0" r="14.0" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

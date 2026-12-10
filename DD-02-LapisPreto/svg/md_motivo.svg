@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_motivo</title><g transform="translate(-12.86, -14.08) scale(1.2200)"><path d="M 27.3 21.3 L 99.3 21.3 Q 111.3 21.3 111.3 33.3 L 111.3 77.3 Q 111.3 89.3 99.3 89.3 L 51.3 89.3 L 27.3 107.3 L 31.3 89.3 L 27.3 89.3 Q 15.3 89.3 15.3 77.3 L 15.3 33.3 Q 15.3 21.3 27.3 21.3 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_motivo</title>
+  <g transform="translate(-14.12, -15.36) scale(1.2400)"><path d="M 27.3 21.3 L 99.3 21.3 Q 111.3 21.3 111.3 33.3 L 111.3 77.3 Q 111.3 89.3 99.3 89.3 L 51.3 89.3 L 27.3 107.3 L 31.3 89.3 L 27.3 89.3 Q 15.3 89.3 15.3 77.3 L 15.3 33.3 Q 15.3 21.3 27.3 21.3 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="35.3" y1="47.3" x2="91.3" y2="47.3" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="35.3" y1="63.3" x2="75.3" y2="63.3" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 27.1 21.1 L 99.1 21.1 Q 111.1 21.1 111.1 33.1 L 111.1 77.1 Q 111.1 89.1 99.1 89.1 L 51.1 89.1 L 27.1 107.1 L 31.1 89.1 L 27.1 89.1 Q 15.1 89.1 15.1 77.1 L 15.1 33.1 Q 15.1 21.1 27.1 21.1 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

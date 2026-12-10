@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_dinheiro</title><g transform="translate(-9.90, -12.25) scale(1.1731)"><rect x="18.8" y="42.8" width="92.0" height="54.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_dinheiro</title>
+  <g transform="translate(-11.12, -13.50) scale(1.1923)"><rect x="18.8" y="42.8" width="92.0" height="54.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="12.8" y="30.8" width="92.0" height="54.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="46.8" y="30.8" width="24.0" height="54.0" rx="4.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="58.8" cy="57.8" r="8.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

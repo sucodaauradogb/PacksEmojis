@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_atualizar</title><g transform="translate(-7.99, -7.99) scale(1.0991)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 24 58 A 40 40 0 0 1 92 32 L 100 22 L 104 52 L 74 48 L 82 40 A 26 26 0 0 0 38 58 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_atualizar</title>
+  <g transform="translate(-9.17, -9.17) scale(1.1171)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 24 58 A 40 40 0 0 1 92 32 L 100 22 L 104 52 L 74 48 L 82 40 A 26 26 0 0 0 38 58 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 104 70 A 40 40 0 0 1 36 96 L 28 106 L 24 76 L 54 80 L 46 88 A 26 26 0 0 0 90 70 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 24 58 A 40 40 0 0 1 92 32 L 100 22 L 104 52 L 74 48 L 82 40 A 26 26 0 0 0 38 58 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 104 70 A 40 40 0 0 1 36 96 L 28 106 L 24 76 L 54 80 L 46 88 A 26 26 0 0 0 90 70 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

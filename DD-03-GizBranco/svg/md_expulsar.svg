@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_expulsar</title><g transform="translate(-23.57, -16.33) scale(1.2079)"><rect x="24.5" y="94.5" width="88.0" height="16.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_expulsar</title>
+  <g transform="translate(-25.01, -17.64) scale(1.2277)"><rect x="24.5" y="94.5" width="88.0" height="16.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 26.5 22.5 L 62.5 22.5 L 62.5 68.5 L 96.5 76.5 Q 110.5 80.5 110.5 96.5 L 110.5 106.5 L 26.5 106.5 L 26.5 22.5 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.5" y1="40.5" x2="62.5" y2="40.5" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.5" y1="54.5" x2="62.5" y2="54.5" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

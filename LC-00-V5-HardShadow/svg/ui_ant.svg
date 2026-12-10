@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_ant</title>
-  <g transform="translate(-14.51, -15.12) scale(1.2079)"><g transform="translate(6, 6)"><path d="M 102.0 28.0 Q 102.0 18.0 93.3 22.9 L 28.7 59.1 Q 20.0 64.0 28.7 68.9 L 93.3 105.1 Q 102.0 110.0 102.0 100.0 Z" fill="#1B2433" stroke="none" />
+  <g transform="translate(-15.80, -16.42) scale(1.2277)"><g transform="translate(6, 6)"><path d="M 102.0 28.0 Q 102.0 18.0 93.3 22.9 L 28.7 59.1 Q 20.0 64.0 28.7 68.9 L 93.3 105.1 Q 102.0 110.0 102.0 100.0 Z" fill="#1B2433" stroke="none" />
   <path d="M 102.0 70.0 Q 102.0 64.0 96.0 64.0 L 26.0 64.0 Q 20.0 64.0 25.2 66.9 L 96.8 107.1 Q 102.0 110.0 102.0 104.0 Z" fill="#1B2433" stroke="none" />
   <line x1="92.0" y1="34.0" x2="56.0" y2="54.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 102.0 28.0 Q 102.0 18.0 93.3 22.9 L 28.7 59.1 Q 20.0 64.0 28.7 68.9 L 93.3 105.1 Q 102.0 110.0 102.0 100.0 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />

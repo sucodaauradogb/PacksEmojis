@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_ranking</title><g transform="translate(-8.30, -9.43) scale(1.1296)"><path d="M 36 32 L 20 32 Q 14 32 14 44 Q 14 58 34 58" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_ranking</title>
+  <g transform="translate(-9.48, -10.63) scale(1.1481)"><path d="M 36 32 L 20 32 Q 14 32 14 44 Q 14 58 34 58" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <path d="M 92 32 L 108 32 Q 114 32 114 44 Q 114 58 94 58" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <path d="M 34 20 L 94 20 L 90 56 Q 86 78 64 78 Q 42 78 38 56 Z" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <rect x="56.0" y="76.0" width="16.0" height="18.0" rx="4.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />

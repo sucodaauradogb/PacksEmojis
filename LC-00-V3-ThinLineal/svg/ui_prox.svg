@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_prox</title>
-  <g transform="translate(-12.86, -11.64) scale(1.2200)"><path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="#5B7CFA" stroke="none" />
+  <g transform="translate(-14.12, -12.88) scale(1.2400)"><path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="#5B7CFA" stroke="none" />
   <line x1="36.0" y1="34.0" x2="72.0" y2="54.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 26.0 28.0 Q 26.0 18.0 34.7 22.9 L 99.3 59.1 Q 108.0 64.0 99.3 68.9 L 34.7 105.1 Q 26.0 110.0 26.0 100.0 Z" fill="none" stroke="#1B2433" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="38.0" y1="52.0" x2="38.0" y2="76.0" fill="none" stroke="#1B2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />

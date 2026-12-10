@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_transcricao</title><g transform="translate(-19.95, -12.70) scale(1.2079)"><path d="M 26 22 Q 26 16 32 16 L 76 16 L 102 42 L 102 106 Q 102 112 96 112 L 32 112 Q 26 112 26 106 Z" fill="#1B2433" stroke="none" fill-opacity="0.55" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_transcricao</title>
+  <g transform="translate(-15.36, -15.36) scale(1.2400)"><path d="M 26 22 Q 26 16 32 16 L 76 16 L 102 42 L 102 106 Q 102 112 96 112 L 32 112 Q 26 112 26 106 Z" fill="#1B2433" stroke="none" fill-opacity="0.55" />
   <path d="M 86 16 L 102 42 L 102 106 Q 102 112 96 112 L 86 112 Z" fill="#1B2433" stroke="none" fill-opacity="0.55" />
   <path d="M 26 22 Q 26 16 32 16 L 76 16 L 102 42 L 102 106 Q 102 112 96 112 L 32 112 Q 26 112 26 106 Z" fill="none" stroke="#A6F0CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-  <path d="M 76 16 L 76 36 Q 76 42 82 42 L 102 42 Z" fill="#1B2433" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.55" />
+  <path d="M 76 16 L 76 36 Q 76 42 82 42 L 102 42 Z" fill="#1B2433" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.55" /><path d="M 76 16 L 76 36 Q 76 42 82 42 L 102 42 Z" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#A6F0CC" stroke-width="3" opacity="0.9" />
   <line x1="40.0" y1="56.0" x2="86.0" y2="56.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="40.0" y1="72.0" x2="86.0" y2="72.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="40.0" y1="88.0" x2="70.0" y2="88.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  
 </g></svg>

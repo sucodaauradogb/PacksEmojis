@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_estatisticas</title><g transform="translate(-8.51, -11.39) scale(1.1509)"><g transform="translate(3, 3)"><rect x="19.5" y="61.5" width="22.0" height="44.0" rx="6.0" fill="#9B6BFF" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_estatisticas</title>
+  <g transform="translate(-9.70, -16.72) scale(1.1698)"><g transform="translate(3, 3)"><rect x="19.5" y="61.5" width="22.0" height="44.0" rx="6.0" fill="#9B6BFF" stroke="none" />
   <rect x="52.5" y="29.5" width="22.0" height="76.0" rx="6.0" fill="#2BC4E0" stroke="none" />
   <rect x="85.5" y="45.5" width="22.0" height="60.0" rx="6.0" fill="#FFC53D" stroke="none" />
   </g><rect x="19.0" y="61.0" width="22.0" height="44.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="52.0" y="29.0" width="22.0" height="76.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="85.0" y="45.0" width="22.0" height="60.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="13.0" y1="109.0" x2="113.0" y2="109.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="28.0,21.0 30.4,25.6 35.0,28.0 30.4,30.4 28.0,35.0 25.6,30.4 21.0,28.0 25.6,25.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

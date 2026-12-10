@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_painel</title><g transform="translate(-0.97, -0.97) scale(0.9919)"><g transform="translate(3, 3)" opacity="0.25"><rect x="22.0" y="24.0" width="84.0" height="90.0" rx="12.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_painel</title>
+  <g transform="translate(-2.03, -2.03) scale(1.0081)"><g transform="translate(3, 3)" opacity="0.25"><rect x="22.0" y="24.0" width="84.0" height="90.0" rx="12.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="22.0" y="24.0" width="84.0" height="90.0" rx="12.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="44.0" y="14.0" width="40.0" height="18.0" rx="7.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><rect x="22.0" y="24.0" width="84.0" height="90.0" rx="12.0" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

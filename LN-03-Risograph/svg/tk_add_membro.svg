@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_add_membro</title><g transform="translate(-14.77, -15.36) scale(1.1845)"><g transform="translate(3, 2)"><circle cx="54.0" cy="42.0" r="20.0" fill="none" stroke="#2BC4E0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_add_membro</title>
+  <g transform="translate(-16.06, -16.66) scale(1.2039)"><g transform="translate(3, 2)"><circle cx="54.0" cy="42.0" r="20.0" fill="none" stroke="#2BC4E0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 18 106 Q 18 70 54 70 Q 86 70 90 100 L 82 110 L 26 110 Q 18 110 18 106 Z" fill="none" stroke="#2BC4E0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="90.0" cy="88.0" r="22.0" fill="none" stroke="#2BC4E0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="80.0" y1="88.0" x2="100.0" y2="88.0" fill="none" stroke="#2BC4E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />

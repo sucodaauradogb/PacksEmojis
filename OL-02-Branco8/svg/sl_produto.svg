@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_produto</title>
-  <g transform="translate(-14.60, -6.38) scale(1.1731)"><rect x="20.0" y="24.0" width="88.0" height="84.0" rx="12.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-18.67, -21.25) scale(1.2917)"><rect x="20.0" y="24.0" width="88.0" height="84.0" rx="12.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="52.0" y="24.0" width="24.0" height="28.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="20.0" y1="52.0" x2="108.0" y2="52.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="32.0" y="68.0" width="28.0" height="22.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,11.5 110.2,15.8 114.5,18.0 110.2,20.2 108.0,24.5 105.8,20.2 101.5,18.0 105.8,15.8" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

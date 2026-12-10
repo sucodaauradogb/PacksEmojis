@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_antiraid</title><g transform="translate(-20.46, -22.47) scale(1.3407)"><path d="M 21.4 21.4 L 37.4 21.4 L 37.4 33.4 L 53.4 33.4 L 53.4 21.4 L 73.4 21.4 L 73.4 33.4 L 89.4 33.4 L 89.4 21.4 L 105.4 21.4 L 105.4 107.4 L 21.4 107.4 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_antiraid</title>
+  <g transform="translate(-21.85, -23.89) scale(1.3626)"><path d="M 21.4 21.4 L 37.4 21.4 L 37.4 33.4 L 53.4 33.4 L 53.4 21.4 L 73.4 21.4 L 73.4 33.4 L 89.4 33.4 L 89.4 21.4 L 105.4 21.4 L 105.4 107.4 L 21.4 107.4 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 48 108 L 48 76 A 16 16 0 0 1 80 76 L 80 108 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="33.4" y1="51.4" x2="47.4" y2="51.4" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="79.4" y1="57.4" x2="93.4" y2="57.4" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

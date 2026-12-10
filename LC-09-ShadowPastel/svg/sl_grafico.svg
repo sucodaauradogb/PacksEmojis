@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_grafico</title>
-  <g transform="translate(-17.53, -16.93) scale(1.2079)"><g transform="translate(6, 6)"><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-18.87, -18.26) scale(1.2277)"><g transform="translate(6, 6)"><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="20.0" y1="108.0" x2="108.0" y2="108.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 26 92 L 54 64 L 74 74 L 104 32" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 26 92 L 54 64 L 74 74 L 104 32" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />

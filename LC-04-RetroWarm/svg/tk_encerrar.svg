@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_encerrar</title>
-  <g transform="translate(-14.94, -8.36) scale(1.1961)"><path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#1B2433" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-16.24, -9.55) scale(1.2157)"><path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#1B2433" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#C9D2E3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="52.0" width="64.0" height="56.0" rx="12.0" fill="#FF74B1" stroke="none" />
   <path d="M 30.0 94.0 L 68.0 94.0 Q 70.0 94.0 70.0 92.0 L 70.0 64.0 L 80.0 64.0 L 80.0 96.0 Q 80.0 106.0 70.0 106.0 L 30.0 106.0 Z" fill="#D9508E" stroke="none" />

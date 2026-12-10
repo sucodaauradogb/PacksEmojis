@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_mensagem</title>
-  <g transform="translate(-11.69, -7.17) scale(1.1296)"><g transform="translate(6, 6)"><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="none" />
+  <g transform="translate(-12.93, -8.33) scale(1.1481)"><g transform="translate(6, 6)"><path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="#1B2433" stroke="none" />
   <line x1="28.0" y1="32.0" x2="64.0" y2="32.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 28 22 L 100 22 Q 112 22 112 34 L 112 78 Q 112 90 100 90 L 52 90 L 28 108 L 32 90 L 28 90 Q 16 90 16 78 L 16 34 Q 16 22 28 22 Z" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="44.0" cy="56.0" r="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />

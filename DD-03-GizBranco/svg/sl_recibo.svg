@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_recibo</title><g transform="translate(-15.87, -15.87) scale(1.2577)"><rect x="25.5" y="17.5" width="76.0" height="92.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_recibo</title>
+  <g transform="translate(-17.18, -17.18) scale(1.2784)"><rect x="25.5" y="17.5" width="76.0" height="92.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="37.5" y="29.5" width="52.0" height="12.0" rx="5.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="37.5" y1="55.5" x2="85.5" y2="55.5" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="37.5" y1="71.5" x2="85.5" y2="71.5" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

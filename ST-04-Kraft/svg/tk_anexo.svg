@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_anexo</title><g transform="translate(-2.00, -3.00) scale(1.0000)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_anexo</title>
+  <g transform="translate(-1.97, -4.94) scale(0.9920)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="#D9B98A" stroke="#D9B98A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="none" stroke="#A07C4A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
   </g><path d="M 84 36 L 44 76 A 14 14 0 0 0 64 96 L 102 58 A 24 24 0 0 0 68 24 L 30 62 A 34 34 0 0 0 78 110 L 106 82" fill="none" stroke="#1B2433" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
