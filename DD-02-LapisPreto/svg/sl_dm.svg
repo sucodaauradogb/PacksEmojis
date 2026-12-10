@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_dm</title><g transform="translate(-4.83, -7.07) scale(1.1193)"><line x1="11.6" y1="43.6" x2="23.6" y2="43.6" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_dm</title>
+  <g transform="translate(-6.04, -8.33) scale(1.1481)"><line x1="11.6" y1="43.6" x2="23.6" y2="43.6" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="9.6" y1="61.6" x2="23.6" y2="61.6" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="13.6" y1="79.6" x2="23.6" y2="79.6" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="29.6" y="31.6" width="84.0" height="64.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

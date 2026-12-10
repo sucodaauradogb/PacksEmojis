@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_transcricao</title><g transform="translate(-17.53, -9.90) scale(1.1731)"><g transform="translate(3, 3)"><path d="M 25.9 21.9 Q 25.9 15.9 31.9 15.9 L 75.9 15.9 L 101.9 41.9 L 101.9 105.9 Q 101.9 111.9 95.9 111.9 L 31.9 111.9 Q 25.9 111.9 25.9 105.9 Z" fill="#F2F5FA" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_transcricao</title>
+  <g transform="translate(-15.63, -13.80) scale(1.2157)"><g transform="translate(3, 3)"><path d="M 25.9 21.9 Q 25.9 15.9 31.9 15.9 L 75.9 15.9 L 101.9 41.9 L 101.9 105.9 Q 101.9 111.9 95.9 111.9 L 31.9 111.9 Q 25.9 111.9 25.9 105.9 Z" fill="#F2F5FA" stroke="none" />
   <path d="M 85.9 15.9 L 101.9 41.9 L 101.9 105.9 Q 101.9 111.9 95.9 111.9 L 85.9 111.9 Z" fill="#C9D2E3" stroke="none" />
-  <path d="M 75.9 15.9 L 75.9 35.9 Q 75.9 41.9 81.9 41.9 L 101.9 41.9 Z" fill="#2BC4E0" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 75.9 15.9 L 75.9 35.9 Q 75.9 41.9 81.9 41.9 L 101.9 41.9 Z" fill="#2BC4E0" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M 75.9 15.9 L 75.9 35.9 Q 75.9 41.9 81.9 41.9 L 101.9 41.9 Z" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
   </g><path d="M 25.4 21.4 Q 25.4 15.4 31.4 15.4 L 75.4 15.4 L 101.4 41.4 L 101.4 105.4 Q 101.4 111.4 95.4 111.4 L 31.4 111.4 Q 25.4 111.4 25.4 105.4 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="39.4" y1="55.4" x2="85.4" y2="55.4" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="39.4" y1="71.4" x2="85.4" y2="71.4" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="39.4" y1="87.4" x2="69.4" y2="87.4" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

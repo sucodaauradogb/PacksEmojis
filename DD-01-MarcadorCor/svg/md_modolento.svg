@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_modolento</title><g transform="translate(-7.99, 0.25) scale(1.0991)"><g transform="translate(3, 3)"><path d="M 17.1 95.1 Q 15.1 79.1 31.1 79.1 L 89.1 79.1 Q 97.1 59.1 105.1 55.1 Q 113.1 57.1 113.1 71.1 Q 113.1 97.1 91.1 97.1 L 27.1 97.1 Q 17.1 97.1 17.1 95.1 Z" fill="#FFC53D" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_modolento</title>
+  <g transform="translate(-9.59, -10.17) scale(1.1589)"><g transform="translate(3, 3)"><path d="M 17.1 95.1 Q 15.1 79.1 31.1 79.1 L 89.1 79.1 Q 97.1 59.1 105.1 55.1 Q 113.1 57.1 113.1 71.1 Q 113.1 97.1 91.1 97.1 L 27.1 97.1 Q 17.1 97.1 17.1 95.1 Z" fill="#FFC53D" stroke="none" />
   <circle cx="55.1" cy="61.1" r="30.0" fill="#FF8A3D" stroke="none" />
   </g><path d="M 16.6 94.6 Q 14.6 78.6 30.6 78.6 L 88.6 78.6 Q 96.6 58.6 104.6 54.6 Q 112.6 56.6 112.6 70.6 Q 112.6 96.6 90.6 96.6 L 26.6 96.6 Q 16.6 96.6 16.6 94.6 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="100.6" y1="56.6" x2="94.6" y2="40.6" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="108.6" y1="56.6" x2="114.6" y2="42.6" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="94.6" cy="38.6" r="4.0" fill="#FFC53D" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="114.6" cy="40.6" r="4.0" fill="#FFC53D" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  
+  
   <circle cx="54.6" cy="60.6" r="30.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 54 60 m -10 0 a 10 10 0 1 0 20 0 a 14 14 0 1 0 -24 6" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="12.6" y1="60.6" x2="20.6" y2="60.6" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="24.0,17.5 26.2,21.8 30.5,24.0 26.2,26.2 24.0,30.5 21.8,26.2 17.5,24.0 21.8,21.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

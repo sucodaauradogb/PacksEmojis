@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_codigo</title>
-  <g transform="translate(-11.35, -17.33) scale(1.1961)"><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.50, -23.83) scale(1.2917)"><line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="54.0" y1="74.0" x2="104.0" y2="24.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="86.0" y1="42.0" x2="98.0" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
@@ -8,5 +8,5 @@
   <line x1="74.0" y1="54.0" x2="84.0" y2="64.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="40.0" cy="88.0" r="24.0" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="36.0" cy="92.0" r="7.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="104.0,75.0 106.4,79.6 111.0,82.0 106.4,84.4 104.0,89.0 101.6,84.4 97.0,82.0 101.6,79.6" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

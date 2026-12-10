@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_automod</title><g transform="translate(-9.78, -3.39) scale(1.1619)"><line x1="63.6" y1="17.6" x2="63.6" y2="31.6" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_automod</title>
+  <g transform="translate(-10.99, -4.50) scale(1.1810)"><line x1="63.6" y1="17.6" x2="63.6" y2="31.6" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="63.6" cy="17.6" r="7.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="13.6" y="53.6" width="14.0" height="28.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="99.6" y="53.6" width="14.0" height="28.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

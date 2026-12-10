@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_bug</title><g transform="translate(-15.67, -10.07) scale(1.2449)"><g transform="translate(3, 3)"><circle cx="64.9" cy="68.9" r="34.0" fill="#35C98A" stroke="none" />
-  <circle cx="64.9" cy="38.9" r="16.0" fill="#9B6BFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_cat_bug</title>
+  <g transform="translate(-18.45, -12.70) scale(1.2784)"><g transform="translate(3, 3)"><circle cx="64.9" cy="68.9" r="34.0" fill="#35C98A" stroke="none" />
+  <circle cx="64.9" cy="38.9" r="16.0" fill="#C9D2E3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="64.9" cy="38.9" r="16.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
   </g><line x1="18.4" y1="42.4" x2="36.4" y2="48.4" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="110.4" y1="42.4" x2="92.4" y2="48.4" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="18.4" y1="60.4" x2="36.4" y2="66.4" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

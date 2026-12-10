@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_timeout</title><g transform="translate(-1.10, -3.15) scale(1.0252)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_timeout</title>
+  <g transform="translate(-2.17, -4.25) scale(1.0420)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

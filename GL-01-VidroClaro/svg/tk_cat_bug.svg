@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_bug</title><g transform="translate(-17.33, -10.98) scale(1.2708)"><line x1="18.0" y1="42.0" x2="36.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_cat_bug</title>
+  <g transform="translate(-18.67, -12.21) scale(1.2917)"><line x1="18.0" y1="42.0" x2="36.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <line x1="110.0" y1="42.0" x2="92.0" y2="48.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <line x1="18.0" y1="60.0" x2="36.0" y2="66.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   <line x1="110.0" y1="60.0" x2="92.0" y2="66.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
@@ -9,7 +11,7 @@
   <circle cx="64.0" cy="68.0" r="34.0" fill="#BBCBFF" stroke="none" fill-opacity="0.40" />
   <path d="M 44.5 61.8 A 25.0 25.0 0 0 1 60.2 46.8" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   <circle cx="64.0" cy="68.0" r="34.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-  <circle cx="64.0" cy="38.0" r="16.0" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.40" />
+  <circle cx="64.0" cy="38.0" r="16.0" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.40" /><circle cx="64.0" cy="38.0" r="16.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.9" />
   <line x1="64.0" y1="52.0" x2="64.0" y2="100.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="48.0" cy="68.0" r="4.5" fill="#FFFFFF" stroke="none" opacity="0.85" />
   <circle cx="80.0" cy="68.0" r="4.5" fill="#FFFFFF" stroke="none" opacity="0.85" />

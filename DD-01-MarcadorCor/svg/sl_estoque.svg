@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_estoque</title><g transform="translate(-16.74, -10.16) scale(1.1961)"><g transform="translate(3, 3)"><rect x="21.5" y="17.5" width="84.0" height="92.0" rx="10.0" fill="#C9D2E3" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_estoque</title>
+  <g transform="translate(-15.54, -15.54) scale(1.2525)"><g transform="translate(3, 3)"><rect x="21.5" y="17.5" width="84.0" height="92.0" rx="10.0" fill="#C9D2E3" stroke="none" />
   </g><rect x="21.0" y="17.0" width="84.0" height="92.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="31.0" y="27.0" width="64.0" height="32.0" rx="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="49.0" y="38.0" width="28.0" height="10.0" rx="4.0" fill="#35C98A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="31.0" y="67.0" width="64.0" height="32.0" rx="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="49.0" y="78.0" width="28.0" height="10.0" rx="4.0" fill="#35C98A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,13.5 110.2,17.8 114.5,20.0 110.2,22.2 108.0,26.5 105.8,22.2 101.5,20.0 105.8,17.8" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

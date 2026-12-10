@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_sugestao</title><g transform="translate(-10.62, -6.48) scale(1.1845)"><g transform="translate(3, 3)"><path d="M 46 84 Q 46 74 36 64 A 30 30 0 1 1 92 64 Q 82 74 82 84 Z" fill="#FFC53D" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_cat_sugestao</title>
+  <g transform="translate(-11.84, -7.63) scale(1.2039)"><g transform="translate(3, 3)"><path d="M 46 84 Q 46 74 36 64 A 30 30 0 1 1 92 64 Q 82 74 82 84 Z" fill="#FFC53D" stroke="none" />
   <rect x="43.4" y="83.4" width="40.0" height="24.0" rx="8.0" fill="#C9D2E3" stroke="none" />
   </g><line x1="62.9" y1="10.9" x2="62.9" y2="18.9" fill="none" stroke="#FFC53D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="20.9" y1="32.9" x2="28.9" y2="38.9" fill="none" stroke="#FFC53D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

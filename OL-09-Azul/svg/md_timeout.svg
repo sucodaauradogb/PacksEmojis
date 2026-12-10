@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>md_timeout</title>
-  <g transform="translate(-8.73, -11.08) scale(1.1731)"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-9.92, -12.31) scale(1.1923)"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="38.0" y1="50.0" x2="38.0" y2="78.0" fill="none" stroke="#5B7CFA" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="82.0" y1="46.0" x2="110.0" y2="82.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="110.0" y1="46.0" x2="82.0" y2="82.0" fill="none" stroke="#5B7CFA" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="96.0" cy="24.0" r="3.5" fill="#5B7CFA" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

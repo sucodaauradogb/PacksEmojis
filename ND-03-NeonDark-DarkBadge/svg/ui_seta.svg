@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_seta</title>
-  <g transform="translate(-4.49, -4.49) scale(1.0702)"><rect x="10" y="10" width="108" height="108" rx="24" fill="#1B2433" stroke="#5B7CFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(16, 16) scale(0.75)"><path d="M 16.0 56.0 Q 16.0 48.0 24.0 48.0 L 56.0 48.0 Q 64.0 48.0 64.0 40.0 L 64.0 30.0 Q 64.0 22.0 70.1 27.1 L 107.9 58.9 Q 114.0 64.0 107.9 69.1 L 70.1 100.9 Q 64.0 106.0 64.0 98.0 L 64.0 88.0 Q 64.0 80.0 56.0 80.0 L 24.0 80.0 Q 16.0 80.0 16.0 72.0 Z" fill="#5B7CFA" stroke="none" />
+  <g transform="translate(-5.61, -5.61) scale(1.0877)"><rect x="10" y="10" width="108" height="108" rx="24" fill="#1B2433" stroke="#5B7CFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(16, 16) scale(0.75)"><path d="M 16.0 56.0 Q 16.0 48.0 24.0 48.0 L 56.0 48.0 Q 64.0 48.0 64.0 40.0 L 64.0 30.0 Q 64.0 22.0 70.1 27.1 L 107.9 58.9 Q 114.0 64.0 107.9 69.1 L 70.1 100.9 Q 64.0 106.0 64.0 98.0 L 64.0 88.0 Q 64.0 80.0 56.0 80.0 L 24.0 80.0 Q 16.0 80.0 16.0 72.0 Z" fill="#5B7CFA" stroke="none" />
   <path d="M 16 66 L 112 66 L 64 106 L 64 80 L 16 80 Z" fill="#3F5BD6" stroke="none" />
   <line x1="26.0" y1="56.0" x2="58.0" y2="56.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="72.0" y1="38.0" x2="92.0" y2="55.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

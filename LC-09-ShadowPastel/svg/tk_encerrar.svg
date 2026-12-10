@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_encerrar</title>
-  <g transform="translate(-13.94, -10.56) scale(1.1296)"><g transform="translate(6, 6)"><path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-15.22, -11.78) scale(1.1481)"><g transform="translate(6, 6)"><path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="52.0" width="64.0" height="56.0" rx="12.0" fill="#1B2433" stroke="none" />
   <line x1="32.0" y1="60.0" x2="56.9" y2="60.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
@@ -16,8 +16,8 @@
   <rect x="102.0" y="92.0" width="10.0" height="8.0" rx="3.0" fill="#1B2433" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
 </g><path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#C9D2E3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="18.0" y="52.0" width="64.0" height="56.0" rx="12.0" fill="#D6C2FF" stroke="none" />
-  <line x1="32.0" y1="60.0" x2="56.9" y2="60.0" fill="none" stroke="#D6C2FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18.0" y="52.0" width="64.0" height="56.0" rx="12.0" fill="#C9D2E3" stroke="none" />
+  <line x1="32.0" y1="60.0" x2="56.9" y2="60.0" fill="none" stroke="#C9D2E3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="52.0" width="64.0" height="56.0" rx="12.0" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="50.0" cy="75.0" r="7.0" fill="#1B2433" stroke="none" />
   <rect x="47.0" y="78.0" width="6.0" height="14.0" rx="3.0" fill="#1B2433" stroke="none" />

@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carteira</title><defs><linearGradient id="MT_03_Bronze_sl_carteira_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFD2A8" /><stop offset="25%" stop-color="#E39A5A" /><stop offset="50%" stop-color="#9A5B2B" /><stop offset="75%" stop-color="#F0B07A" /><stop offset="100%" stop-color="#7A4420" /></linearGradient></defs><g transform="translate(-15.30, -5.54) scale(1.2200)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="url(#MT_03_Bronze_sl_carteira_mt)" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_carteira</title>
+  <defs><linearGradient id="MT_03_Bronze_sl_carteira_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFD2A8" /><stop offset="25%" stop-color="#E39A5A" /><stop offset="50%" stop-color="#9A5B2B" /><stop offset="75%" stop-color="#F0B07A" /><stop offset="100%" stop-color="#7A4420" /></linearGradient></defs><g transform="translate(-16.24, -15.02) scale(1.2157)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="url(#MT_03_Bronze_sl_carteira_mt)" stroke="none" />
   <line x1="34.0" y1="36.0" x2="66.0" y2="36.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="none" stroke="#4E2A10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="url(#MT_03_Bronze_sl_carteira_mt)" stroke="#4E2A10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="86.0" cy="65.0" r="5.0" fill="url(#MT_03_Bronze_sl_carteira_mt)" stroke="none" />
-  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFFFFF" stroke="#4E2A10" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

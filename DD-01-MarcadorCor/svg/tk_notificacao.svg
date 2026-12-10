@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_notificacao</title><g transform="translate(-10.36, -9.78) scale(1.1619)"><g transform="translate(3, 3)"><circle cx="63.1" cy="101.1" r="11.0" fill="#FF8A3D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_notificacao</title>
+  <g transform="translate(-10.17, -10.75) scale(1.1589)"><g transform="translate(3, 3)"><circle cx="63.1" cy="101.1" r="11.0" fill="#FF8A3D" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="63.1" cy="101.1" r="11.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
   <path d="M 63.1 19.1 Q 93.1 19.1 93.1 55.1 L 105.1 85.1 Q 107.1 91.1 99.1 91.1 L 27.1 91.1 Q 19.1 91.1 21.1 85.1 L 33.1 55.1 Q 33.1 19.1 63.1 19.1 Z" fill="#FFC53D" stroke="none" />
   </g><path d="M 65.0 21.0 Q 95.0 21.0 95.0 57.0 L 107.0 87.0 Q 109.0 93.0 101.0 93.0 L 29.0 93.0 Q 21.0 93.0 23.0 87.0 L 35.0 57.0 Q 35.0 21.0 65.0 21.0 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="65.0" cy="19.0" r="6.0" fill="#FFC53D" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />

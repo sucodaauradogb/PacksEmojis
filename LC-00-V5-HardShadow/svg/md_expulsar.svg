@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>md_expulsar</title>
-  <g transform="translate(-22.37, -19.35) scale(1.2079)"><g transform="translate(6, 6)"><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#1B2433" stroke="none" />
+  <g transform="translate(-23.78, -20.71) scale(1.2277)"><g transform="translate(6, 6)"><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#1B2433" stroke="none" />
   <rect x="24.0" y="94.0" width="88.0" height="16.0" rx="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 50 22 L 62 22 L 62 68 L 96 76 Q 108 80 110 92 L 48 92 Z" fill="#1B2433" stroke="none" />
   <line x1="34.0" y1="32.0" x2="34.0" y2="72.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

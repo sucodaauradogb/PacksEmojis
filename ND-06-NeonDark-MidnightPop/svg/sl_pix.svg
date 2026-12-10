@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_pix</title>
-  <g transform="translate(-11.08, -11.08) scale(1.1731)"><path d="M 60.5 17.5 Q 64.0 14.0 67.5 17.5 L 80.5 30.5 Q 84.0 34.0 80.5 37.5 L 67.5 50.5 Q 64.0 54.0 60.5 50.5 L 47.5 37.5 Q 44.0 34.0 47.5 30.5 Z" fill="#1B2433" stroke="none" />
+  <g transform="translate(-12.31, -12.31) scale(1.1923)"><path d="M 60.5 17.5 Q 64.0 14.0 67.5 17.5 L 80.5 30.5 Q 84.0 34.0 80.5 37.5 L 67.5 50.5 Q 64.0 54.0 60.5 50.5 L 47.5 37.5 Q 44.0 34.0 47.5 30.5 Z" fill="#1B2433" stroke="none" />
   <line x1="55.0" y1="27.0" x2="64.0" y2="21.0" fill="none" stroke="#A5EBF7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 60.5 17.5 Q 64.0 14.0 67.5 17.5 L 80.5 30.5 Q 84.0 34.0 80.5 37.5 L 67.5 50.5 Q 64.0 54.0 60.5 50.5 L 47.5 37.5 Q 44.0 34.0 47.5 30.5 Z" fill="none" stroke="#2BC4E0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 90.5 47.5 Q 94.0 44.0 97.5 47.5 L 110.5 60.5 Q 114.0 64.0 110.5 67.5 L 97.5 80.5 Q 94.0 84.0 90.5 80.5 L 77.5 67.5 Q 74.0 64.0 77.5 60.5 Z" fill="#2BC4E0" stroke="none" />

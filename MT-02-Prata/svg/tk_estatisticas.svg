@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_estatisticas</title><defs><linearGradient id="MT_02_Prata_tk_estatisticas_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="25%" stop-color="#D5DAE3" /><stop offset="50%" stop-color="#8A97B1" /><stop offset="75%" stop-color="#E8ECF3" /><stop offset="100%" stop-color="#6B778F" /></linearGradient></defs><g transform="translate(-9.66, -11.96) scale(1.1509)"><rect x="20.0" y="62.0" width="22.0" height="44.0" rx="6.0" fill="url(#MT_02_Prata_tk_estatisticas_mt)" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_estatisticas</title>
+  <defs><linearGradient id="MT_02_Prata_tk_estatisticas_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFFFFF" /><stop offset="25%" stop-color="#D5DAE3" /><stop offset="50%" stop-color="#8A97B1" /><stop offset="75%" stop-color="#E8ECF3" /><stop offset="100%" stop-color="#6B778F" /></linearGradient></defs><g transform="translate(-10.87, -17.89) scale(1.1698)"><rect x="20.0" y="62.0" width="22.0" height="44.0" rx="6.0" fill="url(#MT_02_Prata_tk_estatisticas_mt)" stroke="none" />
   <line x1="30.0" y1="70.0" x2="37.2" y2="70.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="20.0" y="62.0" width="22.0" height="44.0" rx="6.0" fill="none" stroke="#4B566E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="53.0" y="30.0" width="22.0" height="76.0" rx="6.0" fill="url(#MT_02_Prata_tk_estatisticas_mt)" stroke="none" />
@@ -8,5 +10,5 @@
   <line x1="96.0" y1="54.0" x2="103.2" y2="54.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="86.0" y="46.0" width="22.0" height="60.0" rx="6.0" fill="none" stroke="#4B566E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="14.0" y1="110.0" x2="114.0" y2="110.0" fill="none" stroke="#4B566E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="28.0,21.0 30.4,25.6 35.0,28.0 30.4,30.4 28.0,35.0 25.6,30.4 21.0,28.0 25.6,25.6" fill="#FFFFFF" stroke="#4B566E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

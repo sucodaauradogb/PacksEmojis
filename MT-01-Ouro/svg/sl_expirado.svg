@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_expirado</title><defs><linearGradient id="MT_01_Ouro_sl_expirado_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFF3B0" /><stop offset="25%" stop-color="#FFD34D" /><stop offset="50%" stop-color="#C8901A" /><stop offset="75%" stop-color="#FFE27A" /><stop offset="100%" stop-color="#A9710F" /></linearGradient></defs><g transform="translate(-15.42, -9.66) scale(1.1509)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#FFFFFF" stroke="#7A5410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_expirado</title>
+  <defs><linearGradient id="MT_01_Ouro_sl_expirado_mt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="128"><stop offset="0%" stop-color="#FFF3B0" /><stop offset="25%" stop-color="#FFD34D" /><stop offset="50%" stop-color="#C8901A" /><stop offset="75%" stop-color="#FFE27A" /><stop offset="100%" stop-color="#A9710F" /></linearGradient></defs><g transform="translate(-10.87, -10.87) scale(1.1698)"><path d="M 32 24 L 96 24 L 96 36 Q 96 54 72 64 Q 96 74 96 92 L 96 104 L 32 104 L 32 92 Q 32 74 56 64 Q 32 54 32 36 Z" fill="#FFFFFF" stroke="#7A5410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 38 96 Q 64 68 90 96 Z" fill="#7A5410" stroke="#7A5410" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="14.0" width="80.0" height="14.0" rx="6.0" fill="url(#MT_01_Ouro_sl_expirado_mt)" stroke="none" />
   <line x1="34.0" y1="22.0" x2="65.6" y2="22.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
@@ -6,5 +8,5 @@
   <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="url(#MT_01_Ouro_sl_expirado_mt)" stroke="none" />
   <line x1="34.0" y1="108.0" x2="65.6" y2="108.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="100.0" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#7A5410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,39.5 110.2,43.8 114.5,46.0 110.2,48.2 108.0,52.5 105.8,48.2 101.5,46.0 105.8,43.8" fill="#FFFFFF" stroke="#7A5410" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

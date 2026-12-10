@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_estoque_baixo</title>
-  <g transform="translate(-17.74, -17.74) scale(1.2200)"><g transform="translate(6, 6)"><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#FFB3B8" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-19.08, -19.08) scale(1.2400)"><g transform="translate(6, 6)"><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#FFB3B8" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="20.0" y1="108.0" x2="108.0" y2="108.0" fill="none" stroke="#FFB3B8" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 26 32 L 54 60 L 74 50 L 104 92" fill="none" stroke="#FFB3B8" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   </g><line x1="20.0" y1="20.0" x2="20.0" y2="108.0" fill="none" stroke="#F25C66" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />

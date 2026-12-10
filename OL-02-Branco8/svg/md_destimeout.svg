@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>md_destimeout</title>
-  <g transform="translate(-8.30, -3.78) scale(1.1296)"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-9.70, -10.87) scale(1.1698)"><path d="M 18 48 L 38 48 L 66 24 L 66 104 L 38 80 L 18 80 Q 14 80 14 74 L 14 54 Q 14 48 18 48 Z" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="38.0" y1="50.0" x2="38.0" y2="78.0" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 80 46 A 22 22 0 0 1 80 82" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 80 46 A 22 22 0 0 1 80 82" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 96 32 A 40 40 0 0 1 96 96" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 96 32 A 40 40 0 0 1 96 96" fill="none" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,15.5 110.2,19.8 114.5,22.0 110.2,24.2 108.0,28.5 105.8,24.2 101.5,22.0 105.8,19.8" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

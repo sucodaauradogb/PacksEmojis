@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_erro</title><g transform="translate(-10.81, -10.81) scale(1.1509)"><g transform="translate(3, 3)"><circle cx="63.3" cy="63.3" r="50.0" fill="#F25C66" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_erro</title>
+  <g transform="translate(-12.04, -12.04) scale(1.1698)"><g transform="translate(3, 3)"><circle cx="63.3" cy="63.3" r="50.0" fill="#F25C66" stroke="none" />
   </g><circle cx="65.2" cy="65.2" r="50.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="45.2" y1="45.2" x2="85.2" y2="85.2" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="85.2" y1="45.2" x2="45.2" y2="85.2" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="106.0,14.5 108.5,19.4 113.5,22.0 108.5,24.6 106.0,29.5 103.5,24.6 98.5,22.0 103.5,19.4" fill="#FFB3B8" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="21.2" cy="103.2" r="4.0" fill="#FFE59A" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  
+  
 </g></svg>

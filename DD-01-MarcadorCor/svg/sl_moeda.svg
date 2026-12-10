@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_moeda</title><g transform="translate(-12.25, -11.08) scale(1.1731)"><g transform="translate(3, 3)"><circle cx="62.9" cy="62.9" r="48.0" fill="#FFC53D" stroke="none" />
-  </g><circle cx="64.9" cy="64.9" r="48.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="64.9" cy="64.9" r="34.0" fill="none" stroke="#E6A010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="58.9" y="44.9" width="12.0" height="40.0" rx="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="106.0,14.5 108.5,19.4 113.5,22.0 108.5,24.6 106.0,29.5 103.5,24.6 98.5,22.0 103.5,19.4" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_moeda</title>
+  <g transform="translate(-15.02, -15.02) scale(1.2157)"><g transform="translate(3, 3)"><path d="M 113.0 65.0 L 112.4 57.5 L 110.7 50.2 L 107.8 43.2 L 103.8 36.8 L 98.9 31.1 L 93.2 26.2 L 86.8 22.2 L 79.8 19.3 L 72.5 17.6 L 65.0 17.0 L 57.5 17.6 L 50.2 19.3 L 43.2 22.2 L 36.8 26.2 L 31.1 31.1 L 26.2 36.8 L 22.2 43.2 L 19.3 50.2 L 17.6 57.5 L 17.0 65.0 L 17.6 72.5 L 19.3 79.8 L 22.2 86.8 L 26.2 93.2 L 31.1 98.9 L 36.8 103.8 L 43.2 107.8 L 50.2 110.7 L 57.5 112.4 L 65.0 113.0 L 72.5 112.4 L 79.8 110.7 L 86.8 107.8 L 93.2 103.8 L 98.9 98.9 L 103.8 93.2 L 107.8 86.8 L 110.7 79.8 L 112.4 72.5 Z" fill="#FFC53D" stroke="none" /></g>
+  <path d="M 112.6 64.6 L 112.0 57.1 L 110.3 49.8 L 107.4 42.8 L 103.4 36.4 L 98.5 30.7 L 92.8 25.8 L 86.4 21.8 L 79.4 18.9 L 72.1 17.2 L 64.6 16.6 L 57.1 17.2 L 49.8 18.9 L 42.8 21.8 L 36.4 25.8 L 30.7 30.7 L 25.8 36.4 L 21.8 42.8 L 18.9 49.8 L 17.2 57.1 L 16.6 64.6 L 17.2 72.1 L 18.9 79.4 L 21.8 86.4 L 25.8 92.8 L 30.7 98.5 L 36.4 103.4 L 42.8 107.4 L 49.8 110.3 L 57.1 112.0 L 64.6 112.6 L 72.1 112.0 L 79.4 110.3 L 86.4 107.4 L 92.8 103.4 L 98.5 98.5 L 103.4 92.8 L 107.4 86.4 L 110.3 79.4 L 112.0 72.1 Z" fill="none" stroke="#1B2433" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  <path d="M 75.1 53.1 Q 71.9 47.8 64.6 47.8 Q 54.1 47.8 54.1 56.2 Q 54.1 63.6 64.6 64.6 Q 75.1 65.6 75.1 73.0 Q 75.1 81.4 64.6 81.4 Q 57.2 81.4 54.1 76.1 M 64.6 42.6 L 64.6 86.6" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" />
+  </g></svg>

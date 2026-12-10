@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_caso</title><g transform="translate(-14.08, -14.08) scale(1.2200)"><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="none" stroke="#5B7CFA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
-  <rect x="26.0" y="36.0" width="76.0" height="20.0" rx="4.0" fill="none" stroke="#5B7CFA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
-  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#5B7CFA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
-  <rect x="34.0" y="64.0" width="36.0" height="10.0" rx="4.0" fill="none" stroke="#5B7CFA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_caso</title>
+  <g transform="translate(-15.36, -15.36) scale(1.2400)"><path d="M 18 32 Q 18 22 28 22 L 50 22 Q 56 22 60 28 L 66 36 L 102 36 Q 110 36 110 44 L 110 54 L 18 54 Z" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <rect x="26.0" y="36.0" width="76.0" height="20.0" rx="4.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+  <rect x="34.0" y="64.0" width="36.0" height="10.0" rx="4.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   </g></svg>

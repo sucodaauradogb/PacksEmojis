@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carteira</title><g transform="translate(-15.48, -16.10) scale(1.2323)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_carteira</title>
+  <g transform="translate(-16.24, -15.02) scale(1.2157)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
   <rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
-  <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="#FFC9A3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+  <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="#FFC9A3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" /><rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <circle cx="86.0" cy="65.0" r="5.0" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
   </g></svg>

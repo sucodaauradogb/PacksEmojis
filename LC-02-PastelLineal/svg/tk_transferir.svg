@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_transferir</title>
-  <g transform="translate(-12.55, -5.37) scale(1.1961)"><path d="M 20 88 L 48 88 L 76 40 L 96 40" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 20 88 L 48 88 L 76 40 L 96 40" fill="none" stroke="#9B6BFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="112.0,40.0 88.0,24.0 88.0,56.0" fill="#D6C2FF" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.80, -6.51) scale(1.2157)"><path d="M 20 88 L 48 88 L 76 40 L 96 40" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20 88 L 48 88 L 76 40 L 96 40" fill="none" stroke="#5B7CFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="112.0,40.0 88.0,24.0 88.0,56.0" fill="#BBCBFF" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 20 40 L 48 40 L 76 88 L 96 88" fill="none" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 20 40 L 48 40 L 76 88 L 96 88" fill="none" stroke="#2BC4E0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
   <polygon points="112.0,88.0 88.0,72.0 88.0,104.0" fill="#A5EBF7" stroke="#1B2433" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />

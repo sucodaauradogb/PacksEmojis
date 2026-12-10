@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_logs</title><g transform="translate(-15.05, -15.67) scale(1.2449)"><rect x="88.0" y="28.0" width="24.0" height="22.0" rx="6.0" fill="#D6C2FF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
-  <rect x="88.0" y="56.0" width="24.0" height="22.0" rx="6.0" fill="#D6C2FF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
-  <rect x="18.0" y="18.0" width="76.0" height="92.0" rx="10.0" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
-  <path d="M 28.0 96.0 L 80.0 96.0 Q 82.0 96.0 82.0 94.0 L 82.0 28.0 L 92.0 28.0 L 92.0 100.0 Q 92.0 108.0 84.0 108.0 L 28.0 108.0 Z" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
-  <line x1="30.0" y1="26.0" x2="59.9" y2="26.0" fill="none" stroke="#D6C2FF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_logs</title>
+  <g transform="translate(-16.60, -15.36) scale(1.2400)"><rect x="88.0" y="28.0" width="24.0" height="22.0" rx="6.0" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" /><rect x="88.0" y="28.0" width="24.0" height="22.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="88.0" y="56.0" width="24.0" height="22.0" rx="6.0" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" /><rect x="88.0" y="56.0" width="24.0" height="22.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="18.0" y="18.0" width="76.0" height="92.0" rx="10.0" fill="#BBCBFF" stroke="none" fill-opacity="0.5" />
+  <path d="M 28.0 96.0 L 80.0 96.0 Q 82.0 96.0 82.0 94.0 L 82.0 28.0 L 92.0 28.0 L 92.0 100.0 Q 92.0 108.0 84.0 108.0 L 28.0 108.0 Z" fill="#BBCBFF" stroke="none" fill-opacity="0.5" />
+  <line x1="30.0" y1="26.0" x2="59.9" y2="26.0" fill="none" stroke="#1B2433" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <rect x="18.0" y="18.0" width="76.0" height="92.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <rect x="30.0" y="32.0" width="46.0" height="12.0" rx="5.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="30.0" y1="58.0" x2="80.0" y2="58.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />

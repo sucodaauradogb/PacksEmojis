@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_encerrar</title><g transform="translate(-16.14, -11.95) scale(1.1961)"><g transform="translate(3, 3)"><rect x="17.0" y="51.0" width="64.0" height="56.0" rx="12.0" fill="#9B6BFF" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_encerrar</title>
+  <g transform="translate(-17.45, -13.20) scale(1.2157)"><g transform="translate(3, 3)"><rect x="17.0" y="51.0" width="64.0" height="56.0" rx="12.0" fill="#C9D2E3" stroke="none" />
   <circle cx="49.0" cy="74.0" r="7.0" fill="#1B2433" stroke="none" />
   <rect x="46.0" y="77.0" width="6.0" height="14.0" rx="3.0" fill="#1B2433" stroke="none" />
   <circle cx="97.0" cy="41.0" r="16.0" fill="#FFC53D" stroke="none" />
   <circle cx="97.0" cy="41.0" r="5.0" fill="#1B2433" stroke="none" />
-  <rect x="92.0" y="55.0" width="10.0" height="46.0" rx="4.0" fill="#FFC53D" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="92.0" y="55.0" width="10.0" height="46.0" rx="4.0" fill="#FFC53D" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><rect x="92.0" y="55.0" width="10.0" height="46.0" rx="4.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
   </g><path d="M 32 54 L 32 36 A 18 18 0 0 1 68 36 L 68 54" fill="none" stroke="#C9D2E3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="19.0" y="53.0" width="64.0" height="56.0" rx="12.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="99.0" cy="43.0" r="16.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

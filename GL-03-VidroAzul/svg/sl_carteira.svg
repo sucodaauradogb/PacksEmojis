@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_carteira</title><g transform="translate(-16.92, -7.58) scale(1.2449)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_carteira</title>
+  <g transform="translate(-17.84, -16.60) scale(1.2400)"><rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
   <line x1="34.0" y1="36.0" x2="66.0" y2="36.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   <rect x="18.0" y="28.0" width="92.0" height="74.0" rx="14.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-  <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="#5B7CFA" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.40" />
+  <rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" fill="#5B7CFA" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.40" /><rect x="72.0" y="50.0" width="42.0" height="30.0" rx="10.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.9" />
   <circle cx="86.0" cy="65.0" r="5.0" fill="#5B7CFA" stroke="none" fill-opacity="0.40" />
-  <polygon points="106.0,11.0 108.4,15.6 113.0,18.0 108.4,20.4 106.0,25.0 103.6,20.4 99.0,18.0 103.6,15.6" fill="#FFFFFF" stroke="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  
 </g></svg>

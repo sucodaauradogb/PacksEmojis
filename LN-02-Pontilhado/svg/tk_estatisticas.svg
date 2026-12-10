@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_estatisticas</title><g transform="translate(-8.30, -15.07) scale(1.1296)"><rect x="20.0" y="62.0" width="22.0" height="44.0" rx="6.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_estatisticas</title>
+  <g transform="translate(-9.48, -16.37) scale(1.1481)"><rect x="20.0" y="62.0" width="22.0" height="44.0" rx="6.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <rect x="53.0" y="30.0" width="22.0" height="76.0" rx="6.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <rect x="86.0" y="46.0" width="22.0" height="60.0" rx="6.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />
   <line x1="14.0" y1="110.0" x2="114.0" y2="110.0" fill="none" stroke="#FFC53D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11" />

@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_caso</title><g transform="translate(-14.94, -8.96) scale(1.1961)"><g transform="translate(3, 3)"><path d="M 18.0 32.0 Q 18.0 22.0 28.0 22.0 L 50.0 22.0 Q 56.0 22.0 60.0 28.0 L 66.0 36.0 L 102.0 36.0 Q 110.0 36.0 110.0 44.0 L 110.0 54.0 L 18.0 54.0 Z" fill="#3F5BD6" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="#5B7CFA" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_caso</title>
+  <g transform="translate(-16.42, -16.42) scale(1.2277)"><g transform="translate(3, 3)"><path d="M 18.0 32.0 Q 18.0 22.0 28.0 22.0 L 50.0 22.0 Q 56.0 22.0 60.0 28.0 L 66.0 36.0 L 102.0 36.0 Q 110.0 36.0 110.0 44.0 L 110.0 54.0 L 18.0 54.0 Z" fill="#E6A010" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M 18.0 32.0 Q 18.0 22.0 28.0 22.0 L 50.0 22.0 Q 56.0 22.0 60.0 28.0 L 66.0 36.0 L 102.0 36.0 Q 110.0 36.0 110.0 44.0 L 110.0 54.0 L 18.0 54.0 Z" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
+  <rect x="18.0" y="44.0" width="92.0" height="62.0" rx="10.0" fill="#FFC53D" stroke="none" />
   </g><rect x="25.5" y="35.5" width="76.0" height="20.0" rx="4.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="17.5" y="43.5" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="33.5" y="63.5" width="36.0" height="10.0" rx="4.0" fill="#F2F5FA" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="108.0,15.0 110.4,19.6 115.0,22.0 110.4,24.4 108.0,29.0 105.6,24.4 101.0,22.0 105.6,19.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

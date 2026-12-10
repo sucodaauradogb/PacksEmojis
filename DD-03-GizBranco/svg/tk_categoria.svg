@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_categoria</title><g transform="translate(-17.12, -19.64) scale(1.2577)"><rect x="24.3" y="22.3" width="80.0" height="32.0" rx="8.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_categoria</title>
+  <g transform="translate(-18.45, -21.01) scale(1.2784)"><rect x="24.3" y="22.3" width="80.0" height="32.0" rx="8.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="34.3" y="32.3" width="60.0" height="22.0" rx="4.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.3" y="48.3" width="92.0" height="62.0" rx="10.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="48.3" y="70.3" width="32.0" height="14.0" rx="5.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />

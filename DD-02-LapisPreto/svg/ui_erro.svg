@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_erro</title><g transform="translate(-9.90, -9.90) scale(1.1731)"><circle cx="63.2" cy="63.2" r="50.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_erro</title>
+  <g transform="translate(-11.12, -11.12) scale(1.1923)"><circle cx="63.2" cy="63.2" r="50.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="43.2" y1="43.2" x2="83.2" y2="83.2" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="83.2" y1="43.2" x2="43.2" y2="83.2" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="63.0" cy="63.0" r="50.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

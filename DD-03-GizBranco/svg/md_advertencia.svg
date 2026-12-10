@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_advertencia</title><g transform="translate(-14.77, -12.40) scale(1.1845)"><path d="M 33.4 21.4 L 107.4 37.4 Q 111.4 39.4 107.4 43.4 L 33.4 71.4 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_advertencia</title>
+  <g transform="translate(-16.06, -13.65) scale(1.2039)"><path d="M 33.4 21.4 L 107.4 37.4 Q 111.4 39.4 107.4 43.4 L 33.4 71.4 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="47.4" y1="41.4" x2="47.4" y2="53.4" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="23.4" y="15.4" width="12.0" height="98.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 33.2 21.2 L 107.2 37.2 Q 111.2 39.2 107.2 43.2 L 33.2 71.2 Z" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />

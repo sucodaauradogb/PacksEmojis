@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_expulsar</title><g transform="translate(-12.39, -10.19) scale(1.0991)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_expulsar</title>
+  <g transform="translate(-13.64, -11.41) scale(1.1171)"><g transform="translate(3, 3)" opacity="0.25"><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="24.0" y="94.0" width="88.0" height="16.0" rx="6.0" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#1B2433" stroke="#1B2433" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
   </g><g><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />

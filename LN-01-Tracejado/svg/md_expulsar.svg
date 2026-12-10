@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_expulsar</title><g transform="translate(-25.34, -15.48) scale(1.2323)"><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
-  <rect x="24.0" y="94.0" width="88.0" height="16.0" rx="6.0" fill="#FFC9A3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_expulsar</title>
+  <g transform="translate(-23.78, -17.03) scale(1.2277)"><path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="#FFC9A3" stroke="none" fill-opacity="0.5" />
+  <rect x="24.0" y="94.0" width="88.0" height="16.0" rx="6.0" fill="#FFC9A3" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" /><rect x="24.0" y="94.0" width="88.0" height="16.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <path d="M 26 22 L 62 22 L 62 68 L 96 76 Q 110 80 110 96 L 110 106 L 26 106 L 26 22 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="52.0" y1="40.0" x2="62.0" y2="40.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="52.0" y1="54.0" x2="62.0" y2="54.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />

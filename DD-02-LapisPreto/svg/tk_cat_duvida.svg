@@ -1,3 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_cat_duvida</title><g transform="translate(-15.30, -15.30) scale(1.2200)"><circle cx="64.9" cy="64.9" r="48.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_cat_duvida</title>
+  <g transform="translate(-16.60, -16.60) scale(1.2400)"><circle cx="64.9" cy="64.9" r="48.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.7" cy="64.7" r="48.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 48 50 A 16 16 0 1 1 74 62 Q 64 68 64 76" fill="none" stroke="#1B2433" stroke-width="7" stroke-linecap="round" /><circle cx="64" cy="92" r="5" fill="#1B2433" /></g></svg>

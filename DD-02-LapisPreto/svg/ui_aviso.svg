@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_aviso</title><g transform="translate(-15.67, -14.43) scale(1.2449)"><path d="M 59.2 24.8 Q 64.1 16.1 69.0 24.8 L 109.2 97.4 Q 114.1 106.1 104.1 106.1 L 24.1 106.1 Q 14.1 106.1 19.0 97.4 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_aviso</title>
+  <g transform="translate(-16.98, -15.71) scale(1.2653)"><path d="M 59.2 24.8 Q 64.1 16.1 69.0 24.8 L 109.2 97.4 Q 114.1 106.1 104.1 106.1 L 24.1 106.1 Q 14.1 106.1 19.0 97.4 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="59.1" y="44.1" width="10.0" height="32.0" rx="5.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="64.1" cy="90.1" r="6.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 59.0 24.6 Q 63.9 15.9 68.8 24.6 L 109.0 97.2 Q 113.9 105.9 103.9 105.9 L 23.9 105.9 Q 13.9 105.9 18.8 97.2 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

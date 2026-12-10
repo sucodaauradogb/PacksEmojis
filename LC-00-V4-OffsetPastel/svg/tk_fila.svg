@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_fila</title>
-  <g transform="translate(-15.48, -15.48) scale(1.2323)"><g transform="translate(4, 4)"><rect x="18.0" y="20.0" width="92.0" height="24.0" rx="8.0" fill="#D6C2FF" stroke="none" />
+  <g transform="translate(-16.79, -16.79) scale(1.2525)"><g transform="translate(4, 4)"><rect x="18.0" y="20.0" width="92.0" height="24.0" rx="8.0" fill="#BBCBFF" stroke="none" />
   <circle cx="32.0" cy="32.0" r="4.0" fill="#FFFFFF" stroke="none" />
   <rect x="18.0" y="52.0" width="92.0" height="24.0" rx="8.0" fill="#A5EBF7" stroke="none" />
   <circle cx="32.0" cy="64.0" r="4.0" fill="#FFFFFF" stroke="none" />
   <rect x="18.0" y="84.0" width="92.0" height="24.0" rx="8.0" fill="#FFE59A" stroke="none" />
   <circle cx="32.0" cy="96.0" r="4.0" fill="#1B2433" stroke="none" />
-  </g><g><line x1="28.0" y1="28.0" x2="60.0" y2="28.0" fill="none" stroke="#D6C2FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g><g><line x1="28.0" y1="28.0" x2="60.0" y2="28.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="18.0" y="20.0" width="92.0" height="24.0" rx="8.0" fill="none" stroke="#1B2433" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="46.0" y1="32.0" x2="94.0" y2="32.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="28.0" y1="60.0" x2="60.0" y2="60.0" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

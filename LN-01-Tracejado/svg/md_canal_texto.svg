@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_canal_texto</title><g transform="translate(-17.33, -17.33) scale(1.2708)"><path d="M 22 40 L 106 40 Q 112 40 112 48 Q 112 56 106 56 L 22 56 Q 16 56 16 48 Q 16 40 22 40 Z" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_canal_texto</title>
+  <g transform="translate(-13.80, -13.80) scale(1.2157)"><path d="M 22 40 L 106 40 Q 112 40 112 48 Q 112 56 106 56 L 22 56 Q 16 56 16 48 Q 16 40 22 40 Z" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
   <path d="M 22 40 L 106 40 Q 112 40 112 48 Q 112 56 106 56 L 22 56 Q 16 56 16 48 Q 16 40 22 40 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <path d="M 22 72 L 106 72 Q 112 72 112 80 Q 112 88 106 88 L 22 88 Q 16 88 16 80 Q 16 72 22 72 Z" fill="#BBCBFF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
   <path d="M 22 72 L 106 72 Q 112 72 112 80 Q 112 88 106 88 L 22 88 Q 16 88 16 80 Q 16 72 22 72 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />

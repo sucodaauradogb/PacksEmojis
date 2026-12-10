@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_cargo</title><g transform="translate(-23.04, -23.04) scale(1.3708)"><path d="M 21.3 31.3 Q 21.3 21.3 31.3 21.3 L 55.3 21.3 Q 65.3 21.3 72.4 28.4 L 102.2 58.2 Q 109.3 65.3 102.2 72.4 L 72.4 102.2 Q 65.3 109.3 58.2 102.2 L 28.4 72.4 Q 21.3 65.3 21.3 55.3 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_cargo</title>
+  <g transform="translate(-24.47, -24.47) scale(1.3933)"><path d="M 21.3 31.3 Q 21.3 21.3 31.3 21.3 L 55.3 21.3 Q 65.3 21.3 72.4 28.4 L 102.2 58.2 Q 109.3 65.3 102.2 72.4 L 72.4 102.2 Q 65.3 109.3 58.2 102.2 L 28.4 72.4 Q 21.3 65.3 21.3 55.3 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="43.3" cy="43.3" r="8.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="53.3" y1="71.3" x2="73.3" y2="51.3" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="63.3" y1="81.3" x2="83.3" y2="61.3" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

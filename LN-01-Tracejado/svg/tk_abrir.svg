@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_abrir</title><g transform="translate(-14.87, -16.72) scale(1.2323)"><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" fill="#D6C2FF" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
-  <rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
-  <rect x="34.0" y="30.0" width="60.0" height="12.0" rx="4.0" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_abrir</title>
+  <g transform="translate(-15.36, -16.60) scale(1.2400)"><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" fill="#FFE59A" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" /><path d="M 18 48 L 64 16 L 110 48 L 110 60 L 18 60 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
+  <rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="#FFE59A" stroke="none" fill-opacity="0.5" />
+  <rect x="34.0" y="30.0" width="60.0" height="12.0" rx="4.0" fill="#FFE59A" stroke="none" fill-opacity="0.5" />
   <rect x="30.0" y="26.0" width="68.0" height="52.0" rx="8.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="42.0" y1="46.0" x2="86.0" y2="46.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="42.0" y1="57.0" x2="72.0" y2="57.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
-  <path d="M 18 52 L 64 80 L 110 52 L 110 104 Q 110 112 102 112 L 26 112 Q 18 112 18 104 Z" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
+  <path d="M 18 52 L 64 80 L 110 52 L 110 104 Q 110 112 102 112 L 26 112 Q 18 112 18 104 Z" fill="#FFE59A" stroke="none" fill-opacity="0.5" />
   <path d="M 18 52 L 64 80 L 110 52 L 110 104 Q 110 112 102 112 L 26 112 Q 18 112 18 104 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="22.0" y1="108.0" x2="48.0" y2="84.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="106.0" y1="108.0" x2="80.0" y2="84.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />

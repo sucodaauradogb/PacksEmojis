@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_buscar</title><g transform="translate(-12.40, -12.40) scale(1.1845)"><path d="M 78 86 L 88 76 L 114 102 Q 118 110 110 114 Q 102 118 96 112 Z" fill="#A5EBF7" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_buscar</title>
+  <g transform="translate(-12.62, -13.21) scale(1.1698)"><path d="M 78 86 L 88 76 L 114 102 Q 118 110 110 114 Q 102 118 96 112 Z" fill="#A5EBF7" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.5" /><path d="M 78 86 L 88 76 L 114 102 Q 118 110 110 114 Q 102 118 96 112 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <circle cx="54.0" cy="54.0" r="38.0" fill="#A5EBF7" stroke="none" fill-opacity="0.5" />
   <circle cx="54.0" cy="54.0" r="38.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <circle cx="54.0" cy="54.0" r="26.0" fill="#A5EBF7" stroke="none" fill-opacity="0.5" />

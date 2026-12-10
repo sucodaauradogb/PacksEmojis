@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>tk_staff_ausente</title>
-  <g transform="translate(-15.12, -16.33) scale(1.2079)"><g transform="translate(4, 4)"><circle cx="54.0" cy="42.0" r="20.0" fill="#D6C2FF" stroke="none" />
-  <path d="M 18 106 Q 18 70 54 70 Q 86 70 90 100 L 82 110 L 26 110 Q 18 110 18 106 Z" fill="#D6C2FF" stroke="none" />
+  <g transform="translate(-16.42, -17.64) scale(1.2277)"><g transform="translate(4, 4)"><circle cx="54.0" cy="42.0" r="20.0" fill="#A5EBF7" stroke="none" />
+  <path d="M 18 106 Q 18 70 54 70 Q 86 70 90 100 L 82 110 L 26 110 Q 18 110 18 106 Z" fill="#A5EBF7" stroke="none" />
   <circle cx="90.0" cy="88.0" r="22.0" fill="#BBCBFF" stroke="none" />
   <path d="M 94 76 A 12 12 0 1 0 102 98 A 10 10 0 1 1 94 76 Z" fill="#FFE59A" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-</g><g><path d="M 45.4 39.2 A 11.0 11.0 0 0 1 52.4 32.6" fill="none" stroke="#D6C2FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g><g><path d="M 45.4 39.2 A 11.0 11.0 0 0 1 52.4 32.6" fill="none" stroke="#A5EBF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="54.0" cy="42.0" r="20.0" fill="none" stroke="#1B2433" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 26 94 Q 32 78 46 76" fill="none" stroke="#D6C2FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 26 94 Q 32 78 46 76" fill="none" stroke="#A5EBF7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 18 106 Q 18 70 54 70 Q 86 70 90 100 L 82 110 L 26 110 Q 18 110 18 106 Z" fill="none" stroke="#1B2433" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 79.9 84.8 A 13.0 13.0 0 0 1 88.0 77.0" fill="none" stroke="#BBCBFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="90.0" cy="88.0" r="22.0" fill="none" stroke="#1B2433" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />

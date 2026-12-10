@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_aguardando</title><g transform="translate(-12.55, -12.55) scale(1.1961)"><circle cx="64.0" cy="64.0" r="48.0" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_aguardando</title>
+  <g transform="translate(-13.80, -13.80) scale(1.2157)"><circle cx="64.0" cy="64.0" r="48.0" fill="#BBCBFF" stroke="none" fill-opacity="0.5" />
   <circle cx="64.0" cy="64.0" r="48.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <circle cx="64.0" cy="64.0" r="34.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="64.0" y1="64.0" x2="64.0" y2="40.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="64.0" y1="64.0" x2="82.0" y2="76.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
-  <circle cx="64.0" cy="64.0" r="5.0" fill="#D6C2FF" stroke="none" fill-opacity="0.5" />
+  <circle cx="64.0" cy="64.0" r="5.0" fill="#BBCBFF" stroke="none" fill-opacity="0.5" />
   </g></svg>

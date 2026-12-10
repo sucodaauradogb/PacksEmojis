@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_negado</title><g transform="translate(-9.66, -9.66) scale(1.1509)"><circle cx="64.0" cy="64.0" r="50.0" fill="#FFB3B8" stroke="none" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_negado</title>
+  <g transform="translate(-10.87, -10.87) scale(1.1698)"><circle cx="64.0" cy="64.0" r="50.0" fill="#FFB3B8" stroke="none" fill-opacity="0.5" />
   <circle cx="64.0" cy="64.0" r="50.0" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <rect x="32.0" y="54.0" width="64.0" height="20.0" rx="9.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   </g></svg>

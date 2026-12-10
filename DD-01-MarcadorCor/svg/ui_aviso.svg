@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_aviso</title><g transform="translate(-14.08, -13.47) scale(1.2200)"><g transform="translate(3, 3)"><path d="M 59.2 24.8 Q 64.1 16.1 69.0 24.8 L 109.2 97.4 Q 114.1 106.1 104.1 106.1 L 24.1 106.1 Q 14.1 106.1 19.0 97.4 Z" fill="#FFC53D" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_aviso</title>
+  <g transform="translate(-15.36, -14.12) scale(1.2400)"><g transform="translate(3, 3)"><path d="M 59.2 24.8 Q 64.1 16.1 69.0 24.8 L 109.2 97.4 Q 114.1 106.1 104.1 106.1 L 24.1 106.1 Q 14.1 106.1 19.0 97.4 Z" fill="#FFC53D" stroke="none" />
   </g><path d="M 58.7 24.3 Q 63.6 15.6 68.5 24.3 L 108.7 96.9 Q 113.6 105.6 103.6 105.6 L 23.6 105.6 Q 13.6 105.6 18.5 96.9 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="58.6" y="43.6" width="10.0" height="32.0" rx="5.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="63.6" cy="89.6" r="6.0" fill="#FFFFFF" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="104.0,19.0 106.4,23.6 111.0,26.0 106.4,28.4 104.0,33.0 101.6,28.4 97.0,26.0 101.6,23.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="19.6" cy="33.6" r="3.5" fill="#FFE59A" stroke="#1B2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  
+  
 </g></svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>sl_reembolso</title>
-  <g transform="translate(-11.08, -5.80) scale(1.1731)"><path d="M 46 20 L 16 44 L 46 68 L 46 52 L 78 52 Q 94 52 94 70 Q 94 88 76 88 L 34 88 Q 26 88 26 96 Q 26 104 34 104 L 78 104 Q 112 104 112 70 Q 112 36 78 36 L 46 36 Z" fill="#FFFFFF" stroke="#FF8A3D" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-12.31, -6.94) scale(1.1923)"><path d="M 46 20 L 16 44 L 46 68 L 46 52 L 78 52 Q 94 52 94 70 Q 94 88 76 88 L 34 88 Q 26 88 26 96 Q 26 104 34 104 L 78 104 Q 112 104 112 70 Q 112 36 78 36 L 46 36 Z" fill="#FFFFFF" stroke="#FF8A3D" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="58.0" cy="72.0" r="14.0" fill="#FFFFFF" stroke="none" />
   <path d="M 54.1 70.8 A 5.0 5.0 0 0 1 57.2 67.8" fill="none" stroke="#FFE59A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="58.0" cy="72.0" r="14.0" fill="none" stroke="#FF8A3D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />

@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_estoque</title><g transform="translate(-16.06, -16.06) scale(1.2708)"><rect x="21.4" y="17.4" width="84.0" height="92.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_estoque</title>
+  <g transform="translate(-17.38, -17.38) scale(1.2917)"><rect x="21.4" y="17.4" width="84.0" height="92.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="31.4" y="27.4" width="64.0" height="32.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="49.4" y="38.4" width="28.0" height="10.0" rx="4.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="31.4" y="67.4" width="64.0" height="32.0" rx="6.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

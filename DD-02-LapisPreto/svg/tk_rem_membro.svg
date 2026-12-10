@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>tk_rem_membro</title><g transform="translate(-16.92, -18.16) scale(1.2449)"><circle cx="54.1" cy="42.1" r="20.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>tk_rem_membro</title>
+  <g transform="translate(-18.24, -19.51) scale(1.2653)"><circle cx="54.1" cy="42.1" r="20.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 18.1 106.1 Q 18.1 70.1 54.1 70.1 Q 86.1 70.1 90.1 100.1 L 82.1 110.1 L 26.1 110.1 Q 18.1 110.1 18.1 106.1 Z" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="90.1" cy="88.1" r="22.0" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="80.1" y1="88.1" x2="100.1" y2="88.1" fill="none" stroke="#1B2433" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />

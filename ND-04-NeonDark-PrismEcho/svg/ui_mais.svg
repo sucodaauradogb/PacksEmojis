@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>ui_mais</title>
-  <g transform="translate(-12.39, -10.68) scale(1.1402)"><g transform="translate(6, 6)"><path d="M 52 18 L 76 18 Q 82 18 82 24 L 82 46 L 104 46 Q 110 46 110 52 L 110 76 Q 110 82 104 82 L 82 82 L 82 104 Q 82 110 76 110 L 52 110 Q 46 110 46 104 L 46 82 L 24 82 Q 18 82 18 76 L 18 52 Q 18 46 24 46 L 46 46 L 46 24 Q 46 18 52 18 Z" fill="none" stroke="#A6F0CC" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(-13.64, -11.91) scale(1.1589)"><g transform="translate(6, 6)"><path d="M 52 18 L 76 18 Q 82 18 82 24 L 82 46 L 104 46 Q 110 46 110 52 L 110 76 Q 110 82 104 82 L 82 82 L 82 104 Q 82 110 76 110 L 52 110 Q 46 110 46 104 L 46 82 L 24 82 Q 18 82 18 76 L 18 52 Q 18 46 24 46 L 46 46 L 46 24 Q 46 18 52 18 Z" fill="none" stroke="#A6F0CC" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
   </g><path d="M 52 18 L 76 18 Q 82 18 82 24 L 82 46 L 104 46 Q 110 46 110 52 L 110 76 Q 110 82 104 82 L 82 82 L 82 104 Q 82 110 76 110 L 52 110 Q 46 110 46 104 L 46 82 L 24 82 Q 18 82 18 76 L 18 52 Q 18 46 24 46 L 46 46 L 46 24 Q 46 18 52 18 Z" fill="#1B2433" stroke="none" />
   <line x1="54.0" y1="26.0" x2="54.0" y2="44.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="26.0" y1="54.0" x2="42.0" y2="54.0" fill="none" stroke="#A6F0CC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />

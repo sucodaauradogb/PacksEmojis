@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>md_expulsar</title><g transform="translate(-25.34, -17.95) scale(1.2323)"><g transform="translate(3, 3)"><path d="M 26.5 22.5 L 62.5 22.5 L 62.5 68.5 L 96.5 76.5 Q 110.5 80.5 110.5 96.5 L 110.5 106.5 L 26.5 106.5 L 26.5 22.5 Z" fill="#FF8A3D" stroke="none" />
-  <rect x="24.5" y="94.5" width="88.0" height="16.0" rx="6.0" fill="#8A97B1" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>md_expulsar</title>
+  <g transform="translate(-26.81, -20.55) scale(1.2525)"><g transform="translate(3, 3)"><path d="M 26.5 22.5 L 62.5 22.5 L 62.5 68.5 L 96.5 76.5 Q 110.5 80.5 110.5 96.5 L 110.5 106.5 L 26.5 106.5 L 26.5 22.5 Z" fill="#FF8A3D" stroke="none" />
+  <rect x="24.5" y="94.5" width="88.0" height="16.0" rx="6.0" fill="#8A97B1" stroke="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="24.5" y="94.5" width="88.0" height="16.0" rx="6.0" stroke-linecap="round" stroke-linejoin="round"  fill="none" stroke="#1B2433" stroke-width="5" />
   </g><path d="M 26.0 22.0 L 62.0 22.0 L 62.0 68.0 L 96.0 76.0 Q 110.0 80.0 110.0 96.0 L 110.0 106.0 L 26.0 106.0 L 26.0 22.0 Z" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.0" y1="40.0" x2="62.0" y2="40.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="52.0" y1="54.0" x2="62.0" y2="54.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="106.0" y1="52.0" x2="118.0" y2="46.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <line x1="108.0" y1="66.0" x2="120.0" y2="66.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="96.0,21.0 98.4,25.6 103.0,28.0 98.4,30.4 96.0,35.0 93.6,30.4 89.0,28.0 93.6,25.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  
 </g></svg>

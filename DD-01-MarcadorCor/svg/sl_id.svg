@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>sl_id</title><g transform="translate(-14.77, 0.04) scale(1.1845)"><g transform="translate(3, 3)"><path d="M 29.5 45.5 Q 9.5 31.5 13.5 53.5 Q 13.5 69.5 29.5 67.5 Z" fill="#FFE59A" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 97.5 45.5 Q 117.5 31.5 113.5 53.5 Q 113.5 69.5 97.5 67.5 Z" fill="#FFE59A" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="25.5" y="35.5" width="76.0" height="56.0" rx="10.0" fill="#35C98A" stroke="none" />
-  </g><rect x="25.1" y="35.1" width="76.0" height="56.0" rx="10.0" fill="none" stroke="#1B2433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="63.1" cy="63.1" r="14.0" fill="#FFC53D" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <polygon points="106.0,15.0 108.4,19.6 113.0,22.0 108.4,24.4 106.0,29.0 103.6,24.4 99.0,22.0 103.6,19.6" fill="#FFE59A" stroke="#1B2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>sl_id</title>
+  <g transform="translate(-6.70, -6.70) scale(1.0877)"><g transform="translate(3, 3)"><path d="M 105.0 31.0 L 25.0 31.0 L 21.4 31.5 L 18.0 32.9 L 15.1 35.1 L 12.9 38.0 L 11.5 41.4 L 11.0 45.0 L 11.0 85.0 L 11.5 88.6 L 12.9 92.0 L 15.1 94.9 L 18.0 97.1 L 21.4 98.5 L 25.0 99.0 L 105.0 99.0 L 108.6 98.5 L 112.0 97.1 L 114.9 94.9 L 117.1 92.0 L 118.5 88.6 L 119.0 85.0 L 119.0 45.0 L 118.5 41.4 L 117.1 38.0 L 114.9 35.1 L 112.0 32.9 L 108.6 31.5 Z" fill="#35C98A" stroke="none" /></g>
+  <path d="M 104.6 30.6 L 24.6 30.6 L 21.0 31.1 L 17.6 32.5 L 14.7 34.7 L 12.5 37.6 L 11.1 41.0 L 10.6 44.6 L 10.6 84.6 L 11.1 88.2 L 12.5 91.6 L 14.7 94.5 L 17.6 96.7 L 21.0 98.1 L 24.6 98.6 L 104.6 98.6 L 108.2 98.1 L 111.6 96.7 L 114.5 94.5 L 116.7 91.6 L 118.1 88.2 L 118.6 84.6 L 118.6 44.6 L 118.1 41.0 L 116.7 37.6 L 114.5 34.7 L 111.6 32.5 L 108.2 31.1 Z" fill="none" stroke="#1B2433" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  <path d="M 32.9 44.9 L 28.9 80.9 M 46.9 44.9 L 42.9 80.9 M 22.9 54.9 L 54.9 54.9 M 20.9 70.9 L 52.9 70.9" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+  <path d="M 66.9 52.9 L 100.9 52.9" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+  <path d="M 66.9 66.9 L 94.9 66.9" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+  <path d="M 66.9 80.9 L 86.9 80.9" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+  
+  </g></svg>

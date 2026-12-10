@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_mais</title><g transform="translate(-15.67, -15.67) scale(1.2449)"><path d="M 52 18 L 76 18 Q 82 18 82 24 L 82 46 L 104 46 Q 110 46 110 52 L 110 76 Q 110 82 104 82 L 82 82 L 82 104 Q 82 110 76 110 L 52 110 Q 46 110 46 104 L 46 82 L 24 82 Q 18 82 18 76 L 18 52 Q 18 46 24 46 L 46 46 L 46 24 Q 46 18 52 18 Z" fill="#A6F0CC" stroke="none" fill-opacity="0.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_mais</title>
+  <g transform="translate(-16.98, -16.98) scale(1.2653)"><path d="M 52 18 L 76 18 Q 82 18 82 24 L 82 46 L 104 46 Q 110 46 110 52 L 110 76 Q 110 82 104 82 L 82 82 L 82 104 Q 82 110 76 110 L 52 110 Q 46 110 46 104 L 46 82 L 24 82 Q 18 82 18 76 L 18 52 Q 18 46 24 46 L 46 46 L 46 24 Q 46 18 52 18 Z" fill="#A6F0CC" stroke="none" fill-opacity="0.5" />
   <path d="M 52 18 L 76 18 Q 82 18 82 24 L 82 46 L 104 46 Q 110 46 110 52 L 110 76 Q 110 82 104 82 L 82 82 L 82 104 Q 82 110 76 110 L 52 110 Q 46 110 46 104 L 46 82 L 24 82 Q 18 82 18 76 L 18 52 Q 18 46 24 46 L 46 46 L 46 24 Q 46 18 52 18 Z" fill="none" stroke="#1B2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   <line x1="56.0" y1="64.0" x2="72.0" y2="64.0" fill="none" stroke="#1B2433" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8" />
   </g></svg>

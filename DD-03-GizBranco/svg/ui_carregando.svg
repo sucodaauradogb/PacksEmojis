@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><title>ui_carregando</title><g transform="translate(-8.40, -8.40) scale(1.1402)"><path d="M 40.7 38.7 L 84.7 38.7 Q 80.7 52.7 62.7 56.7 Q 44.7 52.7 40.7 38.7 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ui_carregando</title>
+  <g transform="translate(-9.59, -9.59) scale(1.1589)"><path d="M 40.7 38.7 L 84.7 38.7 Q 80.7 52.7 62.7 56.7 Q 44.7 52.7 40.7 38.7 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 38.7 94.7 Q 62.7 74.7 86.7 94.7 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 30.7 22.7 L 94.7 22.7 L 94.7 34.7 Q 94.7 52.7 70.7 62.7 Q 94.7 72.7 94.7 90.7 L 94.7 102.7 L 30.7 102.7 L 30.7 90.7 Q 30.7 72.7 54.7 62.7 Q 30.7 52.7 30.7 34.7 Z" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="22.7" y="12.7" width="80.0" height="14.0" rx="6.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
